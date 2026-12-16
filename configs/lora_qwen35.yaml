@@ -1,0 +1,30 @@
+# LoRA recipe for Qwen3.5 small models (mlx_lm lora -c configs/lora_qwen35.yaml ...)
+# Standard LoRA scaling (alpha 32 / rank 16 = 2). mlx's default scale of 20 with lr 1e-4
+# destabilised Qwen3.5 within a few steps. The gated-delta-net gate projections
+# (linear_attn.in_proj_a / in_proj_b) are left frozen.
+fine_tune_type: lora
+num_layers: -1
+lora_parameters:
+  rank: 16
+  scale: 2.0
+  dropout: 0.05
+  keys:
+    - self_attn.q_proj
+    - self_attn.k_proj
+    - self_attn.v_proj
+    - self_attn.o_proj
+    - linear_attn.in_proj_qkv
+    - linear_attn.in_proj_z
+    - linear_attn.out_proj
+    - mlp.gate_proj
+    - mlp.up_proj
+    - mlp.down_proj
+lr_schedule:
+  name: cosine_decay
+  warmup: 50
+  warmup_init: 1.0e-6
+  arguments: [1.0e-4, 1000, 1.0e-6]
+mask_prompt: true
+grad_checkpoint: true
+max_seq_length: 2560
+batch_size: 1

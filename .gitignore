@@ -65,3 +65,7 @@ CV_PORTFOLIO_GUIDE.md
 reports/
 .coverage
 .venv-mac/
+
+# Merged checkpoints and local Modelfiles from scripts/package_rechly_v2.py
+models/
+logs/

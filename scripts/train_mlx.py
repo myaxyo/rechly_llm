@@ -23,7 +23,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
-def prepare_mlx_data(source_path: Path, output_dir: Path, split_ratio: float = 0.9):
+def prepare_mlx_data(source_path: Path, output_dir: Path, split_ratio: float = 0.9, system_prompt: str = ""):
     """Produce stratified independent splits; retained ratio argument is deprecated."""
     from prepare_dataset import split_dataset
     import tempfile
@@ -36,13 +36,15 @@ def prepare_mlx_data(source_path: Path, output_dir: Path, split_ratio: float = 0
             raise FileExistsError("MLX split files already exist; choose a new --data-dir")
         manifest = json.loads((source_dir / "manifest.json").read_text())
         manifest["mlx_sha256"] = {}
+        manifest["system_prompt"] = system_prompt
         for name in ("train", "valid", "test"):
             records = []
             for line in (source_dir / f"{name}.jsonl").read_text().splitlines():
                 record = json.loads(line)
-                records.append({"messages": [
-                    {"role": "user" if msg["from"] == "human" else "assistant", "content": msg["value"]}
-                    for msg in record["conversations"]]})
+                messages = [{"role": "system", "content": system_prompt}] if system_prompt else []
+                messages += [{"role": "user" if msg["from"] == "human" else "assistant", "content": msg["value"]}
+                             for msg in record["conversations"]]
+                records.append({"messages": messages})
             (output_dir / f"{name}.jsonl").write_text(
                 ''.join(json.dumps(r, ensure_ascii=False) + "\n" for r in records), encoding="utf-8")
             manifest["mlx_sha256"][name] = hashlib.sha256((output_dir / f"{name}.jsonl").read_bytes()).hexdigest()
@@ -70,7 +72,7 @@ def training_command(args):
             "--adapter-path", str(args.adapter_path), "--save-every", str(args.save_every),
             "--seed", "3407", "--max-seq-length", str(args.max_seq_length),
             "--steps-per-eval", str(args.steps_per_eval), "--val-batches", "-1",
-            "--grad-checkpoint"]
+            "--grad-checkpoint", "--num-layers", str(getattr(args, "num_layers", 16))]
 
 
 def run_mlx_training(args):
@@ -86,7 +88,7 @@ def run_mlx_training(args):
         check_mac()
         if adapter_path.exists():
             raise FileExistsError("Adapter output already exists; choose a new --adapter-path")
-    prepare_mlx_data(source_data, Path(args.data_dir))
+    prepare_mlx_data(source_data, Path(args.data_dir), system_prompt=getattr(args, "system_prompt", ""))
     if args.prepare_only:
         print(f"Prepared independent MLX splits and manifest in {args.data_dir}; no model loaded")
         return
@@ -130,6 +132,8 @@ def main():
     parser.add_argument("--iters", type=int, default=200, help="Training iterations")
     parser.add_argument("--learning-rate", type=float, default=1e-4)
     parser.add_argument("--save-every", type=int, default=50)
+    parser.add_argument("--num-layers", type=int, default=16, help="Number of transformer layers to adapt (-1 for all)")
+    parser.add_argument("--system-prompt", default="", help="System message added to every example; serve the model with the same one")
 
     args = parser.parse_args()
     try:
