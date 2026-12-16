@@ -1,6 +1,6 @@
-# Ollama Model Page Guide (`jonprompter/Rechly-DE-3B`)
+# Ollama Model Page Guide (`jonprompter/rechly-de-3b`)
 
-URL: **[https://ollama.com/jonprompter/Rechly-DE-3B](https://ollama.com/jonprompter/Rechly-DE-3B)**
+URL: **[https://ollama.com/jonprompter/rechly-de-3b](https://ollama.com/jonprompter/rechly-de-3b)**
 
 ---
 
@@ -20,7 +20,7 @@ Click **`Save changes`**.
 
 On the model page, scroll down to the **`Readme`** section and click the **`Edit`** button (or pencil icon).
 
-### Complete Markdown (also available directly in [OLLAMA_HUB_PAGE.md](file:///Users/jon/Documents/privateProjects/rechly_llm/docs/OLLAMA_HUB_PAGE.md)):
+### Complete Markdown (also available directly in [OLLAMA_HUB_PAGE.md](OLLAMA_HUB_PAGE.md)):
 
 ```markdown
 # Rechly-DE-3B: 100% Local German Accounting AI Model 🇩🇪
@@ -46,7 +46,7 @@ Operating **100% locally** with zero external API calls, Rechly-DE-3B ensures co
 
 Run directly in your terminal:
 ```bash
-ollama run jonprompter/Rechly-DE-3B
+ollama run jonprompter/rechly-de-3b
 ```
 
 Or run via Hugging Face GGUF integration:
@@ -62,7 +62,7 @@ ollama run hf.co/jonprompter/rechly-de-3b
 Extracts recipient details, due dates, payment terms, and itemized lines with tax rates into strict JSON:
 
 ```bash
-ollama run jonprompter/Rechly-DE-3B "Rechnung an Kanzlei Schmidt & Partner: 12 Stunden IT-Beratung à 120€ und 1x Server-Setup Pauschal 250€, zahlbar in 14 Tagen mit 2% Skonto."
+ollama run jonprompter/rechly-de-3b "Rechnung an Kanzlei Schmidt & Partner: 12 Stunden IT-Beratung à 120€ und 1x Server-Setup Pauschal 250€, zahlbar in 14 Tagen mit 2% Skonto."
 ```
 
 **Output:**
@@ -97,7 +97,7 @@ ollama run jonprompter/Rechly-DE-3B "Rechnung an Kanzlei Schmidt & Partner: 12 S
 Converts raw, informal trade notes into audit-proof, GoBD-compliant service descriptions:
 
 ```bash
-ollama run jonprompter/Rechly-DE-3B "Formuliere folgende Position professionell und GoBD-konform für eine B2B-Rechnung: 'website schneller gemacht und datenbank geputzt'"
+ollama run jonprompter/rechly-de-3b "Formuliere folgende Position professionell und GoBD-konform für eine B2B-Rechnung: 'website schneller gemacht und datenbank geputzt'"
 ```
 
 **Output:**
@@ -109,7 +109,7 @@ ollama run jonprompter/Rechly-DE-3B "Formuliere folgende Position professionell 
 Generates exact statutory compliance clauses mandated under German tax law:
 
 ```bash
-ollama run jonprompter/Rechly-DE-3B "Welcher steuerliche Pflichttext gehört auf die Rechnung für Handwerkerleistungen an einen Generalunternehmer?"
+ollama run jonprompter/rechly-de-3b "Welcher steuerliche Pflichttext gehört auf die Rechnung für Handwerkerleistungen an einen Generalunternehmer?"
 ```
 
 **Output:**
@@ -121,7 +121,7 @@ ollama run jonprompter/Rechly-DE-3B "Welcher steuerliche Pflichttext gehört auf
 Drafts tone-appropriate payment reminders and formal dunning letters:
 
 ```bash
-ollama run jonprompter/Rechly-DE-3B "Erstelle eine freundliche Zahlungserinnerung für Rechnung RE-2026-0841 an Kreativstudio Alpha über 2.850 EUR, 14 Tage überfällig."
+ollama run jonprompter/rechly-de-3b "Erstelle eine freundliche Zahlungserinnerung für Rechnung RE-2026-0841 an Kreativstudio Alpha über 2.850 EUR, 14 Tage überfällig."
 ```
 
 ---
@@ -130,7 +130,7 @@ ollama run jonprompter/Rechly-DE-3B "Erstelle eine freundliche Zahlungserinnerun
 Maps receipt text to 4-digit DATEV accounting codes with deductibility rules:
 
 ```bash
-ollama run jonprompter/Rechly-DE-3B "Kategorisiere für SKR03 und SKR04: 'Geschäftsessen mit Neukunden im Restaurant Osteria 180€'"
+ollama run jonprompter/rechly-de-3b "Kategorisiere für SKR03 und SKR04: 'Geschäftsessen mit Neukunden im Restaurant Osteria 180€'"
 ```
 
 **Output:**
@@ -153,7 +153,7 @@ ollama run jonprompter/Rechly-DE-3B "Kategorisiere für SKR03 und SKR04: 'Gesch�
 from ollama import chat
 
 response = chat(
-    model="jonprompter/Rechly-DE-3B",
+    model="jonprompter/rechly-de-3b",
     messages=[{
         "role": "user",
         "content": "Kategorisiere für SKR03: Taxi zum Kunden 45 Euro"

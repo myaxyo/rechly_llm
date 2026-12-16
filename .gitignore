@@ -63,7 +63,5 @@ CV_PORTFOLIO_GUIDE.md
 
 # Local experiments and test outputs
 reports/
-adapters/
-.pytest_cache/
 .coverage
 .venv-mac/

@@ -20,7 +20,7 @@
 
 | Parameter | Specification |
 | :--- | :--- |
-| **Base Architecture** | `Qwen/Qwen2.5-3B-Instruct` (Apache 2.0 open-weights) |
+| **Base Architecture** | `Qwen/Qwen2.5-3B-Instruct` (Qwen Research License, see note below) |
 | **Quantization** | GGUF `Q4_K_M` (~1.84 GB file size) |
 | **RAM Footprint** | **< 2.5 GB RAM** (Runs comfortably on any MacBook Air or 4GB VPS) |
 | **Inference Speed** | **60–80+ tokens/sec** via Ollama on Apple Silicon Metal |
@@ -135,14 +135,21 @@ ollama create rechly-de-0.5b -f Modelfile.0.5b
 ```
 rechly_llm/
 ├── BLUEPRINT.md                         # Detailed architecture and design specification
-├── MODEL_CARD.md                        # Official Hugging Face Model Card and metadata
-├── Modelfile                            # Production Ollama Modelfile with GGUF ChatML configuration
+├── LICENSE                              # Apache 2.0 (repository code only, see base model licenses)
+├── MODEL_CARD.md                        # Hugging Face model card for Rechly-DE-3B
+├── MODEL_CARD_1.5B.md                   # Hugging Face model card for Rechly-DE-1.5B
+├── MODEL_CARD_0.5B.md                   # Hugging Face model card for Rechly-DE-0.5B
+├── Modelfile                            # Ollama Modelfile for the 3B tier (local GGUF + system prompt)
+├── Modelfile.1.5b                       # Ollama Modelfile for the 1.5B tier (qwen2.5:1.5b + system prompt)
+├── Modelfile.0.5b                       # Ollama Modelfile for the 0.5B tier (qwen2.5:0.5b + system prompt)
 ├── Modelfile.dev                        # Standalone Ollama Modelfile using base Qwen weights
 ├── README.md                            # Complete setup, training, and deployment guide
 ├── Makefile                             # Automation commands (make test, make serve, make benchmark)
 ├── Dockerfile                           # Multi-stage lightweight Dockerfile for API Gateway
 ├── docker-compose.yml                   # 1-click Docker deployment with Ollama
 ├── requirements.txt                     # Dependencies for dataset gen, serving, and training
+├── requirements-mac.txt                 # Apple Silicon extras (mlx-lm)
+├── constraints.txt                      # Pinned versions for CPU / CI installs
 ├── grammars/                            # Official GBNF formal grammar files
 │   ├── invoice.gbnf                     # Constrains text-to-invoice schema
 │   ├── expense.gbnf                     # Enforces 4-digit DATEV accounts & tax
@@ -158,6 +165,10 @@ rechly_llm/
 │       ├── xrechnung_schema.json        # EN 16931 E-Rechnung JSON schema
 │       └── gobd_audit_schema.json       # GoBD pre-audit report schema
 ├── docs/                                # Documentation and technical guides
+│   ├── MODEL_CARD.md                    # Short release-status card (what is and isn't verified)
+│   ├── DATASET_CARD.md                  # Dataset description and limits
+│   ├── OLLAMA_HUB_PAGE.md               # Copy-paste readme for the Ollama Hub page
+│   ├── OLLAMA_README.md                 # How to update the Ollama Hub page
 │   ├── MAC_QUICKSTART.md                # Dedicated Apple Silicon Metal guide
 │   ├── TRAINING.md                      # Fine-tuning workflows (MLX, PyTorch, Colab)
 │   ├── RELEASE.md                       # Release criteria & benchmarking standards
@@ -179,6 +190,11 @@ rechly_llm/
 │   ├── xrechnung_utils.py               # EN 16931 / XRechnung 3.0 UBL 2.1 XML serialization
 │   ├── datev_utils.py                   # DATEV ASCII / EXTF semicolon format engine
 │   ├── upload_to_hf.py                  # Hugging Face deployment script
+│   ├── deploy_family_hf.py              # Pushes the 1.5B / 0.5B tier cards and GGUFs to Hugging Face
+│   ├── generate_preference_dataset.py   # Builds data/rechly_preference_pairs.jsonl
+│   ├── prepare_dataset.py               # Splits a dataset into MLX train/valid files
+│   ├── json_utils.py                    # Shared JSON extraction helpers
+│   ├── setup_mac.sh                     # Creates the Apple Silicon venv
 │   ├── dataset_generator_engine.py      # 100% open-source offline dataset generator engine
 │   ├── generate_dataset.py              # Multi-provider synthetic dataset generator (engine/ollama/APIs)
 │   ├── validate_dataset.py              # Schema, GoBD, and deduplication integrity validator
@@ -186,6 +202,7 @@ rechly_llm/
 │   ├── train_hf_mps.py                  # PyTorch + PEFT LoRA training (Apple MPS / CUDA / CPU)
 │   ├── train_unsloth.py                 # QLoRA training script for CUDA / Google Colab
 │   ├── export_gguf.py                   # GGUF verification, adapter merging, and quantization helper
+│   ├── evaluate_model.py                # 8-case smoke evaluation against a running model
 │   ├── benchmark_comprehensive.py       # 77-point comprehensive audit benchmark across 12 domains (100% score)
 │   ├── serve_api.py                     # Local REST API & OpenAI-compatible gateway with 9-tab Web UI
 │   └── serve_demo.py                    # Lightweight standalone demo server
@@ -235,7 +252,7 @@ python scripts/validate_dataset.py data/rechly_german_accounting.jsonl
 
 Run directly from Ollama Hub:
 ```bash
-ollama run jonprompter/Rechly-DE-3B
+ollama run jonprompter/rechly-de-3b
 ```
 
 Or build locally from source:
@@ -248,12 +265,11 @@ Or run directly from Hugging Face:
 ollama run hf.co/jonprompter/rechly-de-3b
 ```
 
-### 4. Run the 5-Domain Benchmark
-Evaluate the model across all 5 German accounting domains:
+### 4. Run the Quick Smoke Evaluation
+Eight quick checks across the 5 original domains (for the full 77-case suite, see below):
 ```bash
 python scripts/evaluate_model.py --model rechly-de-3b
 ```
-**Current Score: 8/8 passed (100.0%)**
 
 ---
 
@@ -347,7 +363,7 @@ Access the gateway and playground at `http://localhost:8000`.
 
 ## 🧪 Automated Test Suite
 
-Run the full automated test suite (115 unit and integration tests):
+Run the full automated test suite (130 unit and integration tests):
 ```bash
 pytest tests/ -v
 ```
@@ -446,6 +462,9 @@ For the official Hugging Face Hub model card, GGUF weights, and GBNF grammars, s
 
 ### 4. Trademarks & Third-Party Notice
 *DATEV® is a registered trademark of DATEV eG. ZUGFeRD is a registered specification of FeRD / AWV e.V. Factur-X is a registered trademark of FNFE-MPE. This project is an independent open-source community toolkit and is **not affiliated with, endorsed by, or certified by DATEV eG, FeRD, or FNFE-MPE**.*
+
+### 5. Base Model Licenses
+*This repository's own code is Apache 2.0. The base weights are licensed separately: `Qwen2.5-1.5B-Instruct` and `Qwen2.5-0.5B-Instruct` are Apache 2.0, but `Qwen2.5-3B-Instruct` is released under the **Qwen Research License**, which allows research and evaluation only. Commercial use of the 3B tier needs a separate license from the Qwen team. Check [the 3B license](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE) before shipping it in a product.*
 
 ---
 

@@ -1,4 +1,4 @@
-.PHONY: help install test validate benchmark serve cli demo docker-build docker-up clean
+.PHONY: help install test validate benchmark benchmark-full serve cli demo docker-build docker-up clean
 
 PYTHON := $(shell which python3)
 VENV := ./venv
@@ -9,9 +9,10 @@ help:
 	@echo "Rechly-DE-3B Developer Automation Makefile"
 	@echo "------------------------------------------"
 	@echo "make install      : Set up virtualenv and install dependencies"
-	@echo "make test         : Run automated test suite (31 unit & integration tests)"
+	@echo "make test         : Run automated test suite (pytest tests/)"
 	@echo "make validate     : Validate GoBD dataset integrity and schema compliance"
-	@echo "make benchmark    : Run 5-domain evaluation benchmark against rechly-de-3b"
+	@echo "make benchmark    : Run the 8-case smoke evaluation against rechly-de-3b
+	@echo "make benchmark-full : Run the deterministic engine cases (Domains 9-12, no model needed)""
 	@echo "make serve        : Start FastAPI Gateway & Web Playground on http://localhost:8000"
 	@echo "make demo         : Open browser to Web Playground"
 	@echo "make status       : Check Ollama and Gateway operational status"
@@ -32,6 +33,9 @@ validate:
 benchmark:
 	$(VENV_PYTHON) scripts/evaluate_model.py --model rechly-de-3b
 
+benchmark-full:
+	$(VENV_PYTHON) scripts/benchmark_comprehensive.py --engine-only
+
 serve:
 	$(VENV_PYTHON) scripts/serve_api.py --host 127.0.0.1 --port 8000 --model rechly-de-3b
 
@@ -46,4 +50,4 @@ docker-up:
 
 clean:
 	find . -type d -name "__pycache__" -exec rm -rf {} +
-	rm -rf .pytest_cache data/mlx_splits
+	rm -rf .pytest_cache .coverage data/mlx_splits
