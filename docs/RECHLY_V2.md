@@ -51,6 +51,11 @@ Some caveats:
 - The weakest areas for both v2 models are SKR03/SKR04 account choice for expenses and DATEV
   booking lines. Real accounting data would help most there.
 - Per-task tables are in `docs/results/compare_rechly-*.txt`.
+- **Known issue in this first round (not published):** the narrow training set made both
+  models worse at general questions outside the Rechly tasks, for example explaining VAT
+  rates. The 2B can also return an empty reply when Ollama leaves thinking on. The next round
+  mixes in general questions answered by the base model (self-distillation), uses a gentler
+  learning rate and fixes the think boundary.
 
 ## Using it from the apps
 
