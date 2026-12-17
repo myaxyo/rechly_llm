@@ -64,6 +64,20 @@ ollama create rechly-de-0.5b -f Modelfile.0.5b
 
 ---
 
+## 🆕 Rechly v2 (fine-tuned, Apache 2.0)
+
+The `rechly-de-*` tiers above are base Qwen2.5 models with a long system prompt. **Rechly v2** is fine-tuned on every AI call the Rechly web and desktop apps make, plus the 14 Rechly MCP tools and the help guides. It runs with a ten-times-shorter prompt.
+
+| Held-out test (220 cases) | rechly-v2-0.8b | rechly-v2-2b | rechly-de-1.5b |
+| :--- | ---: | ---: | ---: |
+| Fully correct | **82%** | **85%** | 15% |
+| Prompt tokens per call | 677 | 677 | 6,652 |
+| RAM (4k context) | ~0.6 GB | ~1.6 GB | ~1.2 GB |
+
+Both v2 models use Apache 2.0 Qwen3.5 bases and can read images. See [docs/RECHLY_V2.md](docs/RECHLY_V2.md) for the training data, caveats, app integration notes and how to rebuild them.
+
+---
+
 ## 🎯 12 Core Accounting & Compliance Domains
 
 ```
