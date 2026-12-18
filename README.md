@@ -64,17 +64,15 @@ ollama create rechly-de-0.5b -f Modelfile.0.5b
 
 ---
 
-## 🆕 Rechly v2 (fine-tuned, Apache 2.0)
+## 🆕 Rechly v4 2B (fine-tuned, Apache 2.0, not published yet)
 
-The `rechly-de-*` tiers above are base Qwen2.5 models with a long system prompt. **Rechly v2** is fine-tuned on every AI call the Rechly web and desktop apps make, plus the 14 Rechly MCP tools and the help guides. It runs with a ten-times-shorter prompt.
+The `rechly-de-*` tiers above are base Qwen2.5 models with a long system prompt. **`rechly-v4-2b`** is fine-tuned on every AI call the Rechly web and desktop apps make, plus the 14 Rechly MCP tools and the help guides. It runs with a much shorter prompt.
 
-| Held-out test (220 cases) | rechly-v2-0.8b | rechly-v2-2b | rechly-de-1.5b |
-| :--- | ---: | ---: | ---: |
-| Fully correct | **82%** | **85%** | 15% |
-| Prompt tokens per call | 677 | 677 | 6,652 |
-| RAM (4k context) | ~0.6 GB | ~1.6 GB | ~1.2 GB |
+| Held-out test (203 cases) | rechly-v4-2b | rechly-de-1.5b |
+| :--- | ---: | ---: |
+| Fully correct | **93%** | 14% |
 
-Both v2 models use Apache 2.0 Qwen3.5 bases and can read images. See [docs/RECHLY_V2.md](docs/RECHLY_V2.md) for the training data, caveats, app integration notes and how to rebuild them.
+It is made for Rechly tasks. Sums and account numbers belong in code, and it is not a tax adviser. See [docs/RECHLY_V2.md](docs/RECHLY_V2.md) for limits, training data, app integration notes and how to rebuild it.
 
 ---
 

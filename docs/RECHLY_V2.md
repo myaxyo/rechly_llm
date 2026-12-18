@@ -1,4 +1,43 @@
-# Rechly v2: small fine-tuned models for the Rechly apps
+# Rechly v2 to v4: small fine-tuned models for the Rechly apps
+
+> **Current model: `rechly-v4-2b`** (local, not published). The 0.8B was dropped after round 3
+> to concentrate on one model. The round 1 (v2) numbers are kept below for comparison.
+
+## Round 4 results
+
+The same 203 held-out cases for every model, through Ollama on an M1 Pro. SKR account and DATEV
+cases are left out because their reference answers were wrong (see "Accounts" below).
+
+| | rechly-v4-2b | rechly-v3-2b | rechly-v2-2b | rechly-de-1.5b |
+| :--- | ---: | ---: | ---: | ---: |
+| Fully correct cases | **188/203 (93%)** | 185/203 | 184/203 | 29/203 (14%) |
+
+`rechly-v4-2b` gives the same score with Ollama's thinking default and with `think: false`, and
+returned no empty replies. On the separate confirmation test (75 dialogues with user phrasings
+that are not in training) it was right in all 75.
+
+Known limits:
+
+- **Maths.** It gets sums, Skonto amounts and VAT totals wrong. "3 hours at 95 € plus 19 %" gave
+  104.25 € instead of 339.15 €. Calculate in code.
+- **Open questions.** Answers about tax law or how to use Rechly can contain invented details. It
+  is not a tax adviser.
+- **Accounts.** SKR03/SKR04 accounts and DATEV lines are not trained. Look them up in code.
+- The test comes from the same generator as the training data, and at least 4 of the 203 prompts
+  also occur in training. It does not show how the model handles every real phrasing.
+- It has only been run on an M1 Pro, not on a weak device. `ollama ps` shows about 1.7 GB at 8k
+  context.
+
+What changed between the rounds:
+
+- **Round 3** mixed in general questions answered by a larger Qwen3.5 model.
+- **Round 3b** fixed empty replies. The think-tag mix had never been applied in rounds 1 to 3,
+  because mlx_lm's tokenizer wrapper turns thinking on by default. `train_rechly.py` now stops if
+  the mix cannot be applied. This round also broke confirmations: after "Ja" the model said
+  "Erledigt" without calling the tool. Do not use it.
+- **Round 4** restarts from round 3 with 250 confirmation dialogues (yes, no, failed write).
+
+# Round 1 (v2)
 
 Rechly v2 is the first set of Rechly models that are actually fine-tuned. The earlier
 `rechly-de-*` models are unchanged Qwen2.5 weights with a long system prompt of about 6,600
@@ -51,16 +90,13 @@ Some caveats:
 - The weakest areas for both v2 models are SKR03/SKR04 account choice for expenses and DATEV
   booking lines. Real accounting data would help most there.
 - Per-task tables are in `docs/results/compare_rechly-*.txt`.
-- **Known issue in this first round (not published):** the narrow training set made both
-  models worse at general questions outside the Rechly tasks, for example explaining VAT
-  rates. The 2B can also return an empty reply when Ollama leaves thinking on. The next round
-  mixes in general questions answered by the base model (self-distillation), uses a gentler
-  learning rate and fixes the think boundary.
+- **Known issues in this first round (not published):** worse at general questions than the base
+  model, and the 2B can return an empty reply when Ollama leaves thinking on.
 
 ## Using it from the apps
 
-- Web (`/v1/chat/completions`): works as it is. The model closes its empty think block by
-  itself.
+- Web (`/v1/chat/completions`): works with `rechly-v4-2b` as it is. The v2 and v3 2B
+  models can return empty replies here.
 - Desktop (`/api/generate` with `format: "json"`): add `think: false` to the request.
   Ollama turns thinking on for Qwen3.5 by default, and JSON mode then sends the whole
   answer to the `thinking` field, which leaves `response` empty. Older non-thinking models
@@ -77,6 +113,14 @@ venv/bin/python scripts/compare_models.py data/generated/rechly_v2/test.jsonl \
     --models rechly-v2-2b rechly-de-1.5b
 ```
 
+For the current model, continue with:
+
+```bash
+scripts/run_rechly_v3.sh                         # round 3 (also trains the dropped 0.8B)
+venv/bin/python scripts/mix_rechly_v4.py         # data/generated/rechly_v4/
+scripts/run_rechly_v4.sh                         # train, package and test round 4
+```
+
 `train_rechly.py` wraps `mlx_lm lora` with two additions:
 
 - **Chunked linear attention for training.** Qwen3.5's gated-delta-net layers have no
@@ -84,8 +128,8 @@ venv/bin/python scripts/compare_models.py data/generated/rechly_v2/test.jsonl \
   1,000 tokens. The chunkwise-parallel form trains at 2,560 tokens in under 5 GB and gives
   the same results. `tests/test_gated_delta_chunked.py` checks this against mlx_lm's
   reference.
-- **Think-tag mix.** Half of the records are trained with an open `<think>` prompt. That way
-  the model answers directly however Ollama renders the prompt.
+- **Think-tag mix.** About 60% of the records are trained with an open `<think>` prompt, so the
+  model answers directly however Ollama renders the prompt. This only works since round 3b.
 
 `package_rechly_v2.py` merges the LoRA into the original Hugging Face checkpoint, which keeps
 the vision tower and the original weight names. It then imports the result into Ollama with
