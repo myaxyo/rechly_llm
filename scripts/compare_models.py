@@ -197,14 +197,16 @@ def check_legacy(domain, prompt, ref, out):
     return checks
 
 
-def query(model, messages, tools, url, num_ctx):
+def query(model, messages, tools, url, num_ctx, default_think=False):
     body = {"model": model, "stream": False, "think": False, "messages": messages,
             "options": {"temperature": 0, "num_predict": 1024, "num_ctx": num_ctx}}
+    if default_think:
+        body.pop("think")  # what a plain Ollama client sends
     if tools:
         body["tools"] = tools
     res = requests.post(f"{url}/api/chat", json=body, timeout=900)
     if res.status_code == 400 and "think" in res.text:
-        body.pop("think")
+        body.pop("think", None)
         res = requests.post(f"{url}/api/chat", json=body, timeout=900)
     res.raise_for_status()
     data = res.json()
@@ -252,6 +254,8 @@ def main():
     ap.add_argument("--url", default="http://localhost:11434")
     ap.add_argument("--num-ctx", type=int, default=8192)
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--default-think", action="store_true",
+                    help="leave Ollama's thinking default on, to catch empty replies")
     ap.add_argument("--out", type=Path)
     args = ap.parse_args()
 
@@ -266,7 +270,7 @@ def main():
         rows, started = [], time.time()
         prompt_tok = gen_tok = prompt_ns = gen_ns = 0
         for n, case in enumerate(cases, 1):
-            msg, raw = query(model, case["messages"], case["tools"], args.url, args.num_ctx)
+            msg, raw = query(model, case["messages"], case["tools"], args.url, args.num_ctx, args.default_think)
             prompt_tok += raw.get("prompt_eval_count", 0)
             gen_tok += raw.get("eval_count", 0)
             prompt_ns += raw.get("prompt_eval_duration", 0)

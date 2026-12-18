@@ -16,6 +16,7 @@ Usage (all mlx_lm lora flags pass through):
     python scripts/train_rechly.py -c configs/lora_qwen35.yaml --model Qwen/Qwen3.5-0.8B \
         --train --data data/generated/rechly_v2 --iters 4000 --adapter-path adapters/rechly-v2-0.8b
 """
+import os
 import sys
 
 import mlx.core as mx
@@ -139,7 +140,9 @@ def _closes_empty_think(tokenizer, messages, tools):
     which the Rechly apps do not. Training half the records this way teaches the model to
     close the empty think block itself and answer directly, so either prompt form works."""
     full = tokenizer.apply_chat_template(messages, tools=tools, return_dict=False)
-    plain = tokenizer.apply_chat_template(messages[:-1], tools=tools, add_generation_prompt=True, return_dict=False)
+    # mlx_lm's tokenizer wrapper turns thinking on by default, so ask for both forms explicitly.
+    plain = tokenizer.apply_chat_template(messages[:-1], tools=tools, add_generation_prompt=True,
+                                          enable_thinking=False, return_dict=False)
     think = tokenizer.apply_chat_template(messages[:-1], tools=tools, add_generation_prompt=True,
                                           enable_thinking=True, return_dict=False)
     if full[:len(plain)] != plain or len(think) >= len(plain):
@@ -162,8 +165,9 @@ def install_think_mix(share=0.5):
                 and "<think>" in (getattr(self.tokenizer, "chat_template", "") or "")
                 and zlib.crc32(repr(messages).encode()) % 1000 < share * 1000):
             res = _closes_empty_think(self.tokenizer, messages, d.get("tools"))
-            if res is not None:
-                return res
+            if res is None:
+                raise ValueError("think mix could not be applied; the chat template changed")
+            return res
         return original(self, d)
 
     datasets.ChatDataset.process = process
@@ -171,7 +175,7 @@ def install_think_mix(share=0.5):
 
 if __name__ == "__main__":
     install()
-    install_think_mix()
+    install_think_mix(float(os.environ.get("RECHLY_THINK_SHARE", "0.6")))
     from mlx_lm import lora
 
     sys.argv[0] = "mlx_lm.lora"

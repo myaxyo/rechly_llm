@@ -1,0 +1,42 @@
+# LoRA recipe for Qwen3.5 small models (mlx_lm lora -c configs/lora_qwen35.yaml ...)
+# Standard LoRA scaling (alpha 32 / rank 16 = 2). mlx's default scale of 20 with lr 1e-4
+# destabilised Qwen3.5 within a few steps. The gated-delta-net gate projections
+# (linear_attn.in_proj_a / in_proj_b) are left frozen.
+fine_tune_type: lora
+num_layers: -1
+lora_parameters:
+  rank: 16
+  scale: 2.0
+  dropout: 0.05
+  keys:
+    - self_attn.q_proj
+    - self_attn.k_proj
+    - self_attn.v_proj
+    - self_attn.o_proj
+    - linear_attn.in_proj_qkv
+    - linear_attn.in_proj_z
+    - linear_attn.out_proj
+    - mlp.gate_proj
+    - mlp.up_proj
+    - mlp.down_proj
+lr_schedule:
+  name: cosine_decay
+  warmup: 10
+  warmup_init: 1.0e-6
+  arguments: [4.0e-5, 100, 4.0e-6]
+mask_prompt: true
+grad_checkpoint: true
+max_seq_length: 2560
+batch_size: 1
+grad_accumulation_steps: 4
+model: Qwen/Qwen3.5-2B
+train: true
+data: data/generated/rechly_v3
+iters: 400
+adapter_path: adapters/rechly-v3b-2b
+steps_per_report: 40
+steps_per_eval: 200
+val_batches: 25
+save_every: 200
+seed: 7
+resume_adapter_file: adapters/rechly-v3-2b/adapters.safetensors
