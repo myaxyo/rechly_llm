@@ -49,7 +49,8 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     for f in base.iterdir():
         if f.suffix != ".safetensors" and f.name != "model.safetensors.index.json" and f.is_file():
-            shutil.copy(f, args.out / f.name)
+            (args.out / f.name).unlink(missing_ok=True)  # cached files can be read-only
+            shutil.copyfile(f, args.out / f.name)
 
     index = json.loads((base / "model.safetensors.index.json").read_text()) if (base / "model.safetensors.index.json").exists() else None
     shards = sorted({v for v in index["weight_map"].values()}) if index else ["model.safetensors"]

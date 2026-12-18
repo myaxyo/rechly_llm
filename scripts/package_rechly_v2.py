@@ -10,8 +10,12 @@ Usage:
         --name rechly-v2-2b
 """
 import argparse
+import json
+import os
+import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,6 +53,22 @@ def official_draft(tag):
     return None
 
 
+def ollama_store():
+    return Path(os.environ.get("OLLAMA_MODELS", Path.home() / ".ollama/models"))
+
+
+def unused_blobs():
+    """Ollama blobs that no installed model refers to."""
+    store = ollama_store()
+    used = set()
+    for path in (store / "manifests").rglob("*"):
+        if path.is_file() and path.name != ".DS_Store":
+            manifest = json.loads(path.read_text(encoding="utf-8"))
+            layers = manifest.get("layers", []) + [manifest.get("config") or {}]
+            used |= {layer["digest"].replace(":", "-") for layer in layers if layer.get("digest")}
+    return {b for b in (store / "blobs").glob("sha256-*") if re.fullmatch(r"sha256-[0-9a-f]{64}", b.name) and b.name not in used}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--base", required=True)
@@ -70,7 +90,19 @@ def main():
     mf = models / f"Modelfile.{args.name}"  # local paths inside: kept out of git with models/
     mf.write_text(modelfile(out.resolve(), qwen35, draft, template))
     print(f"Wrote {mf}" + (f" (MTP draft from {args.official})" if draft else ""))
-    subprocess.run(["ollama", "create", args.name, "--quantize", args.quantize, "-f", str(mf)], check=True)
+    # `ollama create` leaves its unquantized copies behind (about 8 GB for a 2B): remove only what this run added.
+    before = unused_blobs()
+    started = time.time()
+    try:
+        subprocess.run(["ollama", "create", args.name, "--quantize", args.quantize, "-f", str(mf)], check=True)
+    finally:
+        leftovers = [b for b in unused_blobs() - before if b.stat().st_mtime >= started - 1]
+        if any((ollama_store() / "blobs").glob("*-partial*")):  # someone is pulling a model: its layers look unused too
+            leftovers = []
+        freed = sum(b.stat().st_size for b in leftovers)
+        for blob in leftovers:
+            blob.unlink()
+        print(f"Removed {len(leftovers)} leftover build files ({freed / 1e9:.1f} GB)")
 
 
 if __name__ == "__main__":
