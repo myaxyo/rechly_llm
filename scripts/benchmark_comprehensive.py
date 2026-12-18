@@ -412,8 +412,8 @@ BENCHMARK_CASES = [
         "name": "Hotel Accommodation (7% VAT)",
         "prompt": "Kategorisiere für SKR03 und SKR04: 'Hotelzimmer Buchung Kundentermin München 130€ netto zzgl. 7% MwSt'",
         "type": "expense",
-        "expected_skr03": "4660",
-        "expected_skr04": "6660",
+        "expected_skr03": "4676",
+        "expected_skr04": "6680",
         "expected_vat": 7,
     },
     {
@@ -423,7 +423,7 @@ BENCHMARK_CASES = [
         "prompt": "Kategorisiere für SKR03 und SKR04: 'Fachbuch über Steuerrecht und B2B-Abrechnung 49€ inkl. 7% MwSt'",
         "type": "expense",
         "expected_skr03": "4940",
-        "expected_skr04": "6815",
+        "expected_skr04": "6820",
         "expected_vat": 7,
     },
     {
@@ -442,8 +442,8 @@ BENCHMARK_CASES = [
         "name": "Bank & Account Fees (0% Tax-Exempt)",
         "prompt": "Kategorisiere für SKR03 und SKR04: 'Monatliche Kontoführungsgebühren Geschäftskonto 15,00€ steuerfrei'",
         "type": "expense",
-        "expected_skr03": "2100",
-        "expected_skr04": "7300",
+        "expected_skr03": "4970",
+        "expected_skr04": "6855",
         "expected_vat": 0,
     },
     {
@@ -452,8 +452,8 @@ BENCHMARK_CASES = [
         "name": "Tax Advisor Fees (19%)",
         "prompt": "Kategorisiere für SKR03 und SKR04: 'Rechnung Steuerberater für Erstellung des Jahresabschlusses 1.200€ netto zzgl. 19% MwSt'",
         "type": "expense",
-        "expected_skr03": "4955",
-        "expected_skr04": "6830",
+        "expected_skr03": "4957",
+        "expected_skr04": "6827",
         "expected_vat": 19,
     },
 
@@ -567,7 +567,7 @@ BENCHMARK_CASES = [
         "name": "Bank Fees 0% VAT (SKR03)",
         "prompt": "Erzeuge den DATEV-Buchungssatz (EXTF-Zeile) für folgende Ausgabe in SKR03: 'Monatliche Kontoführungsgebühren Geschäftskonto 15.00€ steuerfrei bezahlt per Bank am 31.01.2025, Beleg RE-2025-999'",
         "type": "datev",
-        "expected_konto": "2100",
+        "expected_konto": "4970",
         "expected_gegenkonto": "1200",
     },
 
@@ -696,8 +696,8 @@ BENCHMARK_CASES = [
         "item_text": "Übernachtung 1 Nacht Einzelzimmer 120.00 EUR",
         "gross_amount": 120.00,
         "vat_rate": 7.0,
-        "expected_skr03": "4660",
-        "expected_skr04": "6660",
+        "expected_skr03": "4676",
+        "expected_skr04": "6680",
         "expected_deductible": 100
     },
     {

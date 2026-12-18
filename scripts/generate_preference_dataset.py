@@ -360,12 +360,12 @@ def create_preference_samples() -> List[Dict[str, Any]]:
     # 7. DATEV SKR03 & SKR04 Expense Accounts (30+ Standard Accounts)
     # --------------------------------------------------------------------------
     accounts_test = [
-        ("Fachbuch über deutsches Steuerrecht 49€ inkl. 7% MwSt", "4940", "6815", 7, 100, "Fachliteratur"),
+        ("Fachbuch über deutsches Steuerrecht 49€ inkl. 7% MwSt", "4940", "6820", 7, 100, "Fachliteratur"),
         ("Tanken Firmenwagen Diesel 85€ netto zzgl. 19% MwSt", "4530", "6530", 19, 100, "Kfz-Treibstoff"),
         ("Büromöbel Schreibtisch GWG 650€ netto", "0480", "0670", 19, 100, "GWG Geringwertige Wirtschaftsgüter"),
         ("Monatliche Festnetz- und Mobilfunkrechnung Telekom 120€ netto", "4920", "6805", 19, 100, "Telekommunikation"),
         ("Bahnfahrkarte ICE Geschäftsreise 2. Klasse 84€ inkl. 7% MwSt", "4673", "6673", 7, 100, "Reisekosten Bahn"),
-        ("Hotelübernachtung auf Dienstreise 130€ netto zzgl. 7% MwSt", "4660", "6660", 7, 100, "Hotelübernachtung"),
+        ("Hotelübernachtung auf Dienstreise 130€ netto zzgl. 7% MwSt", "4676", "6680", 7, 100, "Hotelübernachtung"),
         ("Software-Abonnement Adobe Creative Cloud 65€ netto", "4964", "6837", 19, 100, "EDV SaaS Software"),
         ("Kontoführungsgebühren Geschäftskonto 12€ steuerfrei", "4970", "6855", 0, 100, "Bankgebühren Geldverkehr")
     ]

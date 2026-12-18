@@ -165,9 +165,9 @@ Maps natural language expense descriptions to standard German 4-digit chart acco
 - **Treibstoff & Kfz-Kosten:** SKR03 `4530`, SKR04 `6530`
 - **Telekommunikation & Internet:** SKR03 `4920`, SKR04 `6805`
 - **Reisekosten Fahrt (Bahn 7% MwSt):** SKR03 `4673`, SKR04 `6673`
-- **Reisekosten Hotel (Übernachtung 7% MwSt):** SKR03 `4660`, SKR04 `6660`
-- **Fachliteratur (7% MwSt):** SKR03 `4940`, SKR04 `6815`
-- **Bankgebühren (0% steuerfrei):** SKR03 `4970` / `2100`, SKR04 `6855` / `7300`
+- **Reisekosten Hotel (Übernachtung 7% MwSt):** SKR03 `4676`, SKR04 `6680`
+- **Fachliteratur (7% MwSt):** SKR03 `4940`, SKR04 `6820`
+- **Bankgebühren (0% steuerfrei):** SKR03 `4970`, SKR04 `6855`
 
 ### 5. GoBD § 14 Abs. 4 UStG Pre-Audit Inspector
 Pre-screens incoming supplier invoices for all 10 statutory mandatory fields to prevent tax auditors from disallowing input VAT deduction (*Vorsteuerabzug*):

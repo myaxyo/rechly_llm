@@ -177,8 +177,8 @@ def match_skr_account_from_receipt(receipt_data: Dict[str, Any]) -> Dict[str, An
     if any(k in text_corpus for k in ["hotel", "übernachtung", "beherbergung", "motel", "unterkunft"]):
         return {
             "category": "Reisekosten Unternehmer (Übernachtungsaufwand)",
-            "skr03_account": "4660",
-            "skr04_account": "6660",
+            "skr03_account": "4676",
+            "skr04_account": "6680",
             "vat_rate": 7,
             "deductible_percent": 100,
             "legal_note": "Übernachtungsleistungen unterliegen gem. § 12 Abs. 2 Nr. 11 UStG dem ermäßigten Steuersatz von 7%."
@@ -232,7 +232,7 @@ def match_skr_account_from_receipt(receipt_data: Dict[str, Any]) -> Dict[str, An
     return {
         "category": "Sonstige betriebliche Aufwendungen",
         "skr03_account": "4980",
-        "skr04_account": "6855",
+        "skr04_account": "6850",
         "vat_rate": int(vat_rate) if vat_rate in [19, 7, 0] else 19,
         "deductible_percent": 100,
         "legal_note": "Betriebsausgabe 100% abzugsfähig."
