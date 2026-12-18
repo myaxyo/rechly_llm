@@ -58,10 +58,32 @@ def pct_steps(rate, base):
     if rate == 19:
         fifth, one = base / 5, base / 100
         return f"20 % von {de(base)} sind {num(fifth)}, minus 1 % ({num(one)}) = {eur(v)}", v
-    if rate > 10 and rate != 20:
-        ten, rest = base / 10, rate - 10
-        return f"10 % sind {num(ten)}, {num(rest)} % sind {num(base * rest / 100)}, zusammen {eur(v)}", v
-    return f"{de(base)} × {num(rate)} ÷ 100 = {eur(v)}", v
+    if rate % 10 == 0:
+        ten, times = base / 10, rate / 10
+        return f"10 % sind {num(ten)}" + (f", mal {num(times)} = {eur(v)}" if times > 1 else f", also {eur(v)}"), v
+    if rate > 10:
+        big = rate // 10 * 10
+        return f"{num(big)} % sind {num(base * big / 100)}, {num(rate - big)} % sind {num(base * (rate - big) / 100)}, zusammen {eur(v)}", v
+    return f"1 % sind {num(base / 100)}, mal {num(rate)} = {eur(v)}", v
+
+
+def div_steps(g, f, n):
+    """g ÷ f digit by digit: take away the biggest easy multiple of f until nothing is left."""
+    rest, lines, parts = g, [f"{de(g)} ÷ {num(f)}, Schritt für Schritt:"], []
+    place = D(1000)
+    while place >= CENT:
+        digit = int((n - sum(parts, D(0))) / place)
+        if digit:
+            part = digit * place
+            rest_new = rest - part * f
+            if abs(rest_new) < CENT and part != 0 and sum(parts, part) == n:
+                rest_new = D(0)  # only rounding is left
+            lines.append(f"{num(part)} × {num(f)} = {num(part * f)}, Rest {num(rest)} − {num(part * f)} = {num(rest_new)}")
+            parts.append(part)
+            rest = rest_new
+        place /= 10
+    lines.append(" + ".join(num(x) for x in parts) + f" = {de(n)}" if len(parts) > 1 else f"Ergebnis: {de(n)}")
+    return lines
 
 
 def add_steps(vals):
@@ -165,14 +187,11 @@ def total(rng, test):
 def net(rng, test):
     n, rate = price(rng, 20, 2500), D(rng.choice([19, 19, 7]))
     g = r2(n * (100 + rate) / 100)
-    f = num((100 + rate) / 100)
-    tax = g - n
     q = rng.choice([f"Auf dem Bon stehen {short(g)} € inklusive {rate} % MwSt. Was war der Preis ohne Steuer?",
                     f"Der Kunde hat {short(g)} € bezahlt, darin stecken {rate} Prozent Umsatzsteuer. Nettobetrag?"] if test else
                    [f"Wie viel netto sind {short(g)} € brutto bei {rate} %?", f"Rechne {short(g)} € brutto auf netto um ({rate} % MwSt).",
                     f"{short(g)} € inkl. {rate} % Umsatzsteuer, wie hoch ist der Nettobetrag?"])
-    s, _ = pct_steps(rate, n)
-    return out("net", q, [f"{de(g)} ÷ {f} = {de(n)}", f"Probe: {rate} % auf {de(n)} sind {de(tax)}, {de(n)} + {de(tax)} = {de(g)}"], "Netto", n)
+    return out("net", q, div_steps(g, (100 + rate) / 100, n), "Netto", n)
 
 
 KINDS = {"gross": (gross, 3), "hours": (hours, 4), "items": (items, 4), "percent": (percent, 2), "discount": (discount, 3), "total": (total, 2), "net": (net, 2)}

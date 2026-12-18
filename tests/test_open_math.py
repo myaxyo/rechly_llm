@@ -21,6 +21,8 @@ def test_every_equation_is_right():
                 result = {"+": a + b, "−": a - b, "×": a * b, "÷": a / b if op == "÷" else 0}[op]
                 assert abs(result - value(c)) < 0.0061, line
                 checked += 1
+            for a, b, c in re.findall(rf"Rest ({N}) − ({N}) = (-?{N})", line):
+                assert abs(value(a) - value(b) - value(c)) < 0.0101, line
     assert checked > 3000
     assert {p["kind"] for p in rows} == set(KINDS)
 

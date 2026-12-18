@@ -128,7 +128,8 @@ def check_tools(ref_msg, out_msg):
             if k in ("description", "notes", "payment_terms", "name") and isinstance(v, str) and len(v) > 25:
                 continue
             if k == "items":
-                ov = oargs.get("items") or []
+                ov = oargs.get("items")
+                ov = ov if isinstance(ov, list) else []
                 checks.append(("items_count", len(ov) == len(v)))
                 for i, (a, b) in enumerate(zip(v, ov + [{}] * len(v))):
                     b = b if isinstance(b, dict) else {}
@@ -157,7 +158,8 @@ def check_legacy(domain, prompt, ref, out):
                 checks.append((f, num_eq(o.get(f), r.get(f))))
         elif domain == "domain_6_xrechnung":
             checks.append(("buyer_reference", str(o.get("buyer_reference")) == str(r.get("buyer_reference"))))
-            ri, oi = r.get("line_items", []), o.get("line_items") or []
+            ri, oi = r.get("line_items", []), o.get("line_items")
+            oi = oi if isinstance(oi, list) else []
             checks.append(("item_count", len(oi) == len(ri)))
             for k, (a, b) in enumerate(zip(ri, oi + [{}] * len(ri))):
                 b = b if isinstance(b, dict) else {}
@@ -208,6 +210,8 @@ def query(model, messages, tools, url, num_ctx, default_think=False):
     if res.status_code == 400 and "think" in res.text:
         body.pop("think", None)
         res = requests.post(f"{url}/api/chat", json=body, timeout=900)
+    if res.status_code == 500:  # Ollama could not parse a malformed tool call: the user gets an error, so it counts as wrong
+        return {"role": "assistant", "content": "", "error": res.text[:300]}, {}
     res.raise_for_status()
     data = res.json()
     return data["message"], data

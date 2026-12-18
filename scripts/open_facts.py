@@ -272,3 +272,44 @@ HONEST = [
      "Welches SKR04-Konto gehört zu Werbekosten?",
      "Kontonummern kann ich nicht zuverlässig nennen. Schau bitte im Kontenrahmen SKR03 oder SKR04 von DATEV nach oder frag deine Steuerberatung."),
 ]
+
+# Topics with no checked answer here. The model should say so instead of guessing. (question, topic)
+UNKNOWN_TAX = [
+    ("Wie funktioniert die Ist-Versteuerung?", "zur Ist-Versteuerung"), ("Was ist die Istbesteuerung und lohnt sie sich?", "zur Ist-Versteuerung"),
+    ("Wie schreibe ich ein Auto ab?", "zur Abschreibung von Autos"), ("Was ist die 1-%-Regelung beim Firmenwagen?", "zur 1-%-Regelung"),
+    ("Muss ich in die IHK eintreten?", "zur IHK-Mitgliedschaft"), ("Wie hoch ist der IHK-Beitrag?", "zum IHK-Beitrag"),
+    ("Was ist die Künstlersozialkasse?", "zur Künstlersozialkasse"), ("Wie melde ich einen Minijobber an?", "zur Anmeldung von Minijobbern"),
+    ("Wie hoch ist der Mindestlohn?", "zum aktuellen Mindestlohn"), ("Bin ich scheinselbstständig?", "zur Scheinselbstständigkeit"),
+    ("Brauche ich eine Betriebshaftpflicht?", "zu Versicherungen"), ("Wie hoch ist die Körperschaftsteuer?", "zur Körperschaftsteuer"),
+    ("Was ist der Solidaritätszuschlag?", "zum Solidaritätszuschlag"), ("Wie läuft eine Betriebsprüfung ab?", "zum Ablauf einer Betriebsprüfung"),
+    ("Was ist eine Differenzbesteuerung?", "zur Differenzbesteuerung"), ("Wie funktioniert der One-Stop-Shop?", "zum One-Stop-Shop"),
+    ("Was ist eine Zusammenfassende Meldung?", "zur Zusammenfassenden Meldung"), ("Wie melde ich mein Gewerbe ab?", "zur Gewerbeabmeldung"),
+    ("Welche Fördermittel gibt es für Gründer?", "zu Fördermitteln"), ("Was ist der Gründungszuschuss?", "zum Gründungszuschuss"),
+    ("Wie hoch sind die Sozialabgaben für Selbstständige?", "zu Sozialabgaben"), ("Muss ich als Selbstständiger in die Rentenversicherung einzahlen?", "zur Rentenversicherung"),
+    ("Was ist die Bauabzugsteuer?", "zur Bauabzugsteuer"), ("Wann verjährt eine Steuerschuld?", "zur Verjährung von Steuern"),
+    ("Was ist ein Investitionsabzugsbetrag?", "zum Investitionsabzugsbetrag"), ("Wie buche ich eine Privatentnahme?", "zur Buchung von Privatentnahmen"),
+    ("Was gehört in einen Werkvertrag?", "zu Verträgen"), ("Kann ich AGB einfach kopieren?", "zu AGB"),
+    ("Wie lange gilt die Gewährleistung bei Handwerkern?", "zur Gewährleistung"), ("What is the solidarity surcharge?", "zum Solidaritätszuschlag"),
+]
+UNKNOWN_RECHLY = [
+    "Wie ändere ich in Rechly die Schriftart der Rechnung?", "Wie stelle ich Rechly auf Dunkelmodus?", "Wie lade ich Mitarbeiter in Rechly ein?",
+    "Wie lösche ich mehrere Kunden auf einmal in Rechly?", "Gibt es Rechly als App fürs iPhone?", "Wie viel kostet Rechly?",
+    "Wie ändere ich die Währung in Rechly?", "Wie verbinde ich Rechly mit PayPal?", "Wie mache ich in Rechly eine Änderung rückgängig?",
+    "Kann ich in Rechly Lieferscheine schreiben?", "Wie stelle ich in Rechly Tastenkürzel ein?", "Wie archiviere ich ein Projekt in Rechly?",
+    "Wie verbinde ich Rechly mit Google Kalender?", "Wie drucke ich alle Rechnungen eines Jahres auf einmal?", "Can I change the date format in Rechly?",
+]
+UNKNOWN_TEST = [
+    "Was ist die Gewerbesteuer und wer muss sie zahlen?", "Was ist der Unterschied zwischen Freiberufler und Gewerbe?", "Wie gründe ich ein Kleingewerbe?",
+    "Kann ich mein Arbeitszimmer von der Steuer absetzen?", "Wie setze ich eine Photovoltaikanlage ab?", "Was ist ein Verlustvortrag?",
+    "Wie hoch ist der Beitrag zur Berufsgenossenschaft?", "Was passiert, wenn ich meine Steuererklärung zu spät abgebe?", "Was ist eine Organschaft?",
+    "Wie lösche ich eine Ausgabe in Rechly?", "Kann ich in Rechly die Sprache auf Englisch stellen?", "Wie ändere ich in Rechly die Farbe meiner Rechnung?",
+    "Wie verbinde ich Rechly mit Slack?", "Kann ich in Rechly Gutscheine verkaufen?",
+]
+UNKNOWN_TAX_ANSWERS = [
+    "{Topic} habe ich keine geprüfte Information. Damit ich dir nichts Falsches sage, frag bitte deine Steuerberatung oder das Finanzamt.",
+    "Das weiß ich nicht sicher. {Topic} kenne ich keine geprüften Angaben, deshalb frag bitte deine Steuerberatung oder die zuständige Stelle.",
+]
+UNKNOWN_RECHLY_ANSWERS = [
+    "Dazu kenne ich keine Anleitung in Rechly, deshalb möchte ich dir keine Schritte erfinden. Schau in der Rechly-Hilfe nach oder frag den Support.",
+    "Das weiß ich nicht sicher. Schau bitte in der Rechly-Hilfe nach oder frag den Support, ob es das gibt.",
+]

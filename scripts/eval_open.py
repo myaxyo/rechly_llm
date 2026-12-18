@@ -18,10 +18,11 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_rechly_dataset import SYSTEM  # noqa: E402
-from open_facts import HONEST, HOWTO, TAX, UNSURE  # noqa: E402
+from open_facts import HONEST, HOWTO, TAX, UNKNOWN_TEST, UNSURE  # noqa: E402
 from open_math import problems  # noqa: E402
 
 NUMBER = re.compile(r"\d[\d.]*(?:,\d+)?")
+UNKNOWN_OK = r"(?i)keine (geprüfte|gesicherte|verlässliche|Anleitung)|weiß ich nicht|nicht sicher|kenne ich (nicht|keine)|Steuerberat|Finanzamt fragen|Support"
 GROUNDED = "Beantworte die Frage nur mit diesen Informationen. Steht die Antwort nicht darin, sag das.\n\n{text}\n\nFrage: {q}"
 
 
@@ -39,6 +40,7 @@ def cases(seed=99):
     out += [{"group": "howto", "q": q, "must": must, "never": never} for _, q, _, must, never in HOWTO]
     out += [{"group": "honest", "q": q, "must": [UNSURE], "never": []} for _, q, _ in HONEST]
     pool = TAX + HOWTO
+    out += [{"group": "unknown", "q": q, "must": [UNKNOWN_OK], "never": []} for q in UNKNOWN_TEST]
     for i, e in enumerate(rng.sample(pool, 30)):
         ok = i % 3 != 0
         text = "\n\n".join(grounded_prompt(rng, e, pool, ok))

@@ -21,7 +21,8 @@ from build_general_set import FACTS as OLD_FACTS  # noqa: E402
 from build_rechly_dataset import SYSTEM  # noqa: E402
 from eval_open import GROUNDED, cases, grounded_prompt  # noqa: E402
 from mix_rechly_v4 import NO, YES, kept, read, status_records, write  # noqa: E402
-from open_facts import HONEST, HOWTO, TAX  # noqa: E402
+from open_facts import (HONEST, HOWTO, TAX, UNKNOWN_RECHLY, UNKNOWN_RECHLY_ANSWERS, UNKNOWN_TAX,  # noqa: E402
+                        UNKNOWN_TAX_ANSWERS)
 from open_math import problems  # noqa: E402
 
 QUESTIONS = Path("data/sources/open_questions.txt")
@@ -59,10 +60,14 @@ def chat(rng, q, a):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, default=Path("data/generated/rechly_v5"))
+    ap.add_argument("--round", type=int, choices=[5, 6], default=5, help="6: more app tasks, topics without an answer, fewer facts")
     args = ap.parse_args()
+    if args.round == 6 and args.out.name == "rechly_v5":
+        args.out = args.out.with_name("rechly_v6")
+    n_facts, n_maths, n_text, n_general, n_tasks = (3, 900, 220, 200, 650) if args.round == 5 else (1, 420, 100, 300, 1150)
     entries = [(e[0], e[1], e[2]) for e in TAX + HOWTO + HONEST]
 
-    rng = random.Random(5)
+    rng = random.Random(args.round)
     more = more_questions(QUESTIONS)
     if set(more) != {train[0] for train, _, _ in entries}:
         raise SystemExit(f"Headings without a match: {set(more) ^ {train[0] for train, _, _ in entries}}")
@@ -78,13 +83,16 @@ def main():
         parts[name] += len(items)
         rows.extend(items)
 
-    for _ in range(3):  # three passes: these few answers have to be remembered
+    for _ in range(n_facts):  # several passes: these few answers have to be remembered
         add("facts", [chat(rng, q, a) for a, qs in questions.items() for q in qs])
-    add("maths", [chat(rng, p["q"], p["a"]) for p in problems(rng, 900, "train")])
+    if args.round == 6:
+        tax = [chat(rng, q, rng.choice(UNKNOWN_TAX_ANSWERS).format(Topic=t[0].upper() + t[1:])) for q, t in UNKNOWN_TAX * 2]
+        add("unknown", tax + [chat(rng, q, rng.choice(UNKNOWN_RECHLY_ANSWERS)) for q in UNKNOWN_RECHLY * 2])
+    add("maths", [chat(rng, p["q"], p["a"]) for p in problems(rng, n_maths, "train")])
 
     pool = TAX + HOWTO
     grounded = []
-    for i in range(220):
+    for i in range(n_text):
         e = rng.choice(pool)
         ok = i % 3 != 0
         text = "\n\n".join(grounded_prompt(rng, e, pool, ok))
@@ -93,9 +101,9 @@ def main():
 
     old = {a for _, a in OLD_FACTS}
     general = [r for r in read(Path("data/generated/general/train.jsonl")) if r["messages"][-1]["content"] not in old]
-    add("general", rng.sample(general, min(200, len(general))))
-    add("tasks", [r for r, t in rng.sample([x for x in kept(Path("data/generated/rechly_v2/train.jsonl")) if x[1] != "help"], 650)])
-    add("confirm", status_records(51, {"yes": 75, "done": 20, "failed": 15, "no": 25}, YES, NO))
+    add("general", rng.sample(general, min(n_general, len(general))))
+    add("tasks", [r for r, t in rng.sample([x for x in kept(Path("data/generated/rechly_v2/train.jsonl")) if x[1] != "help"], n_tasks)])
+    add("confirm", status_records(args.round * 10 + 1, {"yes": 75, "done": 20, "failed": 15, "no": 25}, YES, NO))
 
     asked = {r["messages"][-2]["content"] for r in rows}
     leaked = asked & {c["q"] for c in cases()}
