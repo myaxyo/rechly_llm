@@ -1,7 +1,40 @@
-# Rechly v2 to v4: small fine-tuned models for the Rechly apps
+# Rechly v2 to v6: small fine-tuned models for the Rechly apps
 
-> **Current model: `rechly-v4-2b`** (local, not published). The 0.8B was dropped after round 3
-> to concentrate on one model. The round 1 (v2) numbers are kept below for comparison.
+> **Current model: `rechly-v6-2b`**, published as `jonprompter/rechly-v6-2b` on Ollama and
+> Hugging Face. The 0.8B was dropped after round 3 to concentrate on one model. Older rounds are
+> kept below for comparison.
+
+> **Disclaimer:** the model can be wrong. It is not tax, legal or accounting advice. Check every
+> result, and do not use it to calculate amounts.
+
+## Round 5 and 6 results
+
+Through Ollama on an M1 Pro. The app tests are the same 203 cases as in round 4. The question test
+(`scripts/eval_open.py`) uses wordings that are not in training.
+
+| | rechly-v6-2b | rechly-v5-2b | rechly-v4-2b | Qwen3.5 2B |
+| :--- | ---: | ---: | ---: | ---: |
+| App tasks | 185/203 | 177/203 | **188/203** | not tested |
+| Asks before changing a status | 75/75 | 75/75 | 75/75 | not tested |
+| Questions, all | **176/211** | 173/211 | 66/211 | 49/211 |
+| – maths | 102/120 | 96/120 | 33/120 | 25/120 |
+| – German tax basics | 24/31 | 27/31 | 10/31 | 6/31 |
+| – how to use Rechly | 18/22 | 16/22 | 3/22 | 2/22 |
+| Admits it when a topic was never trained | 9/14 | not tested | not tested | not tested |
+
+Known limits:
+
+- About 1 in 7 calculations is wrong, also the totals in overdue replies (4 of 10). Calculate in code.
+- It still invents answers on some topics it never learned. Giving it a checked text to answer from
+  works better than asking it directly.
+- It has not been tested on a weak device.
+
+What changed:
+
+- **Round 5** added worked maths, checked tax basics and how-to answers (`open_math.py`,
+  `open_facts.py`). App tasks got worse.
+- **Round 6** used more app tasks, taught division and percentages in small steps, and added topics
+  where the right answer is "I have no checked information".
 
 ## Round 4 results
 
@@ -95,7 +128,7 @@ Some caveats:
 
 ## Using it from the apps
 
-- Web (`/v1/chat/completions`): works with `rechly-v4-2b` as it is. The v2 and v3 2B
+- Web (`/v1/chat/completions`): works with `rechly-v6-2b` as it is. The v2 and v3 2B
   models can return empty replies here.
 - Desktop (`/api/generate` with `format: "json"`): add `think: false` to the request.
   Ollama turns thinking on for Qwen3.5 by default, and JSON mode then sends the whole
@@ -119,6 +152,9 @@ For the current model, continue with:
 scripts/run_rechly_v3.sh                         # round 3 (also trains the dropped 0.8B)
 venv/bin/python scripts/mix_rechly_v4.py         # data/generated/rechly_v4/
 scripts/run_rechly_v4.sh                         # train, package and test round 4
+venv/bin/python scripts/build_open_set.py --round 5 && scripts/run_rechly_round.sh 5
+venv/bin/python scripts/build_open_set.py --round 6 && scripts/run_rechly_round.sh 6
+venv/bin/python scripts/publish_rechly.py --name rechly-v6-2b --base Qwen/Qwen3.5-2B --user jonprompter
 ```
 
 `train_rechly.py` wraps `mlx_lm lora` with two additions:

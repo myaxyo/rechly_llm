@@ -64,15 +64,23 @@ ollama create rechly-de-0.5b -f Modelfile.0.5b
 
 ---
 
-## 🆕 Rechly v4 2B (fine-tuned, Apache 2.0, not published yet)
+## 🆕 Rechly v6 2B (fine-tuned, Apache 2.0)
 
-The `rechly-de-*` tiers above are base Qwen2.5 models with a long system prompt. **`rechly-v4-2b`** is fine-tuned on every AI call the Rechly web and desktop apps make, plus the 14 Rechly MCP tools and the help guides. It runs with a much shorter prompt.
+```bash
+ollama run jonprompter/rechly-v6-2b
+```
 
-| Held-out test (203 cases) | rechly-v4-2b | rechly-de-1.5b |
-| :--- | ---: | ---: |
-| Fully correct | **93%** | 14% |
+The `rechly-de-*` tiers above are base Qwen2.5 models with a long system prompt. **`rechly-v6-2b`** ([Hugging Face](https://huggingface.co/jonprompter/rechly-v6-2b)) is fine-tuned on every AI call the Rechly web and desktop apps make, plus the 14 Rechly MCP tools and the help guides. It runs with a much shorter prompt.
 
-It is made for Rechly tasks. Sums and account numbers belong in code, and it is not a tax adviser. See [docs/RECHLY_V2.md](docs/RECHLY_V2.md) for limits, training data, app integration notes and how to rebuild it.
+| Test | rechly-v6-2b | rechly-de-1.5b | Qwen3.5 2B |
+| :--- | ---: | ---: | ---: |
+| Rechly app tasks, fully correct | **185/203 (91%)** | 29/203 (14%) | not tested |
+| Maths, tax basics and how-to questions | **176/211 (83%)** | not tested | 49/211 (23%) |
+| Asks before changing a status | 75/75 | not tested | not tested |
+
+> **⚠️ Disclaimer:** this model can be wrong. It is not tax, legal or accounting advice and does not replace a tax adviser (keine Steuer- oder Rechtsberatung). About 1 in 7 calculations is wrong, and it can invent answers on topics it was not trained on. Check every result before you use it, and calculate amounts in code. Provided "as is", without warranty.
+
+See [docs/RECHLY_V2.md](docs/RECHLY_V2.md) for all results, limits, training data, app integration notes and how to rebuild it.
 
 ---
 

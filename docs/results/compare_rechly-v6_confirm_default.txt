@@ -1,0 +1,6 @@
+
+task                                        rechly-v6-2b
+tools                                      75/75  100.0%
+TOTAL                                      75/75  100.0%
+(cases fully correct / checks passed)
+rechly-v6-2b: {'seconds': 151.0, 'avg_prompt_tokens': 2074, 'prompt_tok_per_s': 2015.4, 'gen_tok_per_s': 70.4}

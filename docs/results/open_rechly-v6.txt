@@ -1,0 +1,1 @@
+rechly-v6-2b {'TOTAL': '185/225', 'from_text': '17/20', 'honest': '8/8', 'howto': '18/22', 'maths': '102/120', 'maths_discount': '16/18', 'maths_gross': '18/18', 'maths_hours': '21/24', 'maths_items': '21/24', 'maths_net': '8/12', 'maths_percent': '7/12', 'maths_total': '11/12', 'not_in_text': '7/10', 'tax': '24/31', 'unknown': '9/14'} empty 0

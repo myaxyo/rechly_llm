@@ -1,0 +1,1 @@
+qwen3.5:2b {'TOTAL': '49/211', 'from_text': '8/20', 'honest': '3/8', 'howto': '2/22', 'maths_discount': '5/18', 'maths_gross': '6/18', 'maths_hours': '2/24', 'maths_items': '6/24', 'maths_net': '0/12', 'maths_percent': '1/12', 'maths_total': '5/12', 'not_in_text': '5/10', 'tax': '6/31'}
