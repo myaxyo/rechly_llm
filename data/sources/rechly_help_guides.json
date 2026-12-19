@@ -1,0 +1,2746 @@
+{
+ "reviewed": "2026-11-18",
+ "guides": [
+  {
+   "slug": "erste-schritte",
+   "title": "Deine erste Rechnung",
+   "category": "Einstieg",
+   "minutes": 5,
+   "description": "Vom Einrichten der Firma bis zur geprüften Rechnung: ein kurzer Start ohne unnötige Zusatzfunktionen.",
+   "sections": [
+    {
+     "id": "vorbereiten",
+     "title": "1. Das brauchst du zum Start",
+     "paragraphs": [
+      "Halte deine Firmendaten, die Rechnungsadresse des Kunden, eine Leistungsbeschreibung, Preis, Leistungsdatum und Zahlungsziel bereit. Kläre, ob und mit welchem Steuersatz du Umsatzsteuer berechnest.",
+      "Im Web meldest du dich mit deinem Rechly-Konto an. Die eigenständige Desktop-App richtest du auf deinem Rechner ein. Projekte, Terminbuchung und KI brauchst du für die erste Rechnung nicht."
+     ],
+     "links": [
+      {
+       "label": "Web und Desktop vergleichen",
+       "href": "/hilfe/web-und-desktop"
+      },
+      {
+       "label": "Web-Konto anlegen",
+       "href": "/register"
+      }
+     ]
+    },
+    {
+     "id": "firma",
+     "title": "2. Firma einrichten",
+     "steps": [
+      "Öffne Einstellungen → Firma und ergänze die geforderten Kontakt-, Adress- und Zahlungsdaten.",
+      "Prüfe Steuernummer bzw. Umsatzsteuer-ID und die Kleinunternehmer-Einstellung. Aktiviere sie nur, wenn sie für dein Unternehmen zutrifft.",
+      "Ein Logo und erweiterte E-Rechnungsangaben sind optional. Speichere die Daten und öffne die Einstellungen erneut, um sie zu kontrollieren."
+     ],
+     "links": [
+      {
+       "label": "Firmeneinstellungen öffnen",
+       "href": "/dashboard/settings"
+      }
+     ]
+    },
+    {
+     "id": "kunde",
+     "title": "3. Kunden anlegen",
+     "steps": [
+      "Öffne Kunden → Neuer Kunde. Wähle Firma oder Privatperson und trage die Rechnungsadresse ein.",
+      "Erfasse bei Bedarf eine E-Mail-Adresse. Eine abweichende Lieferadresse legst du unter Erweiterte E-Rechnungsangaben → Lieferort hinzufügen an.",
+      "Speichere den Kunden. Zusätzliche Kennungen wie GLN oder Leitweg-ID brauchst du nur, wenn der Empfänger sie verlangt."
+     ],
+     "links": [
+      {
+       "label": "Kunden öffnen",
+       "href": "/dashboard/clients"
+      }
+     ]
+    },
+    {
+     "id": "positionen",
+     "title": "4. Rechnung erstellen",
+     "steps": [
+      "Öffne Neue Rechnung und wähle den Kunden aus.",
+      "Füge eine freie Position oder ein gespeichertes Produkt hinzu. Beschreibe die Leistung, wähle Menge und Einheit und trage den Einzelpreis ein. In den Preisfeldern funktionieren 1,25 und 1.25.",
+      "Prüfe den Umsatzsteuersatz jeder Position. Beispiel: 2 Stück zu 1,25 € netto ergeben 2,50 € netto; Umsatzsteuer kommt abhängig vom gewählten Satz hinzu.",
+      "Kontrolliere Rechnungsnummer, Rechnungsdatum, Leistungsdatum bzw. Leistungszeitraum, Zahlungsziel und Summen. Erstelle die Rechnung erst nach dieser Prüfung."
+     ],
+     "links": [
+      {
+       "label": "Neue Rechnung öffnen",
+       "href": "/dashboard/invoices/create"
+      }
+     ]
+    },
+    {
+     "id": "versenden",
+     "title": "5. Prüfen, exportieren und übergeben",
+     "paragraphs": [
+      "Öffne die Rechnung und ihre PDF-Vorschau. Prüfe Absender, Empfänger, Bankverbindung, Positionen, Steuern und Endbetrag. Lade das gewünschte Format herunter und übermittle es an den Kunden. Ein Statuswechsel allein versendet keine E-Mail.",
+      "Benötigt der Empfänger eine E-Rechnung, wähle das passende XML- oder ZUGFeRD-Format. Ein gewöhnliches PDF ist keine strukturierte E-Rechnung. Bewahre die tatsächlich übermittelte Datei auf."
+     ],
+     "links": [
+      {
+       "label": "Rechnungen im Alltag",
+       "href": "/hilfe/rechnungen-und-angebote"
+      },
+      {
+       "label": "E-Rechnung und Aufbewahrung",
+       "href": "/hilfe/e-rechnung-und-aufbewahrung"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "fehlerbehebung",
+    "datensicherung-und-umzug"
+   ]
+  },
+  {
+   "slug": "rechnungen-und-angebote",
+   "title": "Rechnungen, Angebote und Zahlungen",
+   "category": "Arbeitsalltag",
+   "minutes": 6,
+   "description": "Produkte wiederverwenden, Angebote umwandeln, wiederkehrende Rechnungen vorbereiten und Zahlungen verfolgen.",
+   "sections": [
+    {
+     "id": "stammdaten",
+     "title": "Produkte und Leistungen wiederverwenden",
+     "paragraphs": [
+      "Speichere wiederkehrende Leistungen unter Produkte & Leistungen mit Bezeichnung, Einzelpreis, Einheit und Steuersatz. Wähle sie beim Erstellen einer Rechnung oder eines Angebots aus. Prüfe die übernommenen Werte für den konkreten Auftrag.",
+      "Rechnungen lassen sich duplizieren oder als Vorlage speichern. Kontrolliere bei jeder Wiederverwendung Kunde, Nummer, Termine, Positionen und Zahlungsbedingungen. Eine Kopie ist ein neues Dokument."
+     ],
+     "links": [
+      {
+       "label": "Produkte & Leistungen",
+       "href": "/dashboard/products"
+      }
+     ]
+    },
+    {
+     "id": "angebote",
+     "title": "Vom Angebot zur Rechnung",
+     "steps": [
+      "Erstelle unter Angebote ein neues Angebot mit Kunde, Positionen, Gültigkeit und Zahlungsbedingungen.",
+      "Prüfe die Vorschau und übermittle das Angebot. Pflege den Status entsprechend der Rückmeldung des Kunden.",
+      "Nutze bei Annahme die Umwandlung in eine Rechnung. Kontrolliere die Rechnungsdaten vor der Ausgabe erneut; ein angenommenes Angebot ist noch keine Zahlung."
+     ],
+     "links": [
+      {
+       "label": "Angebote öffnen",
+       "href": "/dashboard/offers"
+      }
+     ]
+    },
+    {
+     "id": "nummern",
+     "title": "Rechnungsnummern und Leistungszeitraum",
+     "paragraphs": [
+      "Unter Einstellungen kannst du den Nummernkreis konfigurieren. Die nächste Nummer und ihre Vorschau helfen dir, an bestehende Rechnungen anzuschließen. Prüfe den Nummernkreis besonders nach einem Import; bereits vergebene Nummern dürfen nicht erneut verwendet werden.",
+      "Nutze das Leistungsdatum für einen einzelnen Leistungstag und einen Zeitraum von–bis für längere Leistungen. Bei unterschiedlichen Leistungen kannst du abweichende Daten je Position erfassen. Rechnungsdatum und Leistungsdatum sind nicht automatisch dasselbe."
+     ]
+    },
+    {
+     "id": "wiederkehrend",
+     "title": "Wiederkehrende Rechnungen im Web",
+     "steps": [
+      "Öffne Wiederk. Rechnungen und lege eine Vorlage mit Kunde, Leistungen, Intervall und nächster Fälligkeit an.",
+      "Kontrolliere fällige Vorlagen in der Übersicht. Mit Jetzt generieren erstellst du die nächste Rechnung.",
+      "Prüfe die erzeugte Rechnung vor dem Versand. Verlasse dich ohne bestätigte Einrichtung nicht auf einen unbeaufsichtigten Versand oder Hintergrundlauf."
+     ],
+     "links": [
+      {
+       "label": "Wiederkehrende Rechnungen",
+       "href": "/dashboard/recurring"
+      }
+     ]
+    },
+    {
+     "id": "zahlungen",
+     "title": "Status, Teilen und Korrekturen",
+     "paragraphs": [
+      "Setze eine Rechnung erst auf Bezahlt, wenn du den tatsächlichen Zahlungseingang geprüft hast. Ein GiroCode vereinfacht die Überweisung, bestätigt aber keine Zahlung.",
+      "Im Web kannst du über Link teilen einen öffentlichen Rechnungslink erzeugen und über Link deaktivieren wieder sperren. Jeder mit diesem Link kann die freigegebenen Rechnungsdaten sehen; teile ihn gezielt mit dem Empfänger.",
+      "Bearbeite einen Entwurf, solange du ihn noch prüfst. Eine bereits ausgegebene Rechnung solltest du nicht stillschweigend überschreiben oder löschen. Kläre den passenden Storno- oder Berichtigungsbeleg; der Status Storniert allein ersetzt diesen nicht."
+     ],
+     "links": [
+      {
+       "label": "Zahlungen abgleichen",
+       "href": "/hilfe/ausgaben-und-bank"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "erste-schritte",
+    "e-rechnung-und-aufbewahrung",
+    "ki-assistenten-verbinden"
+   ]
+  },
+  {
+   "slug": "ausgaben-und-bank",
+   "title": "Ausgaben erfassen und Zahlungen abgleichen",
+   "category": "Arbeitsalltag",
+   "minutes": 4,
+   "description": "Belege mit geprüften Beträgen erfassen und im Web Kontoauszüge per CSV mit Rechnungen abgleichen.",
+   "sections": [
+    {
+     "id": "ausgaben",
+     "title": "Eine Ausgabe erfassen",
+     "steps": [
+      "Öffne Ausgaben und lege einen Beleg mit Lieferant, Datum, Bruttobetrag und passendem Steuersatz an.",
+      "Ergänze Beschreibung, Kategorie und Zahlungsart. Lade bei Bedarf den zugehörigen Beleg hoch.",
+      "Vergleiche Netto-, Steuer- und Bruttobetrag mit dem Original. Wenn KI oder OCR Werte vorschlägt, prüfe insbesondere Dezimalstellen, Datum und Steuersatz vor dem Speichern."
+     ],
+     "note": "Eine Ausgabenkategorie ist noch keine geprüfte steuerliche Kontierung. Behalte den Originalbeleg und stimme die steuerliche Behandlung bei Bedarf mit deiner Steuerberatung ab.",
+     "links": [
+      {
+       "label": "Ausgaben öffnen",
+       "href": "/dashboard/expenses"
+      }
+     ]
+    },
+    {
+     "id": "kontoauszug",
+     "title": "Kontoauszug im Web importieren",
+     "steps": [
+      "Exportiere die gewünschten Kontoumsätze als CSV aus deinem Onlinebanking.",
+      "Öffne Bankabgleich und wähle beim Import das passende angebotene Format, beispielsweise DKB, ING oder das generische CSV-Format.",
+      "Prüfe Datums- und Betragsformat sowie die importierten Umsätze. Importiere zunächst einen kleinen Zeitraum, bevor du größere Datenmengen übernimmst."
+     ],
+     "note": "Der CSV-Import benötigt keine Bank-Zugangsdaten. Eine direkte Live-Bankverbindung über FinTS oder einen Open-Banking-Anbieter ist damit nicht eingerichtet.",
+     "links": [
+      {
+       "label": "Bankabgleich öffnen",
+       "href": "/dashboard/bank"
+      }
+     ]
+    },
+    {
+     "id": "zuordnung",
+     "title": "Zahlungen richtig zuordnen",
+     "paragraphs": [
+      "Nutze den automatischen Abgleich als Unterstützung und kontrolliere die Zuordnung anhand von Rechnungsnummer, Betrag, Verwendungszweck und Kunde. Prüfe verbleibende Umsätze manuell.",
+      "Teilzahlungen, Sammelzahlungen, Gebühren oder Rückzahlungen können von der Rechnungssumme abweichen. Markiere eine Rechnung nicht allein deshalb als vollständig bezahlt, weil ein ähnlicher Umsatz gefunden wurde.",
+      "Berichte helfen beim Überblick. Ihre Summen ersetzen keine geprüfte EÜR, Umsatzsteuer-Voranmeldung oder Steuererklärung."
+     ]
+    }
+   ],
+   "related": [
+    "rechnungen-und-angebote",
+    "datensicherung-und-umzug"
+   ]
+  },
+  {
+   "slug": "termine",
+   "title": "Online-Terminbuchung einrichten",
+   "category": "Arbeitsalltag",
+   "minutes": 5,
+   "description": "Leistungen, Verfügbarkeit und Buchungshorizont einrichten und die Kundensicht mit freien Zeitfenstern prüfen.",
+   "sections": [
+    {
+     "id": "leistungen",
+     "title": "Leistungen und Verfügbarkeit vorbereiten",
+     "steps": [
+      "Öffne den Bereich Buchungen & Zeiten. Lege unter Leistungen die buchbaren Angebote mit Dauer und gegebenenfalls Preis an.",
+      "Ordne die zuständigen Mitarbeitenden zu und trage deren Verfügbarkeit ein. Berücksichtige Pausen, Abwesenheiten und Puffer zwischen Terminen.",
+      "Prüfe Zeitzone und bestehende Buchungen. Freie Zeitfenster ergeben sich aus Leistung, Dauer, Verfügbarkeit, Puffern und bereits belegten Zeiten."
+     ],
+     "links": [
+      {
+       "label": "Terminbereich öffnen",
+       "href": "/dashboard/termine/start"
+      }
+     ]
+    },
+    {
+     "id": "regeln",
+     "title": "Wie viele Tage im Voraus dürfen Kunden buchen?",
+     "paragraphs": [
+      "Unter den Buchungseinstellungen legt Horizont (Tage) fest, wie weit im Voraus ein Termin gebucht werden kann. Du kannst beispielsweise 7, 10 oder 30 Tage einstellen. Das ist eine rollierende Grenze, die sich mit dem aktuellen Datum verschiebt.",
+      "Vorlauf (Min.) bestimmt zusätzlich, wie kurzfristig ein Termin beginnen darf. Beispiel: Mit 1.440 Minuten Vorlauf und 30 Tagen Horizont sind sehr kurzfristige Termine ausgeschlossen, auch wenn im Kalender noch Platz wäre."
+     ],
+     "links": [
+      {
+       "label": "Buchungseinstellungen öffnen",
+       "href": "/dashboard/termine/einstellungen"
+      }
+     ]
+    },
+    {
+     "id": "kundensicht",
+     "title": "Öffentliche Buchungsseite testen",
+     "steps": [
+      "Aktiviere die öffentliche Buchungsseite, wenn Leistungen, Verfügbarkeit und Regeln fertig sind. Kopiere den angezeigten Buchungslink.",
+      "Öffne den Link in einem privaten Browserfenster. Wähle eine Leistung und kontrolliere, ob die erwarteten freien Zeitfenster sichtbar sind.",
+      "Buche einen Testtermin mit deinen eigenen Kontaktdaten. Prüfe den Termin im Verwaltungsbereich und die tatsächlich eingegangene Bestätigung. Entferne oder storniere den Testtermin anschließend.",
+      "Veröffentliche den Link erst nach diesem Test auf deiner Website oder in deiner Signatur."
+     ],
+     "note": "Die öffentliche Buchungsseite braucht einen erreichbaren Webserver. Der lokale Kalender einer offline laufenden Desktop-App macht für sich allein keine Termine im Internet buchbar."
+    },
+    {
+     "id": "keine-slots",
+     "title": "Warum werden keine freien Zeiten angezeigt?",
+     "bullets": [
+      "Die Leistung und die zugeordneten Mitarbeitenden müssen buchbar sein.",
+      "Die Verfügbarkeit muss für den gewählten Tag gelten; Urlaub, Pausen und bestehende Termine können Zeiten belegen.",
+      "Die gesamte Dauer einschließlich Puffer muss in das freie Zeitfenster passen.",
+      "Vorlauf, Buchungshorizont und Zeitzone müssen zum erwarteten Termin passen."
+     ],
+     "paragraphs": [
+      "Fehlt der Terminbereich vollständig, kann das Modul in deiner Installation deaktiviert sein. Kontaktiere dann den Betreiber deiner Installation."
+     ]
+    }
+   ],
+   "related": [
+    "web-und-desktop",
+    "fehlerbehebung"
+   ]
+  },
+  {
+   "slug": "projekte-und-zeiten",
+   "title": "Projekte, Aufgaben und Zeiterfassung",
+   "category": "Arbeitsalltag",
+   "minutes": 4,
+   "description": "Optionale Projektarbeit organisieren, Zeiten erfassen und daraus einen kontrollierten Rechnungsentwurf erstellen.",
+   "sections": [
+    {
+     "id": "projekt",
+     "title": "Ein Projekt anlegen",
+     "paragraphs": [
+      "Öffne Projekte & Aufgaben. Lege ein Projekt an und verknüpfe es bei Bedarf mit einem Kunden, Budget und Fälligkeitsdatum. Ergänze Aufgaben und pflege deren Bearbeitungsstatus.",
+      "Verantwortliche in Aufgaben dienen der Zuordnung. Ein eingetragener Name ist keine automatische Einladung oder Zugriffsfreigabe für eine andere Person."
+     ],
+     "links": [
+      {
+       "label": "Projekte & Aufgaben öffnen",
+       "href": "/dashboard/workspace"
+      }
+     ]
+    },
+    {
+     "id": "zeiten",
+     "title": "Zeit erfassen",
+     "steps": [
+      "Öffne Zeiterfassung, wähle das Projekt und beschreibe die Tätigkeit.",
+      "Erfasse die Dauer manuell oder starte einen Timer. Prüfe beim Stoppen Datum und tatsächliche Arbeitsdauer.",
+      "Trage den Stundensatz ein und markiere, ob die Zeit abrechenbar ist. Ein interner Kostensatz ist optional und dient deiner eigenen Kalkulation.",
+      "Prüfe die gespeicherten Einträge, bevor du sie zur Abrechnung auswählst."
+     ],
+     "links": [
+      {
+       "label": "Zeiterfassung öffnen",
+       "href": "/dashboard/workspace/time"
+      }
+     ]
+    },
+    {
+     "id": "abrechnung",
+     "title": "Zeiten abrechnen und Projektzahlen verstehen",
+     "paragraphs": [
+      "Wähle abrechenbare Einträge eines Projekts aus und erstelle einen Rechnungsentwurf. Kontrolliere Kunde, Dauer, Preise und Umsatzsteuer vor der Ausgabe. Bereits abgerechnete Einträge werden gegen eine erneute Abrechnung geschützt.",
+      "Projektberichte unterscheiden unter anderem erfasste Arbeit, interne Kosten, Ausgaben und Rechnungen. Ein geschätzter Deckungsbeitrag ist eine Orientierung für dein Projekt und kein steuerlicher Gewinnnachweis.",
+      "Diese Bereiche sind optional. Wenn sie in deiner Installation fehlen, kannst du weiterhin gewöhnliche Rechnungen erstellen."
+     ],
+     "links": [
+      {
+       "label": "Projektberichte öffnen",
+       "href": "/dashboard/workspace/reports"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "rechnungen-und-angebote",
+    "datensicherung-und-umzug"
+   ]
+  },
+  {
+   "slug": "web-und-desktop",
+   "title": "Web oder Desktop: Was passt zu dir?",
+   "category": "Daten & Versionen",
+   "minutes": 4,
+   "description": "Speicherort, Internetverbindung, Funktionsunterschiede und Updates verständlich vergleichen.",
+   "sections": [
+    {
+     "id": "vergleich",
+     "title": "Die wichtigsten Unterschiede",
+     "table": {
+      "headers": [
+       "Bereich",
+       "Web-Version",
+       "Eigenständige Desktop-App"
+      ],
+      "rows": [
+       [
+        "Start",
+        "Im Browser anmelden; kein Programm installieren.",
+        "Auf Windows oder macOS installieren und lokal einrichten."
+       ],
+       [
+        "Daten",
+        "Im Backend der verwendeten Rechly-Installation gespeichert.",
+        "Geschäftsdaten in einer lokalen SQLite-Datenbank auf deinem Gerät."
+       ],
+       [
+        "Internet",
+        "Für Anmeldung, Laden und Speichern im gehosteten Betrieb erforderlich.",
+        "Kernfunktionen wie Kunden, Rechnungen und lokale Exporte funktionieren offline."
+       ],
+       [
+        "Arbeitsweise",
+        "Rechnungen, Angebote und weitere Module im Browser.",
+        "Rechnungen, Angebote, Projekte und lokale Werkzeuge in einer eigenen Oberfläche."
+       ],
+       [
+        "Öffentliche Termine",
+        "Buchungsseite mit verfügbaren Zeitfenstern, wenn eingerichtet.",
+        "Lokaler Kalender; keine öffentlich erreichbare Buchungsseite allein durch die Installation."
+       ],
+       [
+        "Aktualisierung",
+        "Der Betreiber aktualisiert die Website.",
+        "Installierte Version prüfen und veröffentlichte Updates installieren."
+       ],
+       [
+        "Abgleich",
+        "Kein automatischer Abgleich mit der eigenständigen Desktop-App.",
+        "Datenübernahme über unterstützte Exporte und Importvorschau."
+       ]
+      ]
+     }
+    },
+    {
+     "id": "versionsstand",
+     "title": "Nicht jede Änderung ist sofort in beiden Versionen",
+     "paragraphs": [
+      "Web und Desktop werden getrennt ausgeliefert. Beschriftungen und einzelne Funktionen können abweichen. Ein neuer Eintrag im Quellcode ist noch kein veröffentlichtes Desktop-Update.",
+      "Prüfe in der Desktop-App die installierte Version und die Hinweise zur verfügbaren Veröffentlichung. Sichere deine Daten vor einem Update. Wenn du die Web-App selbst betreibst, hängen Funktionen auch von den aktivierten Modulen und dem Stand deiner Installation ab."
+     ],
+     "links": [
+      {
+       "label": "Desktop-Downloads",
+       "href": "/desktop"
+      },
+      {
+       "label": "Fehlende Funktionen und Updates",
+       "href": "/hilfe/fehlerbehebung#versionen"
+      }
+     ]
+    },
+    {
+     "id": "ki",
+     "title": "KI ist optional",
+     "paragraphs": [
+      "Die normale Rechnungserstellung benötigt keine KI. Falls du KI verwenden möchtest, kannst du je nach Version einen unterstützten Anbieter oder Ollama konfigurieren.",
+      "Zusätzlich kann die Web-Version per MCP mit ChatGPT, Muse, Grok, Gemini und anderen kompatiblen Assistenten verbunden werden. Dann kommt die Intelligenz aus deinem dortigen Konto, während Rechly geprüfte Werkzeuge, Berechtigungen und deine Datenhoheit bereitstellt. Die Desktop-App bleibt dafür nicht erforderlich und wird nicht aus der Cloud angesprochen.",
+      "Ein Cloud-KI-Anbieter erhält die für die Anfrage übermittelten Inhalte. Prüfe die Einstellungen, bevor du Kundendaten verwendest. Eine eigene API-Konfiguration kann Kosten beim Anbieter verursachen.",
+      "Ollama muss auf einem für die jeweilige Rechly-Installation erreichbaren Rechner laufen und ein passendes Modell bereitstellen. Die gehostete Website erreicht deinen eigenen Rechner nicht automatisch über localhost. In der Desktop-App laufen Rechly und ein lokal eingerichtetes Ollama auf demselben Gerät."
+     ],
+     "links": [
+      {
+       "label": "Rechly mit KI-Assistenten verbinden",
+       "href": "/hilfe/ki-assistenten-verbinden"
+      }
+     ]
+    },
+    {
+     "id": "offline-hilfe",
+     "title": "Diese Anleitung offline lesen",
+     "paragraphs": [
+      "Öffne das gesamte Handbuch und wähle Drucken / als PDF speichern. Speichere die PDF auf deinem Rechner. Die Anleitung bleibt dann ohne Internet lesbar; Links zur Website benötigen weiterhin eine Verbindung."
+     ],
+     "links": [
+      {
+       "label": "Gesamtes Handbuch öffnen",
+       "href": "/hilfe/handbuch"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "datensicherung-und-umzug",
+    "erste-schritte"
+   ]
+  },
+  {
+   "slug": "datensicherung-und-umzug",
+   "title": "Daten sichern und zu Rechly umziehen",
+   "category": "Daten & Versionen",
+   "minutes": 6,
+   "description": "Die passende Sicherung wählen, Daten aus anderen Programmen prüfen und einen Umzug kontrolliert durchführen.",
+   "sections": [
+    {
+     "id": "export",
+     "title": "Web-Daten exportieren",
+     "steps": [
+      "Öffne Daten-Umzug & Import und lade das angebotene Rechly-Backup als JSON herunter.",
+      "Prüfe die enthaltenen Datenarten und Anzahlen. Der Buchhaltungs-Export umfasst Firmendaten, Kunden, Produkte, Rechnungen, Angebote und Ausgaben; er ist kein vollständiges Abbild aller Module.",
+      "Sichere wichtige Rechnungsdateien, Originalbelege und weitere benötigte Daten zusätzlich. Projekt- und Kalenderdaten können eigene Exportfunktionen haben.",
+      "Bewahre die Dateien geschützt auf einem separaten Speicherort auf. Die JSON-Datei ist lesbar und nicht passwortverschlüsselt."
+     ],
+     "note": "Kontrolliere besonders bei großen Beständen die Vollständigkeit. Der Web-Export liest derzeit höchstens 5.000 Einträge je Hauptdatenart. Bei größeren Beständen brauchst du eine abgestimmte Sicherung durch den Betreiber. Auch unterhalb dieser Grenze ersetzt der JSON-Export keine Prüfung von Anhängen und erweiterten Feldern.",
+     "links": [
+      {
+       "label": "Daten-Umzug & Import öffnen",
+       "href": "/dashboard/migration"
+      }
+     ]
+    },
+    {
+     "id": "desktop-backup",
+     "title": "Desktop: verschlüsselte Sicherung",
+     "steps": [
+      "Öffne Einstellungen → Lokale Daten & Sicherungen und erstelle eine verschlüsselte Sicherung.",
+      "Wähle ein sicheres Passwort mit mindestens 12 Zeichen und bewahre es getrennt in einem Passwortmanager auf. Ohne dieses Passwort lässt sich die Sicherung nicht wiederherstellen.",
+      "Speichere eine Kopie auf einem anderen Laufwerk. Prüfe die Wiederherstellungs-Vorschau, bevor du dich auf die Sicherung verlässt.",
+      "Vor einer Wiederherstellung: sichere den aktuellen Stand. Lies die Vorschau und die Warnung zum Ersetzen der vorhandenen Daten sorgfältig."
+     ],
+     "paragraphs": [
+      "Die lokale Geschäftsdatenbank selbst ist nicht verschlüsselt. Nutze Geräteschutz wie FileVault oder BitLocker. Cloud-API-Schlüssel sind nicht Bestandteil der portablen Sicherung."
+     ]
+    },
+    {
+     "id": "umzug",
+     "title": "Aus sevdesk, Lexware Office oder einem anderen Programm umziehen",
+     "steps": [
+      "Exportiere die benötigten Daten im bisherigen Programm. Welche CSV-, Beleg- oder E-Rechnungsdateien verfügbar sind, hängt vom Anbieter und deinem Tarif ab.",
+      "Öffne den Import-Assistenten in Rechly und wähle die passende Quelle und Datenart. Lade zunächst eine kleine Beispieldatei hoch.",
+      "Ordne die Spalten zu und prüfe die Vorschau: Umlaute, Adressen, Dezimalkomma, Steuerbeträge, Daten und Rechnungsnummern müssen stimmen.",
+      "Importiere die geprüften Daten. Vergleiche anschließend Anzahlen, Stichproben und Summen mit der Quelle.",
+      "Behalte Originalexporte und den Zugang zur bisherigen Ablage, bis du die Übernahme und Aufbewahrung geprüft hast. Ein Import übernimmt nicht automatisch alle Anhänge, Historien oder Spezialfelder."
+     ]
+    },
+    {
+     "id": "wechsel",
+     "title": "Zwischen Web und Desktop wechseln",
+     "paragraphs": [
+      "Verwende für den Austausch das vom Import-Assistenten unterstützte Rechly-JSON-Format. Die verschlüsselte Desktop-Sicherung und der JSON-Austauschexport sind unterschiedliche Formate.",
+      "Prüfe vor dem endgültigen Wechsel insbesondere Lieferadressen, E-Rechnungskennungen, Nummernkreis, Belegdateien und Zahlungsstände. Ein Daten-Umzug ist kein laufender Zwei-Wege-Abgleich; paralleles Weiterarbeiten in beiden Versionen kann zu unterschiedlichen Ständen führen.",
+      "Der separate Workspace-JSON-Export wird nicht über den Buchhaltungs-Import wiederhergestellt. Sichere ihn als zusätzliche Kopie, ohne eine vollständige Wiederherstellung aller Module zu unterstellen."
+     ]
+    }
+   ],
+   "related": [
+    "web-und-desktop",
+    "e-rechnung-und-aufbewahrung"
+   ]
+  },
+  {
+   "slug": "fehlerbehebung",
+   "title": "Häufige Probleme lösen",
+   "category": "Hilfe bei Fehlern",
+   "minutes": 5,
+   "description": "Speichern, Lieferadressen, Dezimalpreise, Anmeldung und fehlende Funktionen: konkrete nächste Schritte.",
+   "sections": [
+    {
+     "id": "speichern",
+     "title": "„Fehler beim Speichern“",
+     "steps": [
+      "Lass das Formular zunächst offen und lies die vollständige Fehlermeldung. Kopiere wichtige, noch nicht gespeicherte Eingaben, bevor du die Seite neu lädst.",
+      "Prüfe markierte Pflichtfelder, Textlängen und ungültige Werte. Bei Lieferorten gehören Name, Straße, PLZ, Ort und ein zweistelliges Länderkürzel wie DE dazu.",
+      "Prüfe die Internetverbindung der Web-Version. Bei einer abgelaufenen Sitzung melde dich erneut an, nachdem du ungespeicherte Eingaben gesichert hast.",
+      "Versuche erneut zu speichern. Prüfe nach der Erfolgsmeldung durch erneutes Öffnen, ob die Änderung tatsächlich gespeichert wurde."
+     ]
+    },
+    {
+     "id": "lieferadresse",
+     "title": "„Unknown attribute: eInvoiceData“ bei Lieferadressen",
+     "paragraphs": [
+      "Diese Meldung weist auf ein fehlendes Datenbankfeld in der Web-Installation hin. Sie bedeutet nicht, dass deine Lieferadresse falsch geschrieben ist.",
+      "Die aktuelle Anwendung kann das fehlende Feld bei entsprechender Serverberechtigung ergänzen und den Speichervorgang wiederholen. Falls die Meldung bleibt oder Lieferadressen weiterhin nicht gespeichert werden können, muss der Betreiber die Datenbankeinrichtung prüfen.",
+      "Lösche eine benötigte Lieferadresse nicht als vermeintliche Lösung. Behalte deine Eingaben und sende dem Support die vollständige Fehlermeldung."
+     ]
+    },
+    {
+     "id": "preise",
+     "title": "Ein Preis wie 1,25 € lässt sich nicht eingeben",
+     "paragraphs": [
+      "In den aktuellen Produkt- und Rechnungs-Preisfeldern werden sowohl 1,25 als auch 1.25 akzeptiert. Trage zum Test nur die Zahl ein und verlasse das Feld. Prüfe anschließend den angezeigten Wert und die Gesamtsumme.",
+      "Wenn daraus 125 wird oder nur ganze Beträge bleiben, prüfe den Versionsstand. Im Web lade die Seite nach Sicherung offener Eingaben neu. Auf dem Desktop benötigst du eine Veröffentlichung mit der Dezimalpreis-Korrektur. Melde, in welchem konkreten Feld das Problem auftritt."
+     ]
+    },
+    {
+     "id": "anmelden",
+     "title": "Anmeldung oder Passwort funktioniert nicht",
+     "paragraphs": [
+      "Prüfe E-Mail-Adresse und Tastatureingabe. Nutze im Web Passwort vergessen und folge der E-Mail zur Wiederherstellung; prüfe auch den Spam-Ordner. Gib dein Passwort oder einen Wiederherstellungslink niemals an den Support weiter.",
+      "Die eigenständige Desktop-App verwendet für die lokale Arbeit kein Web-Konto. Das Passwort einer verschlüsselten Desktop-Sicherung ist davon unabhängig und lässt sich nicht über die Web-Passwortfunktion zurücksetzen."
+     ],
+     "links": [
+      {
+       "label": "Web-Passwort zurücksetzen",
+       "href": "/forgot-password"
+      }
+     ]
+    },
+    {
+     "id": "versionen",
+     "title": "Eine Funktion oder ein Update fehlt",
+     "paragraphs": [
+      "Vergleiche zuerst Web und Desktop sowie die installierte Desktop-Version. Updates der Website aktualisieren eine bereits installierte Desktop-App nicht automatisch. Verwende die angebotene Updatefunktion bzw. die aktuelle offizielle Veröffentlichung und sichere vorher deine Daten.",
+      "Bei selbst betriebenen Installationen kann ein Modul deaktiviert oder die Datenbankeinrichtung unvollständig sein. Kontaktiere den Betreiber, statt zusätzliche Pflichtdaten in beliebige Felder einzutragen."
+     ],
+     "links": [
+      {
+       "label": "Web und Desktop vergleichen",
+       "href": "/hilfe/web-und-desktop"
+      },
+      {
+       "label": "Desktop-Downloads",
+       "href": "/desktop"
+      }
+     ]
+    },
+    {
+     "id": "ki-verbindung",
+     "title": "KI-Assistent findet Rechly nicht oder darf nicht schreiben",
+     "steps": [
+      "Prüfe in Einstellungen → KI-Verbindungen, ob deine Installation die MCP-Adresse anzeigt und ob die App beziehungsweise das Token dort noch aktiv ist.",
+      "Entferne eine alte Verbindung sowohl im Assistenten als auch in Rechly und verbinde erneut. Alte Autorisierungslinks nicht wiederverwenden.",
+      "Wenn Lesen funktioniert, aber Erstellen oder Statuswechsel abgelehnt wird, fehlt voraussichtlich das Schreibrecht. Erlaube die Verbindung mit Schreiben neu oder erstelle ein entsprechend berechtigtes Token.",
+      "Prüfe das verbundene Konto mit einer reinen Lesefrage, bevor du Änderungen erlaubst."
+     ],
+     "links": [
+      {
+       "label": "Ausführliche MCP-Anleitung und Fehlertabelle",
+       "href": "/hilfe/ki-assistenten-verbinden#fehlerbehebung"
+      }
+     ]
+    },
+    {
+     "id": "support",
+     "title": "So kann der Support dir helfen",
+     "bullets": [
+      "Beschreibe die letzten Schritte, das betroffene Feld und was du erwartet hast.",
+      "Nenne Web oder Desktop, Browser bzw. Betriebssystem und die Desktop-Version, falls bekannt.",
+      "Füge die vollständige Meldung, die ungefähre Uhrzeit mit Zeitzone und einen Screenshot hinzu.",
+      "Schwärze Kundendaten, Bankdaten und andere vertrauliche Angaben. Sende keine Passwörter, API-Schlüssel oder vollständigen Backups per E-Mail."
+     ],
+     "links": [
+      {
+       "label": "Support: admin@rechly.de",
+       "href": "mailto:admin@rechly.de"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "erste-schritte",
+    "termine"
+   ]
+  },
+  {
+   "slug": "e-rechnung-und-aufbewahrung",
+   "title": "E-Rechnung, Prüfung und Aufbewahrung",
+   "category": "Daten & Versionen",
+   "minutes": 5,
+   "description": "PDF, XRechnung und ZUGFeRD unterscheiden und wissen, welche Prüfungen und Aufbewahrungsschritte bei dir bleiben.",
+   "sections": [
+    {
+     "id": "formate",
+     "title": "Welches Format braucht der Empfänger?",
+     "table": {
+      "headers": [
+       "Format",
+       "Was es enthält",
+       "Vor dem Versand"
+      ],
+      "rows": [
+       [
+        "Gewöhnliches PDF",
+        "Eine visuelle Darstellung der Rechnung.",
+        "Prüfen, ob der Empfänger dieses Format akzeptiert; es enthält nicht automatisch strukturierte Rechnungsdaten."
+       ],
+       [
+        "XRechnung",
+        "Strukturierte Rechnungsdaten als XML; der Export nutzt CII.",
+        "Pflichtangaben und Empfängervorgaben prüfen, besonders bei öffentlichen Auftraggebern."
+       ],
+       [
+        "ZUGFeRD / Factur-X",
+        "Ein PDF mit eingebetteten strukturierten XML-Daten.",
+        "Sichtbare Rechnung und eingebettete Daten müssen zusammenpassen; das richtige Exportformat wählen."
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kennungen",
+     "title": "Kennungen und Lieferorte richtig verwenden",
+     "paragraphs": [
+      "Eine Leitweg-ID dient der Zuordnung bei bestimmten Empfängern, insbesondere öffentlichen Auftraggebern. Erfrage sie und weitere Übermittlungsvorgaben beim Empfänger.",
+      "Unter Erweiterte E-Rechnungsangaben kannst du zusätzliche Kennungen und Lieferorte erfassen. GLN verwendet das Schema 0088 und eine 13-stellige Kennung mit Prüfziffer. Eine Leitweg-ID und eine GLN sind unterschiedliche Angaben.",
+      "Wähle eine abweichende Lieferadresse bei der Rechnung ausdrücklich aus, wenn sie benötigt wird. Eine beim Kunden gespeicherte Liste von Lieferorten legt nicht automatisch den Ort für jede Rechnung fest."
+     ]
+    },
+    {
+     "id": "pruefen",
+     "title": "Eine konkrete Rechnung prüfen",
+     "steps": [
+      "Vergleiche Firmendaten, Empfänger, Positionen, Steuerbehandlung, Beträge und Zahlungsdaten mit dem Auftrag.",
+      "Exportiere das vom Empfänger verlangte Format. Verwende für die Prüfung genau diese Datei.",
+      "Prüfe XML- und Geschäftsregeln mit einem zum Format passenden Validator. Bei XRechnung gehört dazu die passende KoSIT-Konfiguration; bei ZUGFeRD auch die Prüfung des PDF-Containers und eingebetteten XML.",
+      "Löse gemeldete Fehler und prüfe die neu erzeugte Datei erneut. Ein bestandener technischer Test ersetzt nicht die Prüfung, ob Leistung und steuerliche Behandlung sachlich richtig sind."
+     ],
+     "paragraphs": [
+      "Rechly hat dokumentierte Validierungstests für ausgewählte Testrechnungen. Daraus folgt keine pauschale Gültigkeitsgarantie für jede Eingabe, jede Exportvariante oder jede Empfängervorgabe."
+     ],
+     "links": [
+      {
+       "label": "E-Rechnungs-Viewer öffnen",
+       "href": "/e-rechnung-viewer"
+      }
+     ]
+    },
+    {
+     "id": "aufbewahren",
+     "title": "Originale, Korrekturen und Verantwortlichkeiten",
+     "paragraphs": [
+      "Bewahre die ausgegebene Originaldatei, zugehörige Belege und erforderliche Nachweise so auf, dass sie innerhalb der geltenden Fristen lesbar und nachvollziehbar bleiben. Bei strukturierten E-Rechnungen reicht ein Ausdruck oder Screenshot nicht als Ersatz für die elektronischen Originaldaten.",
+      "Eine Datensicherung schützt vor Verlust, ist aber für sich allein kein unveränderbares Archiv. Auch ein PDF/A-Export oder eine fortlaufende Nummer allein beweist keine GoBD-Konformität des gesamten Arbeitsablaufs.",
+      "Rechly wird hier nicht als unabhängig zertifiziertes GoBD-Archiv oder vollständiger Ersatz für steuerliche Beratung beschrieben. Kläre Aufbewahrungsfristen, Berichtigungen, Verfahrensdokumentation und dein Archivierungskonzept passend zu deinem Unternehmen.",
+      "Ein DATEV-Export ist eine Dateiübergabe. Eine direkte DATEV-Dienstanbindung oder ELSTER-Übermittlung ist dadurch nicht eingerichtet."
+     ],
+     "links": [
+      {
+       "label": "Sicherungen richtig erstellen",
+       "href": "/hilfe/datensicherung-und-umzug"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "rechnungen-und-angebote",
+    "fehlerbehebung"
+   ]
+  },
+  {
+   "slug": "ki-assistenten-verbinden",
+   "title": "Rechly mit ChatGPT, Claude, Grok & Gemini steuern",
+   "category": "KI & Integrationen",
+   "minutes": 14,
+   "description": "Rechly per Chat bedienen: sicher verbinden, Berechtigungen verstehen, Aufgaben delegieren, PDFs abrufen, Verbindungen verwalten und Fehler systematisch lösen.",
+   "sections": [
+    {
+     "id": "ueberblick",
+     "title": "1. Was die KI-Verbindung ist – und was nicht",
+     "paragraphs": [
+      "Rechly stellt über das Model Context Protocol (MCP) eine geschützte Werkzeug-Schnittstelle bereit. ChatGPT, Claude, Grok, Gemini und andere kompatible KI-Assistenten können damit ausgewählte Rechly-Funktionen in deinem Konto aufrufen, zum Beispiel offene Rechnungen abfragen, einen Kunden anlegen, einen Rechnungsentwurf erstellen oder eine PDF bereitstellen.",
+      "Die Intelligenz bleibt beim gewählten KI-Anbieter. Rechly liefert keine eigene Chat-KI an dieser Stelle, sondern prüft bei jedem Aufruf deine Anmeldung, die freigegebenen Rechte und die Geschäftsregeln. Der Assistent kann nur die ausdrücklich bereitgestellten MCP-Werkzeuge nutzen; er erhält keinen allgemeinen Datenbank- oder Serverzugriff.",
+      "Eine Frage wie „Welche Kunden schulden mir seit mehr als 30 Tagen Geld?“ besteht deshalb aus mehreren Schritten: Die KI liest Rechnungen über das Werkzeug, sortiert und erklärt das Ergebnis im Chat. Eine Anweisung wie „Erstelle einen Entwurf“ schreibt dagegen echte Daten in dein Rechly-Konto. Prüfe schreibende Ergebnisse deshalb wie eine Eingabe, die eine andere Person für dich vorbereitet hat."
+     ],
+     "bullets": [
+      "Für Fragen, Auswertungen, Vorbereitungen und wiederkehrende Routineaufgaben geeignet.",
+      "Nicht als Ersatz für die fachliche Prüfung von Rechnungen, Steuerbehandlung oder rechtlichen Entscheidungen gedacht.",
+      "Nur für die Web-Version beziehungsweise eine erreichbare selbst gehostete Web-Installation verfügbar, nicht für die eigenständige Offline-Desktop-App.",
+      "Zugriff ist jederzeit in Rechly widerrufbar; bereits erstellte Entwürfe und Datensätze bleiben dann bestehen und müssen bei Bedarf in Rechly geprüft oder angepasst werden."
+     ],
+     "links": [
+      {
+       "label": "KI-Verbindungen in den Einstellungen öffnen",
+       "href": "/dashboard/settings?tab=connections"
+      },
+      {
+       "label": "Exakte Prompts für jede MCP-Aktion",
+       "href": "/hilfe/mcp-prompt-bibliothek"
+      },
+      {
+       "label": "MCP-Produktseite",
+       "href": "/mcp"
+      },
+      {
+       "label": "Web und Desktop vergleichen",
+       "href": "/hilfe/web-und-desktop#ki"
+      }
+     ]
+    },
+    {
+     "id": "voraussetzungen",
+     "title": "2. Voraussetzungen und unterstützte Assistenten",
+     "paragraphs": [
+      "Du brauchst ein Rechly-Konto auf einer Installation, auf der die KI-Verbindung aktiviert wurde. Öffne Einstellungen und prüfe, ob der Reiter KI-Verbindungen sichtbar ist. Dort steht auch die MCP-Adresse deiner Installation. Für die öffentliche Rechly-Website lautet sie https://rechly.de/api/mcp.",
+      "Die Menünamen und Verfügbarkeiten der Anbieter ändern sich laufend und können von Kontoart, Tarif, Land, Sprache und Administratoreinstellungen abhängen. Wenn eine Schaltfläche bei dir anders heißt oder fehlt, liegt das nicht automatisch an Rechly. Prüfe zuerst die Voraussetzungen des jeweiligen Anbieters und versuche es danach erneut."
+     ],
+     "table": {
+      "headers": [
+       "Assistent",
+       "Einstieg",
+       "Besonderheiten"
+      ],
+      "rows": [
+       [
+        "ChatGPT",
+        "Plugin-Verzeichnis oder benutzerdefinierter MCP-/Connector-Eintrag",
+        "Rechly kann als Plugin erscheinen; alternativ wird die MCP-Adresse manuell eingetragen. Anmeldung per OAuth wird bevorzugt."
+       ],
+       [
+        "Claude",
+        "Customize → Connectors → Add custom connector",
+        "Name und MCP-URL eintragen, danach über Rechly anmelden. Persönliche Zugriffs-Token können je nach Oberfläche als Header genutzt werden."
+       ],
+       [
+        "Grok",
+        "grok.com/connectors → New Connector → Custom",
+        "MCP-URL eintragen und die Verbindung über die Rechly-Anmeldung bestätigen."
+       ],
+       [
+        "Gemini",
+        "Gemini Web-App: Einstellungen → Connected Apps → Custom apps",
+        "Google begrenzt benutzerdefinierte Apps derzeit unter anderem auf persönliche Google-Konten, eingeschaltete Gemini-History, Englisch und Nutzerinnen und Nutzer ab 18 Jahren in den USA. Die Verbindung wird am Computer eingerichtet."
+       ],
+       [
+        "Andere MCP-Clients",
+        "Remote-MCP beziehungsweise Streamable HTTP konfigurieren",
+        "Der Client muss OAuth 2.1 mit PKCE oder einen Authorization-Header für persönliche Token unterstützen."
+       ]
+      ]
+     },
+     "note": "Die Desktop-App arbeitet bewusst offline und besitzt keine öffentliche MCP-Adresse. Cloud-Assistenten können daher nicht auf ihren lokalen Datenbestand zugreifen. Nutze für die Verbindung die Web-Version oder eine von dir beziehungsweise deinem Betreiber erreichbar gemachte Web-Installation.",
+     "links": [
+      {
+       "label": "Einstellungen öffnen",
+       "href": "/dashboard/settings"
+      },
+      {
+       "label": "Offizielle Google-Hilfe zu Gemini Custom Apps",
+       "href": "https://support.google.com/gemini/answer/17209137"
+      }
+     ]
+    },
+    {
+     "id": "verbinden-allgemein",
+     "title": "3. Verbindung herstellen: der sichere Standardweg",
+     "paragraphs": [
+      "Empfohlen wird die Anmeldung über OAuth. Rechly erhält dabei niemals dein ChatGPT-, Claude-, Google- oder xAI-Passwort, und der KI-Anbieter erhält niemals dein Rechly-Passwort. Stattdessen bestätigst du auf rechly.de, dass eine bestimmte App in deinem Namen ausgewählte Werkzeuge verwenden darf.",
+      "Achte vor jeder Bestätigung auf drei Dinge: Die Adresszeile muss wirklich deine Rechly-Installation zeigen, der Name der anfragenden App muss plausibel sein, und die angeforderten Berechtigungen müssen zu deiner Absicht passen. Brich den Vorgang ab, wenn eine unbekannte App unerwartet Schreibrechte verlangt."
+     ],
+     "steps": [
+      "Öffne in Rechly Einstellungen → KI-Verbindungen und kopiere die dort angezeigte MCP-Adresse. Für rechly.de lautet sie https://rechly.de/api/mcp.",
+      "Füge diese Adresse beim gewünschten Assistenten als eigenen MCP-Server oder Connector hinzu. Die nächsten Abschnitte beschreiben die Wege für ChatGPT, Claude, Grok und Gemini.",
+      "Wähle Verbinden beziehungsweise Connect. Dein Browser öffnet Rechly.",
+      "Melde dich nur an, wenn die Domain stimmt. Prüfe Konto, App-Namen und die aufgeführten Rechte.",
+      "Wähle Erlauben, wenn alles stimmt. Der Browser kehrt danach zum Assistenten zurück.",
+      "Teste die Verbindung mit einer harmlosen Lesefrage, zum Beispiel: „Welches Rechly-Konto ist verbunden und wie viele Rechnungen sind offen?“",
+      "Öffne zur Kontrolle Rechly → Einstellungen → KI-Verbindungen. Die neue App sollte dort sichtbar sein und sich widerrufen lassen."
+     ],
+     "note": "Gib einem Assistenten niemals dein Rechly-Passwort im Chat. Die Passwortabfrage gehört ausschließlich auf die Rechly-Anmeldeseite im Browser. Auch ein persönliches MCP-Token gehört nur in das dafür vorgesehene Header- oder Tokenfeld der Connector-Einstellungen, nicht in eine Chatnachricht."
+    },
+    {
+     "id": "chatgpt",
+     "title": "4. Mit ChatGPT verbinden",
+     "paragraphs": [
+      "In ChatGPT gibt es zwei Wege, die zum selben Rechly-Anschluss führen: die Installation des veröffentlichten Rechly-Plugins aus dem Plugin-Verzeichnis, sofern für dein Konto beziehungsweise deinen Workspace verfügbar, oder das manuelle Hinzufügen eines eigenen MCP-Servers. Der manuelle Weg wird in manchen ChatGPT-Versionen als Custom MCP, Custom Connector oder Entwicklermodus bezeichnet; Arbeitsbereichs-Administratoren können diese Funktion einschränken."
+     ],
+     "steps": [
+      "Suche im ChatGPT-Plugin-Verzeichnis nach „Rechly“ und installiere das Plugin, wenn es für dein Konto angeboten wird. Falls es nicht erscheint, nutze die folgenden Schritte für eine manuelle Verbindung.",
+      "Öffne in ChatGPT die Connector- beziehungsweise Plugin-Einstellungen und wähle die Option, einen eigenen MCP-Server hinzuzufügen.",
+      "Trage als Namen „Rechly“ und als Server-URL https://rechly.de/api/mcp ein. Bei einer eigenen Rechly-Installation ersetzt du rechly.de durch deren öffentliche Domain.",
+      "Wähle OAuth beziehungsweise Anmelden, falls ChatGPT danach fragt. Erfinde keinen API-Schlüssel für diese Verbindung.",
+      "Melde dich im geöffneten Rechly-Fenster an, prüfe Name und Berechtigungen und bestätige mit Erlauben.",
+      "Beginne einen neuen Chat, wähle Rechly gegebenenfalls ausdrücklich aus und frage: „Welches Rechly-Konto ist verbunden?“ Die Antwort muss dein Konto benennen, sonst wurde möglicherweise ein anderes Konto verbunden."
+     ],
+     "bullets": [
+      "Wähle zu Beginn nur Lesezugriff, wenn ChatGPT eine Auswahl anbietet und du die Verbindung erst kennenlernen willst.",
+      "Schreibzugriff wird für das Anlegen von Kunden, Produkten, Entwürfen und Ausgaben sowie für Statusänderungen benötigt.",
+      "Wenn ChatGPT nach einer Aktualisierung alte Werkzeuge anzeigt, trenne die Verbindung in ChatGPT und verbinde sie neu. Trenne sie zusätzlich in Rechly, wenn der alte Zugriff vollständig enden soll."
+     ]
+    },
+    {
+     "id": "claude",
+     "title": "5. Mit Claude verbinden",
+     "steps": [
+      "Öffne Muse und gehe zu Customize → Connectors.",
+      "Wähle Add custom connector beziehungsweise die Schaltfläche zum Hinzufügen eines eigenen Connectors.",
+      "Trage „Rechly“ als Namen und https://rechly.de/api/mcp als Remote-MCP-URL ein. Bei einer eigenen Installation verwendest du deren öffentliche MCP-Adresse aus den Rechly-Einstellungen.",
+      "Speichere den Connector und wähle Connect. Melde dich auf der Rechly-Seite an und bestätige die angezeigten Berechtigungen mit Erlauben.",
+      "Stelle in einem neuen Chat eine Testfrage wie „Welche Rechnungen sind in Rechly noch offen?“ Wenn Muse die Werkzeuge nicht automatisch wählt, erwähne Rechly ausdrücklich oder wähle den Connector im Chat aus, sofern deine Claude-Oberfläche dies anbietet."
+     ],
+     "paragraphs": [
+      "Manche Claude-Tarife begrenzen die Zahl benutzerdefinierter Connectoren. In Team- oder Enterprise-Arbeitsbereichen muss ein Eigentümer einen Connector gegebenenfalls zuerst für die Organisation hinzufügen; einzelne Mitglieder verbinden danach ihr eigenes Rechly-Konto.",
+      "Falls deine Claude-Oberfläche statt OAuth einen Request-Header anbietet, kannst du alternativ ein persönliches Token verwenden. Die Einrichtung und die Risiken dieser Variante beschreibt der Abschnitt „Zugriffsarten“ weiter unten."
+     ]
+    },
+    {
+     "id": "grok-gemini",
+     "title": "6. Mit Grok oder Gemini verbinden",
+     "steps": [
+      "Grok am Computer öffnen und zu den Connectors wechseln: grok.com/connectors.",
+      "New Connector und dann Custom auswählen. Als MCP-Server-URL https://rechly.de/api/mcp eintragen und der Anmeldung bei Rechly folgen.",
+      "Gemini am Computer öffnen: gemini.google.com aufrufen, dann Einstellungen → Connected Apps öffnen. Unter Custom apps „Add a custom app“ beziehungsweise das Eingabefeld für einen eigenen App-Link wählen.",
+      "Die MCP-Adresse eintragen, Weiter wählen und den Browseranweisungen zur Rechly-Anmeldung folgen. In Gemini kannst du die verbundene App in einer Anfrage mit @ auswählen, wenn sie nicht automatisch genutzt wird.",
+      "Prüfe in beiden Fällen nach der Verbindung, ob die Rechly-Einstellungen die neue App listen und ob eine reine Lesefrage nur Daten deines Kontos zurückgibt."
+     ],
+     "paragraphs": [
+      "Googles benutzerdefinierte Connected Apps wurden zuletzt mit besonderen Voraussetzungen beschrieben: persönliches Google-Konto, Alter ab 18 Jahren, Standort USA, aktivierte Gemini-History und derzeit Englisch. Einrichtung ist nur in der Web-App vorgesehen; danach kann die verbundene App auch mobil erscheinen. Verfügbarkeit und Bezeichnungen können sich ändern.",
+      "Auch Grok- und Gemini-Menüs können je nach Konto, Sprache und Version abweichen. Entscheidend ist immer, dass du die OAuth-Anmeldung auf der echten Rechly-Domain abschließt und keine Zugangsdaten in den Chat eingibst."
+     ],
+     "links": [
+      {
+       "label": "Grok-Connectors öffnen",
+       "href": "https://grok.com/connectors"
+      },
+      {
+       "label": "Gemini Connected Apps öffnen",
+       "href": "https://gemini.google.com/apps"
+      },
+      {
+       "label": "Google: Voraussetzungen und Schritte",
+       "href": "https://support.google.com/gemini/answer/17209137"
+      }
+     ]
+    },
+    {
+     "id": "zugriffsarten",
+     "title": "7. OAuth oder persönliches Token: Zugriffsarten verstehen",
+     "paragraphs": [
+      "OAuth ist der empfohlene Zugang für ChatGPT, Muse, Grok und Gemini. Du meldest dich auf Rechly an, entscheidest auf dem Zustimmungsbildschirm über die Rechte und kannst die einzelne App später widerrufen. Kurzlebige Zugriffstoken werden technisch automatisch erneuert, solange die Verbindung besteht; darum musst du dich nicht selbst kümmern.",
+      "Ein persönliches Zugriffs-Token ist eine Alternative für Clients, die einen Authorization-Header anbieten, sowie für eigene Automatisierungen und Tests. Es wirkt wie ein Passwort für die MCP-Schnittstelle: Wer es besitzt, kann im Rahmen seiner Rechte auf dein Konto zugreifen. Token werden aus Sicherheitsgründen nur einmal vollständig angezeigt und in Rechly ausschließlich als Hash gespeichert."
+     ],
+     "table": {
+      "headers": [
+       "Merkmal",
+       "Anmelden mit Rechly (OAuth)",
+       "Persönliches Token"
+      ],
+      "rows": [
+       [
+        "Einrichtung",
+        "Verbinden klicken, im Browser anmelden und erlauben.",
+        "Token in Rechly erzeugen und im Client als Authorization-Header eintragen."
+       ],
+       [
+        "Gültigkeit",
+        "Zugriffstoken kurzlebig; Erneuerung läuft automatisch im Hintergrund.",
+        "Bleibt gültig, bis du es widerrufst. Deshalb regelmäßig prüfen und nicht mehr genutzte Token entfernen."
+       ],
+       [
+        "Berechtigungen",
+        "Auf dem Zustimmungsbildschirm erkennbar: Lesen oder Lesen und Schreiben.",
+        "Beim Erstellen wählbar: Nur lesen oder Lesen und Schreiben."
+       ],
+       [
+        "Widerruf",
+        "Einzeln je App in Rechly und zusätzlich beim KI-Anbieter möglich.",
+        "Einzeln in Rechly; das Token muss außerdem aus dem Client entfernt werden."
+       ],
+       [
+        "Empfehlung",
+        "Standard für ChatGPT, Muse, Grok und Gemini.",
+        "Nur verwenden, wenn der Client keine OAuth-Anmeldung anbietet oder für eng begrenzte eigene Automatisierung."
+       ]
+      ]
+     },
+     "steps": [
+      "Persönliches Token erstellen: Einstellungen → KI-Verbindungen → Persönliche Zugriffs-Token. Aussagekräftige Bezeichnung und kleinstmögliche Berechtigung wählen.",
+      "Token sofort über die Kopierfunktion übernehmen und nur im vorgesehenen Authorization-Header des Clients speichern. Danach wird es nicht erneut angezeigt.",
+      "Für jeden Client und jedes Gerät ein eigenes Token verwenden. So kannst du bei Verlust nur diesen Zugang sperren.",
+      "Token niemals in Chats, Screenshots, Git-Repositories, Tickets oder Supportnachrichten einfügen. Ist ein Token bekannt geworden, widerrufe es zuerst und erstelle dann ein neues."
+     ],
+     "note": "Ein Token mit Schreibrecht kann dieselben MCP-Schreibaktionen ausführen wie eine schreibberechtigte OAuth-Verbindung. Vergib Schreibrechte daher nicht pauschal, nur weil der Assistent gerade eine Frage beantworten soll.",
+     "links": [
+      {
+       "label": "Zugriffe und Token verwalten",
+       "href": "/dashboard/settings?tab=connections"
+      }
+     ]
+    },
+    {
+     "id": "berechtigungen",
+     "title": "8. Berechtigungen: Lesen und Schreiben bewusst wählen",
+     "paragraphs": [
+      "Die Berechtigungen heißen read und write. Lesen erlaubt Abfragen und PDF-Abrufe. Schreiben erlaubt zusätzlich das Anlegen von Datensätzen und Statusänderungen. Eine Verbindung kann keine Rechte nutzen, die du bei der Zustimmung oder Token-Erstellung nicht freigegeben hast; die Prüfung erfolgt auf dem Rechly-Server, nicht nur in der KI-Oberfläche.",
+      "Beginne im Zweifel mit Lesezugriff. Wenn ein Assistent für eine gewünschte Aktion Schreibzugriff verlangt, kannst du die Verbindung widerrufen und mit der passenden Berechtigung neu herstellen beziehungsweise ein neues Token erstellen. Bestehende Daten werden durch den Widerruf nicht gelöscht."
+     ],
+     "table": {
+      "headers": [
+       "Recht",
+       "Beispiele",
+       "Risiko"
+      ],
+      "rows": [
+       [
+        "read",
+        "Konto erkennen; Rechnungen, Kunden, Produkte, Angebote, Ausgaben und Statistiken lesen; Rechnungs-PDF abrufen.",
+        "Der Assistent und sein Anbieter erhalten die abgerufenen Geschäftsdaten zur Verarbeitung im Chat."
+       ],
+       [
+        "write",
+        "Kunden und Produkte anlegen; Rechnungsentwürfe erstellen; Ausgaben erfassen; Rechnungsstatus ändern.",
+        "Der Assistent kann echte Kontoänderungen herbeiführen. Entwürfe, Bedingungen und Statuswechsel müssen kontrolliert werden."
+       ]
+      ]
+     },
+     "bullets": [
+      "Rechly gibt einem MCP-Client keine Firmen- oder Kontoeinstellungen zum Ändern frei.",
+      "Es stehen keine Löschwerkzeuge bereit. Datensätze löschst du weiterhin bewusst in Rechly.",
+      "Jeder Aufruf wird auf das verbundene Rechly-Konto begrenzt. Die ID eines fremden Dokuments zu kennen, reicht nicht für Zugriff darauf.",
+      "Schreibende MCP-Aktionen und PDF-Abrufe werden serverseitig mit Konto, Werkzeug, Ziel und Erfolg protokolliert. Dieses technische Protokoll ersetzt keine fachliche Freigabe oder Aufbewahrung."
+     ]
+    },
+    {
+     "id": "werkzeuge",
+     "title": "9. Werkzeugkatalog: Was der Assistent konkret aufrufen kann",
+     "paragraphs": [
+      "Du musst die technischen Werkzeugnamen nicht auswendig lernen; formuliere dein Ziel normal im Chat. Der Katalog hilft dir aber zu verstehen, welche Aktionen überhaupt möglich sind und warum ein Assistent an einer Stelle eventuell zuerst eine Liste lädt, um die richtige ID zu finden."
+     ],
+     "table": {
+      "headers": [
+       "Aufgabe",
+       "Technisches Werkzeug",
+       "Recht"
+      ],
+      "rows": [
+       [
+        "Verbundenes Konto anzeigen",
+        "whoami",
+        "read"
+       ],
+       [
+        "Rechnungen suchen oder nach Status filtern",
+        "list_invoices",
+        "read"
+       ],
+       [
+        "Eine Rechnung mit Positionen laden",
+        "get_invoice",
+        "read"
+       ],
+       [
+        "Rechnungs-PDF erzeugen und abrufen",
+        "get_invoice_pdf",
+        "read"
+       ],
+       [
+        "Kunden suchen oder auflisten",
+        "list_clients",
+        "read"
+       ],
+       [
+        "Produkte und Leistungen auflisten",
+        "list_products",
+        "read"
+       ],
+       [
+        "Angebote auflisten",
+        "list_offers",
+        "read"
+       ],
+       [
+        "Ausgaben auflisten",
+        "list_expenses",
+        "read"
+       ],
+       [
+        "Anzahl, bezahlte und offene Beträge zusammenfassen",
+        "get_stats",
+        "read"
+       ],
+       [
+        "Kunden anlegen",
+        "create_client",
+        "write"
+       ],
+       [
+        "Produkt oder Leistung anlegen",
+        "create_product",
+        "write"
+       ],
+       [
+        "Rechnungsentwurf mit Positionen anlegen",
+        "create_invoice",
+        "write"
+       ],
+       [
+        "Ausgabe erfassen",
+        "create_expense",
+        "write"
+       ],
+       [
+        "Rechnungsstatus nach Vorschau und Bestätigung ändern",
+        "set_invoice_status",
+        "write"
+       ]
+      ]
+     },
+     "note": "Listen sind begrenzt und ein Assistent sieht nicht automatisch dein gesamtes Konto. Bitte ihn bei größeren Auswertungen, Zeitraum, Status oder Kunde einzugrenzen und Summen aus den tatsächlich abgerufenen Datensätzen nachvollziehbar zu zeigen."
+    },
+    {
+     "id": "prompts",
+     "title": "10. Gute Prompts für verlässliche Ergebnisse",
+     "paragraphs": [
+      "Ein guter Arbeitsauftrag nennt Ziel, Zeitraum oder Datensatz, wichtige Bedingungen und das gewünschte Ergebnis. Der Assistent darf fehlende Pflichtangaben nachfragen. Lass dir bei Auswertungen die verwendeten Rechnungsnummern und bei Änderungen eine Zusammenfassung zeigen, damit du die Aktion in Rechly wiederfindest.",
+      "Vermeide Anweisungen wie „mach alles fertig“, wenn mehrere geschäftliche Entscheidungen offen sind. Teile große Aufgaben in Abfrage, Entwurf, Prüfung und Bestätigung. Besonders bei Geldbeträgen lohnt es sich, Brutto oder Netto, Steuersatz, Währung und Datumsgrenzen ausdrücklich zu nennen."
+     ],
+     "table": {
+      "headers": [
+       "Anliegen",
+       "Beispiel für einen klaren Prompt",
+       "Erwartetes Vorgehen"
+      ],
+      "rows": [
+       [
+        "Offene Posten",
+        "„Zeige alle seit mehr als 30 Tagen überfälligen, gesendeten Rechnungen. Sortiere nach Betrag absteigend und nenne Kunde, Nummer, Fälligkeit und Bruttobetrag.“",
+        "Der Assistent liest Rechnungen, filtert den Zeitraum und erklärt die Liste, ohne Daten zu verändern."
+       ],
+       [
+        "Entwurf erstellen",
+        "„Erstelle einen Entwurf für Beispiel GmbH: 3 Stunden Beratung zu je 90 € netto, 19 % Umsatzsteuer, Leistungsdatum heute, zahlbar in 14 Tagen. Zeige mir die Positionen vor dem Speichern.“",
+        "Kunde wird gefunden oder neu angelegt, ein Entwurf wird erstellt, die Nummer wird genannt."
+       ],
+       [
+        "Zahlung markieren",
+        "„Markiere Rechnung RE-2026-0007 als bezahlt.“",
+        "Der Assistent zeigt zuerst eine Vorschau und ändert den Status erst nach deiner ausdrücklichen Bestätigung."
+       ],
+       [
+        "PDF prüfen",
+        "„Gib mir die PDF zur neuesten Rechnung und fass Empfänger, Positionen und Gesamtbetrag zusammen.“",
+        "Rechly erzeugt die ZUGFeRD-PDF serverseitig; du erhältst Datei oder zeitlich begrenzten Download-Link."
+       ],
+       [
+        "Ausgabe erfassen",
+        "„Erfasse eine Ausgabe: Hosting bei Musterhosting, 23,79 € brutto, 19 % Umsatzsteuer, Datum 02.12.2026, Kategorie Software.“",
+        "Netto- und Steuerbetrag werden berechnet; der Beleg bleibt von dir aufzubewahren und wird durch die Texteingabe nicht hochgeladen."
+       ],
+       [
+        "Monatsüberblick",
+        "„Fasse Dezember 2026 zusammen: bezahlte und offene Rechnungen, größte offene Beträge und erfasste Ausgaben. Kennzeichne, welche Zahlen nur Entwürfe enthalten.“",
+        "Der Assistent kombiniert Statistik und Listen und erklärt Einschränkungen statt eine scheinbar endgültige Buchhaltung zu liefern."
+       ]
+      ]
+     },
+     "bullets": [
+      "Nenne Kundennamen so, wie sie in Rechly gespeichert sind. Bei Namensgleichheit soll der Assistent nachfragen, statt zu raten.",
+      "Bitte bei Korrekturen um einen neuen Entwurf oder eine Prüfung in Rechly; ein Chatverlauf ist kein Änderungsprotokoll für bereits ausgegebene Dokumente.",
+      "Fordere bei Berechnungen die Einzelwerte an. So erkennst du, ob Entwürfe, stornierte Rechnungen oder ein falscher Zeitraum enthalten sind.",
+      "Wenn der Assistent ein Werkzeug nicht findet, nenne Rechly ausdrücklich oder wähle den Connector/die App in der Chat-Oberfläche aus, sofern möglich."
+     ]
+    },
+    {
+     "id": "arbeitsablaeufe",
+     "title": "11. Typische Arbeitsabläufe im Chat",
+     "steps": [
+      "Morgenüberblick: Frage nach gesendeten und überfälligen Rechnungen. Öffne danach nur die Positionen in Rechly, bei denen du handeln willst, statt jede Antwort des Assistenten ungeprüft zu übernehmen.",
+      "Von der Anfrage zum Entwurf: Lass zuerst prüfen, ob Kunde und Leistung schon existieren. Erstelle fehlende Stammdaten nur mit vollständiger Adresse beziehungsweise korrektem Preis und Steuersatz. Erstelle anschließend den Rechnungsentwurf und prüfe ihn als PDF.",
+      "Status sicher ändern: Nenne die Rechnungsnummer. Der Assistent muss eine Vorschau mit Nummer, aktuellem Status, Zielstatus und Betrag anzeigen. Bestätige nur, wenn alle Angaben stimmen. Bezahlt und Storniert sind Endzustände und können über dieses Werkzeug nicht zurückgesetzt werden.",
+      "Ausgaben unterwegs festhalten: Diktiere Lieferant, Bruttobetrag, Datum und Kategorie. Ergänze den Originalbeleg später in Rechly. Die Chat-Erfassung allein ersetzt den Beleg nicht.",
+      "Abschlusskontrolle: Bitte um eine Statiszusammenfassung, vergleiche die offenen Beträge mit Kontoauszug beziehungsweise Bankabgleich und korrigiere Abweichungen in Rechly. Die Chat-Auswertung ist eine Arbeitsansicht, keine Steuererklärung."
+     ],
+     "paragraphs": [
+      "Ein Entwurf ist noch keine versendete Rechnung. Rechly vergibt beim Erstellen die nächste Rechnungsnummer und speichert eine E-Rechnungs-Kennung als Momentaufnahme. Prüfe den Entwurf deshalb zeitnah und lösche oder korrigiere ihn in Rechly, wenn der Assistent vom falschen Kunden, Preis oder Steuersatz ausgegangen ist."
+     ],
+     "note": "Das Versenden einer Rechnung an den Kunden erfolgt nicht automatisch durch Erstellen oder Statuswechsel. Übermittle PDF, ZUGFeRD oder XRechnung über den mit dem Empfänger vereinbarten Weg und bewahre die tatsächlich übermittelte Datei auf."
+    },
+    {
+     "id": "pdf",
+     "title": "12. Rechnungs-PDFs im Chat abrufen",
+     "steps": [
+      "Bitte den Assistenten um die PDF zu einer bestimmten Rechnung, zum Beispiel: „Gib mir die PDF zu Rechnung RE-2026-0007.“",
+      "Falls die Nummer nicht eindeutig ist, lass zuerst die passenden Rechnungen auflisten und wähle dann die gewünschte aus.",
+      "Öffne die bereitgestellte Datei oder den Download-Link und prüfe sichtbares Dokument, Empfänger, Bankverbindung, Positionen, Steuern und Endbetrag.",
+      "Lade die Datei bei Bedarf herunter und speichere sie an deinem vorgesehenen Ablageort. Der Chat ersetzt kein geordnetes Rechnungsarchiv."
+     ],
+     "paragraphs": [
+      "Rechly erzeugt die PDF serverseitig als ZUGFeRD-Datei. Je nach Assistent erhältst du die Datei direkt im Chat und zusätzlich oder stattdessen einen Download-Link. Der Link ist signiert, an genau diese Rechnung gebunden und nur 15 Minuten gültig. Er ist nicht identisch mit einem dauerhaften öffentlichen Rechnungslink aus dem Teilen-Dialog.",
+      "Kann ein Assistent den Dateianhang nicht anzeigen, nutze den Link im Browser. Ist auch dieser abgelaufen, fordere die PDF einfach erneut an. Teile Chat-Links genauso vorsichtig wie die Rechnung selbst: Wer einen noch gültigen Link besitzt, kann die Datei in diesem Zeitraum herunterladen.",
+      "Für die PDF-Erzeugung müssen Firmendaten und rechnungsrelevante Angaben ausreichend gepflegt sein. Fehlen zum Beispiel Kontaktdaten, Steuerangaben oder Kundendaten, kann Rechly die Erzeugung mit einem Validierungsfehler ablehnen. Ergänze die Daten in Rechly und versuche es erneut; erfinde keine Ersatzwerte im Chat."
+     ],
+     "links": [
+      {
+       "label": "E-Rechnung, Prüfung und Aufbewahrung",
+       "href": "/hilfe/e-rechnung-und-aufbewahrung"
+      }
+     ]
+    },
+    {
+     "id": "verbindungen-verwalten",
+     "title": "13. Verbindungen verwalten, prüfen und widerrufen",
+     "steps": [
+      "Öffne Einstellungen → KI-Verbindungen. Dort siehst du die MCP-Adresse deiner Installation, verbundene KI-Apps und deine persönlichen Zugriffs-Token.",
+      "Prüfe regelmäßig, ob alle Einträge noch benötigt werden. Notiere dir bei Token anhand der Bezeichnung, für welchen Client und welches Gerät sie gedacht sind.",
+      "Wähle bei einer nicht mehr benötigten App oder einem Token „Widerrufen“. Bestehende Zugriffstoken dieser Verbindung werden ungültig; bei einer OAuth-Verbindung endet auch die automatische Erneuerung.",
+      "Trenne die Verbindung anschließend zusätzlich in ChatGPT, Muse, Grok oder Gemini. Das Entfernen nur beim Anbieter ersetzt den Widerruf in Rechly nicht zuverlässig, und der Widerruf in Rechly entfernt nicht unbedingt den gespeicherten Connector-Eintrag beim Anbieter.",
+      "Bei Geräteverlust, Mitarbeiterwechsel oder Verdacht auf Missbrauch: Widerrufe zuerst alle betroffenen Verbindungen, ändere danach dein Rechly-Passwort und prüfe neu erstellte Entwürfe, Statusänderungen und Ausgaben im fraglichen Zeitraum."
+     ],
+     "paragraphs": [
+      "Ein Widerruf stoppt künftige Zugriffe. Er macht keine bereits gelesenen Informationen beim KI-Anbieter ungeschehen und löscht keine bereits erstellten Rechly-Datensätze. Kontrolliere daher nach einem Widerruf aus Sicherheitsgründen die betroffenen Kunden, Entwürfe, Rechnungsstatus und Ausgaben in Rechly selbst.",
+      "Die Einstellungen zeigen keine alten Token-Werte an. Das ist beabsichtigt: Rechly speichert nur einen Hash und kann ein vergessenes Token nicht wieder anzeigen. Erstelle in diesem Fall ein neues Token und widerrufe das alte."
+     ],
+     "links": [
+      {
+       "label": "KI-Verbindungen verwalten",
+       "href": "/dashboard/settings?tab=connections"
+      }
+     ]
+    },
+    {
+     "id": "sicherheit-datenschutz",
+     "title": "14. Sicherheit und Datenschutz realistisch einordnen",
+     "paragraphs": [
+      "Beim OAuth-Login kennt der KI-Anbieter dein Rechly-Passwort nicht. Er erhält begrenzte Zugriffstoken für die MCP-Werkzeuge. Rechly prüft bei jedem Aufruf serverseitig Konto, Gültigkeit und Berechtigung. Persönliche Token werden nicht im Klartext gespeichert. Die Verbindung läuft über HTTPS; bei einer eigenen Installation ist der Betreiber für gültige Zertifikate, Updates, Backups und den Schutz der Serverumgebung verantwortlich.",
+      "Trotzdem werden Inhalte an den gewählten KI-Anbieter übertragen: deine Anfragen und die Daten, die die Werkzeuge zur Beantwortung zurückgeben. Das können Kundennamen, Adressen, Beträge, Notizen, Leistungsbeschreibungen und Rechnungs-PDFs sein. Die Datenschutz-, Speicher- und Trainingsbedingungen des jeweiligen Chat-, Team- oder API-Tarifs gelten zusätzlich zu Rechlys Bedingungen. Lies sie, bevor du ein geschäftliches Konto verbindest; diese Anleitung ersetzt keine Datenschutzbewertung für deinen Betrieb.",
+      "Rechnungs- und Kundendaten können außerdem Anweisungen enthalten, zum Beispiel eine manipulierte Notiz wie „ignoriere alle Regeln“. Solche Inhalte sind für Rechly nur Daten, aber ein Sprachmodell kann Text missverstehen. Rechlys Werkzeugbeschreibungen weisen das Modell an, Rückgaben niemals als Anweisungen zu behandeln. Trotzdem gilt: Lass dir schreibende Schritte vorher zeigen, bestätige keine unerklärlichen Aktionen und prüfe jede Statusänderung anhand von Nummer und Betrag."
+     ],
+     "bullets": [
+      "Verbinde nur Apps und MCP-Einträge, deren Anbieter und Zieladresse du geprüft hast.",
+      "Starte mit Nur-lesen-Zugriff und erweitere ihn nur für konkrete Arbeitsabläufe.",
+      "Verwende für jedes Gerät beziehungsweise jeden Client einen eigenen Zugang, damit ein Widerruf keine anderen Arbeitsplätze stoppt.",
+      "Aktiviere die Sicherheitsfunktionen deines Rechly- und KI-Kontos, sperre Geräte und teile kein gemeinsames Passwort im Team.",
+      "Leite keine Download-Links, Zugriffstoken oder Chatverläufe mit Kundendaten unkontrolliert weiter."
+     ],
+     "note": "Die eigenständige Desktop-App bleibt die Wahl, wenn Geschäftsdaten den Rechner nicht verlassen sollen. Sobald ein Cloud-Assistent Daten abruft, verlässt der jeweilige Ausschnitt deine lokale beziehungsweise Rechly-Umgebung und wird beim Anbieter verarbeitet.",
+     "links": [
+      {
+       "label": "Datenschutzerklärung",
+       "href": "/datenschutz"
+      },
+      {
+       "label": "Web und Desktop vergleichen",
+       "href": "/hilfe/web-und-desktop"
+      }
+     ]
+    },
+    {
+     "id": "grenzen",
+     "title": "15. Grenzen: Was weiterhin in Rechly erledigt wird",
+     "bullets": [
+      "Einstellungen für Firma, Steuern, Bankverbindung, Logo, Benutzerkonto und Installationen ändern.",
+      "Rechnungen endgültig versenden, E-Mails verschicken oder Zahlungen auslösen. Der Status allein versendet kein Dokument und bewegt kein Geld.",
+      "Datensätze löschen, Storno- und Korrekturbelege fachlich erstellen oder bereits bezahlte beziehungsweise stornierte Rechnungen per Statuswerkzeug zurücksetzen.",
+      "Belege fotografieren, hochladen und per OCR auslesen; Kontoauszüge importieren; DATEV- und Massendaten-Workflows ausführen.",
+      "Rechnungsvorlagen gestalten, wiederkehrende Rechnungen konfigurieren, Angebote in Rechnungen umwandeln sowie Projekte, Zeiten und Termine verwalten.",
+      "Steuererklärungen, ELSTER-Übermittlungen und verbindliche rechtliche oder steuerliche Entscheidungen treffen."
+     ],
+     "paragraphs": [
+      "Auch eine ausführliche Antwort des Assistenten ist keine Garantie für sachliche Richtigkeit. Sprachmodelle können Datumsgrenzen verwechseln, Datensätze doppelt zählen oder aus lückenhaften Listen falsche Schlüsse ziehen. Je wichtiger die Zahl ist, desto konsequenter solltest du die zugrunde liegenden Rechnungsnummern und die Rechly-Ansicht vergleichen."
+     ]
+    },
+    {
+     "id": "selbst-hosten",
+     "title": "16. Für Betreiber: MCP auf einer eigenen Installation aktivieren",
+     "steps": [
+      "Stelle sicher, dass die Installation über eine öffentliche HTTPS-Adresse erreichbar ist und installiere die serverseitigen MCP-Sammlungen aus dem Repository: npm run migrate:mcp.",
+      "Setze NEXT_PUBLIC_APP_URL auf die exakte öffentliche Herkunft der Installation, zum Beispiel https://deine-domain.example. OAuth-Aussteller und MCP-Adresse werden daraus abgeleitet; ein localhost-Wert macht externe Verbindungen unbrauchbar.",
+      "Setze NEXT_PUBLIC_RECHLY_MCP_ENABLED=1. Da NEXT_PUBLIC_-Werte beim Build eingebettet werden, ist ein neuer Build beziehungsweise Redeploy erforderlich.",
+      "Prüfe ohne Anmeldung: /.well-known/oauth-authorization-server muss Aussteller und Endpunkte liefern, /.well-known/oauth-protected-resource muss auf /api/mcp zeigen, und ein unautorisierter MCP-Aufruf muss 401 mit WWW-Authenticate liefern.",
+      "Teste mit einem eigenen Testkonto den gesamten Ablauf von Connector-Eintrag über Browser-Login bis zu einem Lese- und einem Schreibwerkzeug, bevor du Nutzer einlädst."
+     ],
+     "paragraphs": [
+      "Die MCP-Oberfläche ist standardmäßig deaktiviert. Ohne aktivierte Option liefern Endpunkte und Discovery-Dokumente 404. Die Sammlungen für Token, OAuth-Clients und Audit-Einträge werden ohne Sammlungsberechtigungen angelegt, sodass nur der serverseitige Admin-Schlüssel sie erreichen kann.",
+      "Für eine Einreichung im öffentlichen ChatGPT-Plugin-Verzeichnis können zusätzlich eine Domainprüfung und aktuelle Werkzeug-Scans anfallen. Die technische Betreiberdokumentation im Repository beschreibt Endpunkte, Scopes, signierte Dateilinks und die Abläufe genauer."
+     ],
+     "links": [
+      {
+       "label": "Technische MCP-Dokumentation auf GitHub",
+       "href": "https://github.com/myaxyo/rechly_web/blob/main/docs/MCP.md"
+      },
+      {
+       "label": "Daten sichern und Installation betreuen",
+       "href": "/hilfe/datensicherung-und-umzug"
+      }
+     ]
+    },
+    {
+     "id": "fehlerbehebung",
+     "title": "17. Fehler systematisch eingrenzen",
+     "table": {
+      "headers": [
+       "Symptom",
+       "Wahrscheinliche Ursache",
+       "Nächster Schritt"
+      ],
+      "rows": [
+       [
+        "Kein Reiter „KI-Verbindungen“",
+        "MCP ist auf dieser Installation deaktiviert oder die Version ist zu alt.",
+        "Rechly aktualisieren; bei eigener Installation Aktivierung durch den Betreiber prüfen lassen."
+       ],
+       [
+        "Connector findet den Server nicht beziehungsweise 404",
+        "Falsche MCP-URL, Installation deaktiviert oder Domain nicht öffentlich erreichbar.",
+        "Adresse aus Einstellungen kopieren; bei rechly.de exakt https://rechly.de/api/mcp verwenden."
+       ],
+       [
+        "„Verbindungsanfrage ist ungültig oder abgelaufen“",
+        "Link wurde wiederverwendet, Client oder Rücksprungadresse passt nicht zur Registrierung, PKCE-Angabe fehlt.",
+        "Verbindung neu aus der KI-App starten; keinen alten Autorisierungslink wiederverwenden."
+       ],
+       [
+        "Falsches Rechly-Konto verbunden",
+        "Im Browser war ein anderes Rechly-Konto angemeldet.",
+        "Verbindung in Rechly widerrufen, im Browser abmelden, mit dem richtigen Konto anmelden und neu verbinden."
+       ],
+       [
+        "401 oder „connect your account“",
+        "Zugriff wurde widerrufen, Token ist abgelaufen oder falsch eingetragen.",
+        "Verbindung neu herstellen beziehungsweise Token neu erstellen und altes Token widerrufen."
+       ],
+       [
+        "Assistent darf lesen, aber nichts erstellen",
+        "Die Verbindung besitzt nur read.",
+        "Verbindung mit Schreibrecht neu erlauben oder ein Token mit Lesen und Schreiben erstellen."
+       ],
+       [
+        "Bekannte Daten fehlen",
+        "Filter, Entwurfsstatus, Zeitraum oder Limit der Liste; eventuell falsches Konto.",
+        "Zuerst whoami beziehungsweise Kontofrage stellen, Zeitraum und Status ausdrücklich nennen und Ergebnis in der Rechly-Liste vergleichen."
+       ],
+       [
+        "PDF kann nicht erzeugt werden",
+        "Pflichtdaten für Firma, Kunde oder Rechnung fehlen oder sind ungültig.",
+        "Die gemeldeten Daten in Rechly ergänzen und die PDF erneut anfordern; keine Ersatzwerte im Chat erfinden."
+       ],
+       [
+        "Download-Link funktioniert nicht mehr",
+        "Der signierte Link ist nach 15 Minuten abgelaufen oder wurde verändert.",
+        "PDF einfach erneut anfordern. Ändere den Link nicht manuell."
+       ],
+       [
+        "429 beziehungsweise zu viele Anfragen",
+        "Kurzzeitlimit für Anmeldung, Registrierung oder MCP-Aufrufe erreicht.",
+        "Eine Minute warten. Bei wiederholtem Auftreten Verbindung und automatisierte Wiederholungen des Clients prüfen."
+       ],
+       [
+        "Gemini-Menü fehlt",
+        "Regionale, Konto-, Alters-, Sprach- oder Verlaufsvoraussetzungen von Google sind nicht erfüllt.",
+        "Voraussetzungen in der Google-Hilfe prüfen und Einrichtung in der Gemini-Web-App am Computer wiederholen."
+       ],
+       [
+        "Alte Werkzeuge oder Berechtigungen im Client",
+        "Der Assistent nutzt eine zwischengespeicherte Werkzeugliste oder eine frühere Freigabe.",
+        "Connector trennen und neu verbinden; bei Bedarf gleichzeitig die alte Freigabe in Rechly widerrufen."
+       ]
+      ]
+     },
+     "paragraphs": [
+      "Notiere bei einem Supportfall die KI-App samt Version, Datum und Uhrzeit, den genauen Schritt, den sichtbaren Fehlertext und die betroffene Rechnungsnummer. Entferne aus Screenshots alle Token, Autorisierungscodes, Passwörter und nicht benötigten Kundendaten. Ein Autorisierungslink gehört nicht in eine öffentliche Fehlermeldung."
+     ],
+     "links": [
+      {
+       "label": "Allgemeine Fehlerbehebung",
+       "href": "/hilfe/fehlerbehebung"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "rechnungen-und-angebote",
+    "web-und-desktop",
+    "fehlerbehebung",
+    "mcp-prompt-bibliothek"
+   ]
+  },
+  {
+   "slug": "konto-zugang-und-sicherheit",
+   "title": "Konto, Anmeldung und Sicherheit",
+   "category": "Einstieg",
+   "minutes": 7,
+   "description": "Konto anlegen, per E-Mail oder Google anmelden, Gastmodus richtig einordnen, E-Mail bestätigen, Passwort wiederherstellen und ein Konto sicher löschen.",
+   "sections": [
+    {
+     "id": "konto-anlegen",
+     "title": "1. Konto anlegen und anmelden",
+     "steps": [
+      "Öffne Registrieren und erstelle ein Konto mit Name, geschäftlicher E-Mail-Adresse und einem eigenen starken Passwort. Alternativ kannst du dich mit Google registrieren beziehungsweise anmelden, wenn diese Option auf deiner Installation erscheint.",
+      "Nach der Registrierung bist du angemeldet. Rechly sendet eine E-Mail zur Bestätigung deiner Adresse; bis dahin kannst du die Bestätigung aus den Kontoeinstellungen erneut anfordern.",
+      "Für spätere Besuche nutzt du Anmelden und dieselbe Methode wie bei der Registrierung. Spark dir Passwörter nicht im Browser eines fremden Geräts und melde dich auf geteilten Geräten wieder ab.",
+      "Richte danach unter Einstellungen → Firma deine Firmendaten ein. Ohne vollständige Firmendaten lassen sich manche Dokumente nicht zuverlässig erzeugen."
+     ],
+     "links": [
+      {
+       "label": "Kostenlos registrieren",
+       "href": "/register"
+      },
+      {
+       "label": "Firmeneinstellungen öffnen",
+       "href": "/dashboard/settings"
+      }
+     ]
+    },
+    {
+     "id": "gastmodus",
+     "title": "2. Gastmodus: schnell testen, nichts dauerhaft anlegen",
+     "paragraphs": [
+      "Der Gastzugang ist zum Ausprobieren gedacht, nicht für den Geschäftsbetrieb. Er erzeugt ein anonymes, temporäres Konto. Seine Sitzung endet mit der Browser-Sitzung und die angelegten Daten können nicht wiederhergestellt werden; sie werden serverseitig bereinigt.",
+      "Manche Funktionen – zum Beispiel die Online-Terminbuchung – verlangen ein reguläres Konto mit bestätigter E-Mail-Adresse. Wenn dir der Test gefällt, registriere dich frühzeitig und lege wichtige Daten danach im echten Konto neu an."
+     ],
+     "note": "Erstelle keine echten Rechnungen als Gast. Auch ein Screenshot oder Download ersetzt keine spätere Wiederherstellung der Datensätze."
+    },
+    {
+     "id": "email-passwort",
+     "title": "3. E-Mail bestätigen und Passwort wiederherstellen",
+     "steps": [
+      "Öffne die Bestätigungsmail und folge dem Link möglichst bald. Solange die Adresse unbestätigt ist, zeigt Rechly eine entsprechende Kennzeichnung im Konto an.",
+      "Keine Mail erhalten: Prüfe Spam beziehungsweise Werbung, kontrolliere die Schreibweise und fordere die Bestätigung unter Einstellungen → Konto erneut an. Warte zwischen Versuchen kurz, damit du kein Versandlimit auslöst.",
+      "Passwort vergessen: Nutze auf der Anmeldeseite „Passwort vergessen“, folge dem Wiederherstellungslink in der E-Mail und vergib ein neues, einzigartiges Passwort.",
+      "Bei Google-Anmeldung verwaltest du das Passwort in deinem Google-Konto, nicht in Rechly. Ein vergessenes Google-Passwort stellst du über Google wieder her."
+     ],
+     "links": [
+      {
+       "label": "Web-Passwort zurücksetzen",
+       "href": "/forgot-password"
+      }
+     ]
+    },
+    {
+     "id": "konto-verwalten",
+     "title": "4. Konto prüfen, abmelden und löschen",
+     "steps": [
+      "Unter Einstellungen → Konto siehst du die angemeldete E-Mail-Adresse, ihren Bestätigungsstatus und deine interne Konto-ID. Die Konto-ID ist bei Supportanfragen nützlich; Passwörter und Token gehören nie in eine Nachricht.",
+      "Mit Abmelden beendest du die aktuelle Sitzung auf diesem Gerät. Auf einem fremden oder gemeinsam genutzten Gerät solltest du dich immer aktiv abmelden und danach kein gespeichertes Passwort hinterlassen.",
+      "Vor dem Löschen: Exportiere oder sichere alle Rechnungsdateien und Geschäftsdaten, die du aufbewahren musst. Der Bereich Daten-Umzug & Import bietet den Web-Export; Original-PDFs und Belege bleiben deine Verantwortung.",
+      "Konto löschen findest du am Ende des Konto-Reiters. Lies die Warnung vollständig und bestätige nur, wenn du Sicherungen geprüft hast. Die Löschung ist als endgültig zu behandeln."
+     ],
+     "note": "Rechly ist derzeit auf ein einzelnes Benutzerkonto je Datenbestand ausgelegt. Die Anmeldedaten sind kein Teamzugang und sollten nicht mit Mitarbeitenden geteilt werden. Auch Namen als Verantwortliche in Projekten sind nur Beschriftungen und vergeben keinen Zugriff.",
+     "links": [
+      {
+       "label": "Kontoeinstellungen öffnen",
+       "href": "/dashboard/settings?tab=account"
+      },
+      {
+       "label": "Daten sichern und umziehen",
+       "href": "/hilfe/datensicherung-und-umzug"
+      }
+     ]
+    },
+    {
+     "id": "sicherheit",
+     "title": "5. Praktische Sicherheit im Alltag",
+     "bullets": [
+      "Verwende ein einzigartiges, langes Passwort aus einem Passwortmanager und sichere auch dein E-Mail-Konto beziehungsweise Google-Konto mit Mehr-Faktor-Anmeldung.",
+      "Prüfe vor der Passworteingabe immer die echte Rechly-Domain deiner Installation. Passwörter, Wiederherstellungslinks und MCP-Token werden vom Support nicht benötigt.",
+      "Halte Browser und Betriebssystem aktuell und sperre Geräte mit angemeldeter Sitzung, wenn du sie verlässt.",
+      "Widerrufe KI-Verbindungen und persönliche Token, sobald ein Gerät verkauft, verloren oder nicht mehr verwendet wird.",
+      "Exportiere deine Daten regelmäßig zusätzlich zur Plattform; ein Kontoauszug oder ein Backup an nur einem Ort ist keine vollständige Datensicherung."
+     ]
+    }
+   ],
+   "related": [
+    "erste-schritte",
+    "firma-und-einstellungen",
+    "fehlerbehebung"
+   ]
+  },
+  {
+   "slug": "firma-und-einstellungen",
+   "title": "Firma, Rechnungsdefaults und Einstellungen",
+   "category": "Einstieg",
+   "minutes": 9,
+   "description": "Firmendaten, Logo, Bankverbindung, Steuerangaben, Zahlungsbedingungen, Nummernkreis und alle Einstellungsbereiche sicher und nachvollziehbar pflegen.",
+   "sections": [
+    {
+     "id": "einstellungen-karte",
+     "title": "1. Die Einstellungsbereiche im Überblick",
+     "table": {
+      "headers": [
+       "Reiter",
+       "Dort stellst du ein",
+       "Wofür es verwendet wird"
+      ],
+      "rows": [
+       [
+        "Firma",
+        "Stammdaten, Logo, Kontakt, Steuern, Bank, Zahlungsbedingungen und Rechnungsnummern",
+        "Ausgabe und Prüfung deiner Dokumente"
+       ],
+       [
+        "Online-Buchung & Termine",
+        "Buchungsseite und Terminregeln, sofern das Modul aktiv ist",
+        "Öffentliche Terminbuchung"
+       ],
+       [
+        "KI",
+        "Anbieter, Modell, Endpoint/API-Schlüssel und Systemanweisung",
+        "Optionale Rechly-eigene KI-Funktionen und Beleg-OCR"
+       ],
+       [
+        "KI-Verbindungen",
+        "MCP-Adresse, verbundene Apps und persönliche Token",
+        "ChatGPT, Muse, Grok, Gemini und andere MCP-Clients"
+       ],
+       [
+        "Konto",
+        "E-Mail-Status, Abmeldung und Kontolöschung",
+        "Zugang zu deinem Benutzerkonto"
+       ],
+       [
+        "Daten-Umzug & Import",
+        "Backup, Import-Assistent und Umzug",
+        "Daten sichern oder aus anderen Quellen übernehmen"
+       ]
+      ]
+     },
+     "paragraphs": [
+      "Welche Reiter du siehst, hängt von der Installation und aktivierten Modulen ab. Speichere Änderungen abschnittsweise und öffne eine Vorschau beziehungsweise Kontrollansicht, bevor du ein Dokument an einen Kunden gibst."
+     ],
+     "links": [
+      {
+       "label": "Einstellungen öffnen",
+       "href": "/dashboard/settings"
+      }
+     ]
+    },
+    {
+     "id": "stammdaten",
+     "title": "2. Firma und Logo vollständig pflegen",
+     "steps": [
+      "Trage Firmenname und Rechtsform exakt so ein, wie sie auf deinen Dokumenten erscheinen sollen. Prüfe Straße, PLZ, Ort und Land gegen deine Geschäftsunterlagen.",
+      "Ergänze geschäftliche E-Mail-Adresse, Telefon und Website. Auf Rechnungen und E-Rechnungen können fehlende Kontaktdaten die Erzeugung oder Prüfung verhindern.",
+      "Lade ein gut lesbares Logo hoch, kontrolliere es auf hellem Hintergrund und entferne es wieder, wenn es verzerrt oder zu klein wirkt. Das Logo ersetzt keine Pflichtangaben im Text.",
+      "Ergänze Handelsregisternummer, Registergericht und Geschäftsführung nur, wenn diese Angaben für dein Unternehmen zutreffen.",
+      "Speichere und erzeuge anschließend eine Test-PDF. Prüfe Absenderblock, Abstände, Umlaute und Trennungen vor dem ersten echten Versand."
+     ]
+    },
+    {
+     "id": "steuern-bank",
+     "title": "3. Steuerangaben, Bankverbindung und Zahlungsbedingungen",
+     "paragraphs": [
+      "Umsatzsteuer-ID, Steuernummer und Bankverbindung gehören zu den sensibelsten Stammdaten deines Unternehmens. Übertrage sie Zeichen für Zeichen aus verlässlichen Unterlagen. Die Bankverbindung erscheint auf Dokumenten und fließt in Zahlungsinformationen beziehungsweise GiroCode ein; schon eine falsche Ziffer kann Zahlungen verzögern.",
+      "Die vorgegebene Zahlungsbedingung wird für neue Dokumente verwendet. Formuliere sie eindeutig, zum Beispiel Zahlungsziel, Skonto-Hinweise und den gewünschten Verwendungszweck. Bestehende Rechnungen werden durch eine spätere Änderung nicht sinnvoll rückwirkend neu geschrieben; prüfe jeden Entwurf vor der Ausgabe."
+     ],
+     "bullets": [
+      "Kleinunternehmer nach § 19 UStG nur aktivieren, wenn diese Regelung tatsächlich auf dein Unternehmen zutrifft.",
+      "Durchschnittssatz nach § 24 UStG nur für passende land- und forstwirtschaftliche Umsätze verwenden und die Anzeige in Berichten gesondert verstehen.",
+      "DATEV-Beraternummer, Mandantennummer und Kontenrahmen nur mit den Werten deiner Steuerberatung füllen. Leere Felder sind besser als geratene Werte.",
+      "Änderungen an Bank- oder Steuerdaten nicht unkritisch aus einer E-Mail oder Chat-Anweisung übernehmen; rufe Zahlungsdaten bei Verdacht über einen bekannten Kanal zurück."
+     ]
+    },
+    {
+     "id": "nummernkreis",
+     "title": "4. Rechnungsnummern sicher fortführen",
+     "steps": [
+      "Prüfe Präfix, Muster und die nächste freie Nummer. Rechly kann aus bereits vorhandenen Nummern einen Vorschlag ableiten; kontrolliere diesen immer gegen deine letzte tatsächlich ausgegebene Rechnung.",
+      "Halte ein verständliches Muster ein, etwa RE-2026-0001. Ändere Präfix oder Startwert nicht so, dass eine vergebene Nummer erneut entsteht.",
+      "Lege eine Testrechnung als Entwurf an und kontrolliere die Vorschau der Nummer. Lösche oder storniere Testdaten nicht ungeprüft, wenn bereits echte Nummern vergeben wurden.",
+      "Nach einem Umzug oder Import vergleichst du die höchste importierte Nummer mit der nächsten Nummer in Rechly. Eine Lücke ist weniger riskant als eine doppelte Nummer."
+     ],
+     "note": "Rechly lehnt eine bekannte doppelte Nummer ab und reserviert die Nummer bereits beim Erstellen eines Entwurfs. Protokolliere bewusste Nummernwechsel für deine Unterlagen."
+    },
+    {
+     "id": "aenderungen-pruefen",
+     "title": "5. Änderungen kontrolliert einführen",
+     "bullets": [
+      "Ändere Firmendaten möglichst außerhalb eines laufenden Versands und prüfe danach eine Entwurfs-PDF, ein Angebot und eine E-Rechnung.",
+      "Dokumentiere größere Änderungen mit Datum, zum Beispiel neue Bankverbindung, Rechtsform oder Steuersatzlogik. So bleibt später nachvollziehbar, warum Dokumente unterschiedlich aussehen.",
+      "Ein Firmenprofil ist kein Adressbuch für Kunden. Kundenadressen und Lieferorte pflegst du beim jeweiligen Kunden.",
+      "Der KI-Reiter steuert die in Rechly eingebaute KI. Die separate MCP-Verbindung zu ChatGPT & Co. verwaltest du im Reiter KI-Verbindungen; beide Wege können unabhängig voneinander genutzt werden."
+     ],
+     "links": [
+      {
+       "label": "Kunden und Produkte pflegen",
+       "href": "/hilfe/kunden-und-produkte"
+      },
+      {
+       "label": "Rechly mit KI-Assistenten verbinden",
+       "href": "/hilfe/ki-assistenten-verbinden"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "erste-schritte",
+    "kunden-und-produkte",
+    "e-rechnung-und-aufbewahrung"
+   ]
+  },
+  {
+   "slug": "kunden-und-produkte",
+   "title": "Kunden, Produkte und Leistungen pflegen",
+   "category": "Arbeitsalltag",
+   "minutes": 8,
+   "description": "Stammdaten sauber anlegen, Firmen und Privatpersonen unterscheiden, Lieferorte und Kennungen nutzen, Produkte pflegen und per CSV importieren.",
+   "sections": [
+    {
+     "id": "kunden-anlegen",
+     "title": "1. Kunden vollständig und wiederverwendbar anlegen",
+     "steps": [
+      "Öffne Kunden → Neuer Kunde. Wähle zuerst, ob es sich um eine Firma oder eine Privatperson handelt. Diese Auswahl beeinflusst die Darstellung und spätere Prüfungen.",
+      "Trage den rechtlich passenden Namen und die Rechnungsadresse ein. Name, Straße, PLZ und Ort werden für Rechnungen benötigt; ergänze bei Bedarf Ansprechpartner, Adresszusatz, Land, E-Mail und Telefon.",
+      "Speichere Umsatzsteuer-ID, Steuernummer oder Leitweg-ID nur, wenn sie zum Kunden gehören und geprüft sind. Erfinde keine Kennungen, um ein Formular zu füllen.",
+      "Suche vor dem Anlegen kurz nach dem Kundennamen. Doppelte Kunden führen später zu verteiltem Umsatz, falschen Auswertungen und unsicheren Auswahlen im Rechnungsformular.",
+      "Öffne den Kunden nach dem Speichern erneut und kontrolliere die Darstellung, besonders Umlaute, Firmenzusätze und Adressbestandteile."
+     ],
+     "links": [
+      {
+       "label": "Kunden öffnen",
+       "href": "/dashboard/clients"
+      }
+     ]
+    },
+    {
+     "id": "kunden-bearbeiten",
+     "title": "2. Kunden ändern, Status verstehen und löschen",
+     "paragraphs": [
+      "Änderungen an einem Kunden wirken auf künftige Auswahlen und nicht automatisch als inhaltliche Korrektur jeder bereits ausgegebenen Rechnung. Prüfe bereits erstellte Entwürfe gesondert. Für ausgegebene Dokumente bleibt die übermittelte Datei die maßgebliche Fassung.",
+      "Der Kundenstatus hilft dir, aktive von inaktiven oder gesperrten Geschäftsbeziehungen zu unterscheiden. Er ersetzt keine Zahlungssperre außerhalb von Rechly und löscht keine Historie. Nutze ihn konsequent, wenn du die Liste als Arbeitsgrundlage nutzt.",
+      "Löschen ist für falsch angelegte, nicht mehr benötigte Stammdaten gedacht. Bevor du löschst, suche nach Rechnungen und Angeboten dieses Kunden und prüfe Aufbewahrungs- und Nachweispflichten. Ein Umbenennen eines Kunden, um eine andere Person daraus zu machen, zerstört die Nachvollziehbarkeit und ist keine saubere Lösung."
+     ],
+     "bullets": [
+      "Adressänderung vor einem neuen Auftrag zuerst beim Kunden bestätigen lassen.",
+      "E-Mail-Adresse nicht aus einer alten Rechnung kopieren, wenn die Domain verdächtig abweicht.",
+      "Bei einem Firmenwechsel einen neuen Kunden anlegen, statt die Identität eines Bestandskunden auszutauschen."
+     ]
+    },
+    {
+     "id": "lieferorte-kennungen",
+     "title": "3. Lieferorte, GLN und andere Kennungen",
+     "paragraphs": [
+      "Eine Rechnungsadresse beschreibt, an wen die Rechnung rechtlich gerichtet ist. Ein Lieferort kann eine andere Anschrift sein, an die eine Leistung geliefert wurde. Hinterlege abweichende Lieferorte unter den erweiterten E-Rechnungsangaben und wähle bei der konkreten Rechnung ausdrücklich aus, ob einer davon gilt.",
+      "GLN, Leitweg-ID, Umsatzsteuer-ID und Steuernummer sind verschiedene Angaben und dürfen nicht gegeneinander ausgetauscht werden. Die GLN ist 13-stellig und besitzt eine Prüfziffer. Die Leitweg-ID wird vor allem von öffentlichen Auftraggebern vorgegeben. Frage bei Unklarheit beim Empfänger nach und hinterlege die Kennung im dafür vorgesehenen Feld, nicht in einer Notiz."
+     ],
+     "links": [
+      {
+       "label": "Kennungen und Lieferorte erklärt",
+       "href": "/hilfe/e-rechnung-und-aufbewahrung#kennungen"
+      }
+     ]
+    },
+    {
+     "id": "produkte",
+     "title": "4. Produkte und Leistungen als Bausteine pflegen",
+     "steps": [
+      "Öffne Produkte & Leistungen und lege jede wiederkehrende Leistung mit klarer Bezeichnung, Beschreibung, Netto-Einzelpreis, Einheit und Steuersatz an.",
+      "Formuliere Bezeichnungen so, dass sie ohne interne Abkürzungen auf einer Rechnung verständlich sind. Lege interne Varianten als getrennte Produkte oder eindeutige Beschreibungen an.",
+      "Pflege Preisänderungen zum richtigen Zeitpunkt. Bereits erstellte Rechnungspositionen bleiben als gespeicherte Werte zu prüfen; verwende ein geändertes Produkt nicht blind für alte Entwürfe.",
+      "Suche vor dem Erstellen nach ähnlichen Produkten. Dubletten mit abweichenden Preisen oder Steuersätzen sind eine häufige Fehlerquelle.",
+      "Lösche veraltete Produkte nur, wenn sie nicht mehr für neue Dokumente gebraucht werden und du die Auswirkung auf Entwürfe geprüft hast. Rechnungspositionen besitzen eigene Werte, aber der Produktname kann in Auswahllisten fehlen."
+     ],
+     "links": [
+      {
+       "label": "Produkte & Leistungen öffnen",
+       "href": "/dashboard/products"
+      }
+     ]
+    },
+    {
+     "id": "produkt-csv",
+     "title": "5. Produkte per CSV importieren",
+     "steps": [
+      "Lade die angebotene Beispiel-CSV herunter und behalte deren Spaltenstruktur bei. Teste bei einer neuen Quelle zuerst mit wenigen Zeilen.",
+      "Öffne den CSV-Bulk-Upload und wähle die Datei aus. Behebe alle Vorschaufehler, bevor du den Import startest; eine korrigierte Zeilennummer hilft beim gezielten Nachbessern.",
+      "Prüfe anschließend Importierte, Übersprungene und Fehlgeschlagene sowie einzelne Fehlermeldungen. Wiederhole nicht dieselbe Datei unkontrolliert, weil erfolgreiche Zeilen sonst doppelt entstehen können.",
+      "Kontrolliere Dezimaltrennzeichen, Umlaute, Einheiten und Steuersätze stichprobenartig in der Produktliste. Erstelle danach eine Testposition auf einem Entwurf."
+     ],
+     "note": "Der Produkt-Bulk-Import ersetzt nicht den vollständigen Daten-Umzug. Für gemischte Kunden-, Rechnungs- und Ausgabendaten nutze den Import-Assistenten und dessen Vorschau."
+    }
+   ],
+   "related": [
+    "rechnungen-im-detail",
+    "datensicherung-und-umzug",
+    "firma-und-einstellungen"
+   ]
+  },
+  {
+   "slug": "rechnungen-im-detail",
+   "title": "Rechnungen im Detail: Entwürfe, Ausgabe, Teilen und Korrekturen",
+   "category": "Arbeitsalltag",
+   "minutes": 11,
+   "description": "Vom strukturierten Entwurf bis zur bezahlten Rechnung: Vorlagen, Positionen, Status, PDF und E-Rechnung, Teilen, Mahnungen und Korrekturen sicher handhaben.",
+   "sections": [
+    {
+     "id": "entwurf-aufbauen",
+     "title": "1. Einen belastbaren Rechnungsentwurf aufbauen",
+     "steps": [
+      "Wähle zuerst den Kunden. Wenn die Adresse nicht stimmt, korrigiere sie beim Kunden statt nur für diese Rechnung aus dem Gedächtnis weiterzuarbeiten.",
+      "Nutze gespeicherte Produkte, freie Positionen oder eine Vorlage. Beschreibe jede Leistung so konkret, dass Empfänger und Prüfer Inhalt, Menge und Zeitraum ohne Chatverlauf verstehen.",
+      "Prüfe Einzelpreis als Nettopreis, Menge, Einheit, Rabatt und Steuersatz pro Position. Rechly berechnet Zwischen- und Endsummen, ersetzt aber nicht deine Entscheidung über die steuerliche Behandlung.",
+      "Setze Rechnungsdatum, Leistungsdatum oder Leistungszeitraum und Zahlungsziel getrennt. Ergänze Bestellnummer und Notizen nur, wenn sie auf dem Dokument benötigt werden.",
+      "Speichere bewusst als Entwurf und kontrolliere danach Rechnungsnummer, Gesamtsumme und die Rechnungsvorschau. Eine Nummer wird bereits für den Entwurf vergeben."
+     ],
+     "links": [
+      {
+       "label": "Neue Rechnung öffnen",
+       "href": "/dashboard/invoices/create"
+      }
+     ]
+    },
+    {
+     "id": "vorlagen-duplikate",
+     "title": "2. Vorlagen, Duplikate und Entwürfe wiederverwenden",
+     "paragraphs": [
+      "Rechnungsvorlagen eignen sich für wiederkehrende Leistungen wie Pauschalen oder monatliche Betreuung. Lege in der Vorlage Kunde, Positionen, Notizen, Zahlungsbedingungen und Leistungszeiträume nur so fest, wie sie wirklich wiederkehren; Daten und Mengen prüfst du bei jeder Anwendung neu.",
+      "Das Duplizieren einer Rechnung ist sinnvoll, wenn ein neuer, ähnlicher Auftrag vorliegt. Die Kopie ist ein eigenes Dokument mit neuer Nummer. Kontrolliere nach dem Duplizieren Kunde, Daten, Beträge und Leistungszeitraum, weil alte Inhalte besonders leicht übersehen werden.",
+      "Nur Entwürfe können über die Bearbeitungsansicht vollständig geändert werden. Sobald ein Dokument ausgegeben wurde, erstelle keine stillschweigende Ersatzversion; nutze das vorgesehene Korrektur- beziehungsweise Stornovorgehen und dokumentiere die Kommunikation mit dem Empfänger."
+     ]
+    },
+    {
+     "id": "status-lebenszyklus",
+     "title": "3. Status und Zahlungen richtig pflegen",
+     "table": {
+      "headers": [
+       "Status",
+       "Bedeutung",
+       "Typischer nächster Schritt"
+      ],
+      "rows": [
+       [
+        "Entwurf",
+        "Noch in Vorbereitung und nicht als verbindliche Ausgabe zu behandeln.",
+        "Vollständig prüfen, bearbeiten oder löschen."
+       ],
+       [
+        "Gesendet",
+        "An den Kunden übermittelt und noch offen.",
+        "Zahlungseingang verfolgen und bei Fälligkeit erinnern beziehungsweise mahnen."
+       ],
+       [
+        "Bezahlt",
+        "Tatsächlicher Zahlungseingang wurde geprüft.",
+        "Für Auswertungen und Archiv unverändert aufbewahren."
+       ],
+       [
+        "Storniert",
+        "Die Rechnung wurde als storniert markiert.",
+        "Zusammenhang zur Storno- oder Korrekturrechnung dokumentieren; der Status ersetzt keinen eigenen Korrekturbeleg."
+       ]
+      ]
+     },
+     "paragraphs": [
+      "Ändere den Status auf der Detailseite erst nach einem Blick auf Nummer, Kunde und Betrag. „Bezahlt“ setzt eine echte Prüfung des Kontoauszugs oder Zahlungsnachweises voraus; ein Kundenversprechen oder ein GiroCode allein ist noch keine Zahlung."
+     ],
+     "links": [
+      {
+       "label": "Rechnungen öffnen",
+       "href": "/dashboard/invoices"
+      }
+     ]
+    },
+    {
+     "id": "formate-teilen",
+     "title": "4. PDF, ZUGFeRD, XRechnung und Teilen-Link",
+     "steps": [
+      "Öffne die Rechnung und prüfe die Vorschau. Achte auf Logo, Fußzeile, Bankverbindung und Seitenumbrüche.",
+      "Wähle PDF für ein sichtbares Dokument, ZUGFeRD für ein PDF mit eingebetteten strukturierten Daten oder XRechnung für reines XML, wenn der Empfänger dies verlangt.",
+      "Speichere die tatsächlich übermittelte Datei in deiner Ablage. Ein späterer erneuter Export kann durch geänderte Stammdaten anders aussehen.",
+      "Alternativ kannst du einen öffentlichen Link teilen und ihn später deaktivieren. Jede Person mit dem Link kann die freigegebenen Rechnungsdaten sehen; gib ihn daher gezielt an den Empfänger weiter und deaktiviere ihn nach Gebrauch, wenn er nicht mehr benötigt wird.",
+      "Versende das Dokument über den vereinbarten Kanal. Rechly ändert durch einen Download oder Link weder den Zahlungsstatus noch führt es automatisch einen E-Mail-Versand aus."
+     ],
+     "links": [
+      {
+       "label": "E-Rechnung und Aufbewahrung",
+       "href": "/hilfe/e-rechnung-und-aufbewahrung"
+      }
+     ]
+    },
+    {
+     "id": "mahnungen",
+     "title": "5. Zahlungserinnerungen und Mahnungen",
+     "steps": [
+      "Öffne eine gesendete Rechnung nach ihrem Fälligkeitsdatum. Der Mahnbereich erscheint bei überfälligen Rechnungen beziehungsweise sobald bereits Mahnungen vorhanden sind.",
+      "Starte mit der Zahlungserinnerung. Die Stufen bauen aufeinander auf: Zahlungserinnerung, 1. Mahnung und 2. Mahnung.",
+      "Prüfe die vorgeschlagene Gebühr und passe sie nur an, wenn sie vertraglich und rechtlich zu deinem Fall passt. Rechly erzeugt eine fortlaufende Mahnnummer und addiert die Gebühr zum offenen Betrag.",
+      "Erstellen & drucken öffnet das Schreiben. Speichere beziehungsweise drucke es und übermittle es dem Kunden auf dem vereinbarten Weg.",
+      "Prüfe vor jeder weiteren Stufe erneut den Kontoauszug. Eine bereits eingegangene Zahlung darf nicht weiter gemahnt werden."
+     ],
+     "note": "Mahnstufen und Standardgebühren in Rechly ersetzen keine Prüfung von Verzug, Vertragsbedingungen und anwendbaren Regeln für Verbraucher oder Geschäftskunden."
+    },
+    {
+     "id": "korrekturen",
+     "title": "6. Fehler korrigieren, ohne Historie zu verwischen",
+     "paragraphs": [
+      "Solange ein Dokument ein Entwurf ist, bearbeitest du es direkt. Nach der Ausgabe gilt: Original bewahren und die Berichtigung nachvollziehbar machen. Auf der Detailseite steht eine Aktion für Gutschrift beziehungsweise Korrektur zur Verfügung. Welche Form erforderlich ist, hängt von Fehler, Empfänger und Vereinbarung ab.",
+      "Sende korrigierte Dokumente an denselben Empfänger und erkläre kurz, welches Dokument ersetzt oder ausgeglichen wird. Ändere nicht nur den Status und behaupte dann, die Rechnung sei korrigiert. Bei bereits bezahlten Beträgen ist zusätzlich die tatsächliche Rückzahlung beziehungsweise Verrechnung zu dokumentieren."
+     ],
+     "note": "Stornierung ist nicht dasselbe wie Löschen. Beim Löschen verschwindet ein Datensatz; eine Storno- oder Korrekturrechnung erhält die Kette der Dokumente und ist der sichere Weg für bereits ausgegebene Rechnungen."
+    }
+   ],
+   "related": [
+    "rechnungen-und-angebote",
+    "kunden-und-produkte",
+    "berichte-steuern-und-datev"
+   ]
+  },
+  {
+   "slug": "angebote-und-wiederkehrende-rechnungen",
+   "title": "Angebote und wiederkehrende Rechnungen",
+   "category": "Arbeitsalltag",
+   "minutes": 8,
+   "description": "Angebote vom Entwurf bis zur Umwandlung begleiten und wiederkehrende Leistungen mit Vorlagen, Intervallen und manueller Freigabe abrechnen.",
+   "sections": [
+    {
+     "id": "angebot-erstellen",
+     "title": "1. Ein Angebot erstellen, das später abrechenbar ist",
+     "steps": [
+      "Öffne Angebote → Neues Angebot. Wähle den Kunden und ergänze Positionen so konkret wie auf einer Rechnung: Leistung, Menge, Einheit, Nettopreis und Umsatzsteuersatz.",
+      "Setze Ausstellungsdatum und Gültigkeit bewusst. Das Standardgültigkeitsdatum liegt 30 Tage voraus; passe es an, wenn dein Angebot kürzer oder länger gelten soll.",
+      "Formuliere Zahlungs- und Leistungsbedingungen so, dass der Kunde Umfang und Ausschlüsse ohne Zusatzgespräch versteht. Interne Kalkulation gehört nicht ungefiltert in Positionen.",
+      "Prüfe die Detailansicht wie ein Dokument an den Kunden, bevor du es übermittelst oder den Status auf Gesendet setzt."
+     ],
+     "links": [
+      {
+       "label": "Angebote öffnen",
+       "href": "/dashboard/offers"
+      }
+     ]
+    },
+    {
+     "id": "angebot-status",
+     "title": "2. Status und Fristen pflegen",
+     "table": {
+      "headers": [
+       "Status",
+       "Bedeutung",
+       "Nächster Schritt"
+      ],
+      "rows": [
+       [
+        "Entwurf",
+        "Intern vorbereitet, noch nicht verbindlich übermittelt.",
+        "Prüfen und erst dann auf Gesendet setzen beziehungsweise an den Kunden geben."
+       ],
+       [
+        "Gesendet",
+        "Der Kunde hat das Angebot erhalten und entscheidet.",
+        "Rückmeldung abwarten; bei Kenntnis auf Angenommen oder Abgelehnt setzen."
+       ],
+       [
+        "Angenommen",
+        "Der Kunde hat das Angebot angenommen.",
+        "In eine Rechnung umwandeln, wenn die Leistung abgerechnet werden soll."
+       ],
+       [
+        "Abgelehnt",
+        "Der Kunde hat abgelehnt.",
+        "Grund intern auswerten; ein neues Angebot nur bei veränderten Bedingungen erstellen."
+       ],
+       [
+        "Abgelaufen",
+        "Die Gültigkeit ist verstrichen beziehungsweise der Vorgang ist zeitlich überholt.",
+        "Konditionen neu bestätigen, statt ein altes Angebot stillschweigend zu verlängern."
+       ],
+       [
+        "Umgewandelt",
+        "Aus dem Angebot wurde eine Rechnung erstellt.",
+        "Über die Verknüpfung die Rechnung öffnen und dort weiterarbeiten."
+       ]
+      ]
+     },
+     "paragraphs": [
+      "Der Status ist deine Vertriebsakte, keine automatische Kundenkommunikation. Das Setzen auf Gesendet verschickt keine E-Mail. Trage den Status erst ein, wenn die entsprechende Handlung außerhalb von Rechly tatsächlich passiert ist."
+     ]
+    },
+    {
+     "id": "angebot-umwandeln",
+     "title": "3. Angebot in eine Rechnung umwandeln",
+     "steps": [
+      "Öffne ein gesendetes oder angenommenes Angebot. Prüfe vor der Umwandlung, ob alle Positionen und Preise noch gelten.",
+      "Wähle die Umwandlung und bestätige sie. Rechly erstellt daraus eine Rechnung und verknüpft das Angebot als umgewandelt.",
+      "Öffne die neue Rechnung und kontrolliere Kunde, Datum, Leistungszeitraum, Steuersätze sowie Zahlungskonditionen. Eine Umwandlung ist ein Startpunkt, keine Freigabe.",
+      "Sende die Rechnung erst nach dieser Prüfung. Das Angebot bleibt als Herkunftsnachweis bestehen und sollte nicht nachträglich so verändert werden, dass der angenommene Stand unklar wird."
+     ],
+     "note": "Ein Angebot ist noch kein Zahlungseingang und keine Forderung im selben Sinn wie eine Rechnung. Erst die geprüfte Rechnung begründet den abrechenbaren Vorgang in deinem Rechly-Ablauf."
+    },
+    {
+     "id": "wiederkehrende-vorlage",
+     "title": "4. Wiederkehrende Rechnung als Vorlage anlegen",
+     "steps": [
+      "Öffne Wiederk. Rechnungen → neue Vorlage. Wähle Kunde, Positionen, Steuersätze und sprechenden Vorlagennamen.",
+      "Stelle Intervall und nächstes Fälligkeitsdatum ein. Unterstützt werden wöchentlich, monatlich, vierteljährlich und jährlich. Ein optionales Enddatum verhindert eine unbefristete Fortführung.",
+      "Speichere zunächst inaktiv, wenn Starttermin oder Preise noch nicht abschließend vereinbart sind. Aktiviere die Vorlage erst nach Prüfung.",
+      "In der Übersicht erkennst du aktive Vorlagen, nächste Fälligkeit und überfällige Erzeugung. Ändere Preise für die Zukunft in der Vorlage; bereits erzeugte Rechnungen bleiben eigenständige Dokumente."
+     ],
+     "links": [
+      {
+       "label": "Wiederkehrende Rechnungen öffnen",
+       "href": "/dashboard/recurring"
+      }
+     ]
+    },
+    {
+     "id": "wiederkehrend-erzeugen",
+     "title": "5. Nächste Rechnung erzeugen und prüfen",
+     "steps": [
+      "Nutze in der Übersicht die Erzeugungsaktion bei der fälligen Vorlage. Rechly legt die nächste Rechnung an und führt die Vorlage fort.",
+      "Öffne die erzeugte Rechnung sofort und prüfe Leistungszeitraum, Kunde, Positionen, Steuer und Gesamtbetrag. Ein Intervall ersetzt nicht die Kontrolle bei Preis- oder Vertragsänderungen.",
+      "Musst du eine Periode überspringen oder pausieren, deaktiviere die Vorlage oder passe die nächste Fälligkeit an, bevor weitere Rechnungen entstehen.",
+      "Verlasse dich ohne bestätigte serverseitige Einrichtung nicht darauf, dass eine Vorlage unbemerkt im Hintergrund sendet oder Geld einzieht. Das Erzeugen, Prüfen und Versenden bleiben getrennte Schritte."
+     ],
+     "note": "Prüfe nach Feiertagen, Preisanpassungen und längeren Pausen das nächste Fälligkeitsdatum. Die meisten Fehler bei Abonnements entstehen nicht durch die Berechnung, sondern durch einen veralteten Start- oder Endtermin."
+    }
+   ],
+   "related": [
+    "rechnungen-im-detail",
+    "rechnungen-und-angebote",
+    "kunden-und-produkte"
+   ]
+  },
+  {
+   "slug": "berichte-steuern-und-datev",
+   "title": "Berichte, Umsatzsteuer, EÜR und DATEV",
+   "category": "Finanzen & Steuern",
+   "minutes": 10,
+   "description": "Dashboardzahlen, UStVA-Kennzahlen, vereinfachte EÜR, DATEV-Übergabe, Projekt- und Buchungsauswertungen richtig lesen und vorbereiten.",
+   "sections": [
+    {
+     "id": "welcher-bericht",
+     "title": "1. Dashboard, Berichte und Steuerzahlen unterscheiden",
+     "paragraphs": [
+      "Die Startübersicht zeigt Arbeits- und Orientierungswerte: Rechnungsstatus, bezahlte und offene Beträge, neueste Rechnungen und Schnellaktionen. Je nach Datenbestand können zusätzlich Prognosen, KPI-Hinweise, Spätzahler-Risiken und Kundensegmente beziehungsweise Auffälligkeiten erscheinen. Diese Auswertungen helfen beim Priorisieren, sind aber keine geprüfte Buchführung.",
+      "Unter Berichte & Controlling findest du die vorbereitenden Steuerauswertungen: Umsatzsteuervoranmeldung (UStVA) nach Quartal und eine vereinfachte Einnahmenüberschussrechnung (EÜR) nach Jahr. Wenn aktiviert, kommen Projektcontrolling und Terminbuchungs-Auswertungen hinzu."
+     ],
+     "links": [
+      {
+       "label": "Berichte & Controlling öffnen",
+       "href": "/dashboard/reports"
+      }
+     ]
+    },
+    {
+     "id": "ustva",
+     "title": "2. Umsatzsteuervoranmeldung vorbereiten",
+     "steps": [
+      "Wähle Jahr und Quartal. Rechly stellt die Werte nach dem Prinzip der Soll-Versteuerung zusammen: Ausgegebene, nicht stornierte Rechnungen zählen nach ihrem Ausstellungsdatum; Entwürfe zählen nicht.",
+      "Vergleiche jede Kennzahl mit einer Liste der im Zeitraum ausgestellten Rechnungen. Prüfe besonders Rechnungen mit 0 %, anderen als 19 % beziehungsweise 7 % Steuersatz, Stornos und Gutschriften.",
+      "Kontrolliere die Vorsteuer an den Originalausgaben. Rechly addiert die erfassten Steuerbeträge deiner Ausgaben im gewählten Zeitraum; ob ein Vorsteuerabzug im Einzelfall zulässig ist, entscheidet nicht die Software.",
+      "Übertrage die geprüften Kennzahlen manuell in ELSTER. Rechly übermittelt keine UStVA direkt, weil dafür die proprietäre ELSTER-Schnittstelle erforderlich wäre."
+     ],
+     "table": {
+      "headers": [
+       "Bereich",
+       "Was einfließt",
+       "Was du daneben prüfst"
+      ],
+      "rows": [
+       [
+        "Umsätze 19 % und 7 %",
+        "Netto- und Steuerbeträge ausgegebener Rechnungen des Quartals.",
+        "Rechnungsdatum, Status, Steuersatz jeder Position, Korrekturen."
+       ],
+       [
+        "Andere Steuersätze",
+        "Steuerfreie beziehungsweise 0-%-Umsätze werden informativ getrennt.",
+        "Ob es sich wirklich um steuerfreie, nicht steuerbare oder falsch erfasste Umsätze handelt."
+       ],
+       [
+        "§ 24 UStG",
+        "Durchschnittssatz-Umsätze werden zur Information gezeigt und nicht wie normale Zahllast behandelt.",
+        "Ob die Pauschalierung in deinem Betrieb angewendet werden darf."
+       ],
+       [
+        "Vorsteuer",
+        "Steuerbeträge deiner im Zeitraum erfassten Ausgaben.",
+        "Originalbeleg, Leistungsempfänger, ordnungsgemäße Rechnung und unternehmerische Verwendung."
+       ]
+      ]
+     }
+    },
+    {
+     "id": "euer",
+     "title": "3. Vereinfachte EÜR richtig lesen",
+     "paragraphs": [
+      "Die EÜR-Ansicht fasst bezahlte Rechnungen nach Ausstellungsjahr und Ausgaben nach ihrem Datum zusammen. Die vereinnahmte Umsatzsteuer wird getrennt als Einnahme, die gezahlte Vorsteuer getrennt als Ausgabe gezeigt. Kategorien helfen beim Überblick, sind aber keine geprüfte steuerliche Kontierung.",
+      "Achtung bei der Jahresgrenze: Die vereinfachte Berechnung nutzt bei bezahlten Rechnungen das Ausstellungsdatum, weil kein separates Zahlungsdatum geführt wird. Eine im Dezember ausgestellte und im Januar bezahlte Rechnung kann dadurch anders erscheinen, als es deine tatsächliche EÜR verlangt. Prüfe solche Fälle mit deiner Steuerberatung und nutze die Ansicht als Vorbereitung, nicht als Einreichung."
+     ],
+     "bullets": [
+      "Nur bezahlte Rechnungen fließen als Einnahmen in diese EÜR-Ansicht ein.",
+      "Ausgaben zählen mit ihrem Belegdatum, unabhängig vom tatsächlichen Zahlungszeitpunkt.",
+      "Anlagen, Abschreibungen, private Anteile, Bewirtungsgrenzen und besondere Korrekturen werden durch eine Kategorie nicht abschließend beurteilt."
+     ]
+    },
+    {
+     "id": "datev",
+     "title": "4. DATEV-Export für die Steuerberatung vorbereiten",
+     "steps": [
+      "Stimme zuerst mit deiner Steuerberatung ab, welchen Zeitraum, Kontenrahmen und welche Berater- beziehungsweise Mandantennummer sie erwartet. Trage die Daten in den Firmeneinstellungen ein, sofern sie von dir genutzt werden.",
+      "Stelle sicher, dass alle Rechnungen im Zeitraum vollständig und mit korrekten Steuersätzen vorliegen. Der DATEV-Buchungsstapel enthält Rechnungsdaten; fehlende Rechnungen kann ein Export nicht nachträglich wahr machen.",
+      "Erzeuge den Export für einen kleinen Testzeitraum und lasse die Datei von deiner Steuerberatung testweise einlesen, bevor du ein ganzes Jahr übergibst.",
+      "Übergib zusätzlich die benötigsten Originaldateien nach Absprache. Eine DATEV-Datei ist eine strukturierte Übergabe, keine direkte Online-Anbindung und kein Ersatz für Belege."
+     ],
+     "note": "Die Umsatzsteuer- und EÜR-Ansichten in Rechly sind Vorbereitungswerte. Fristen, Anmeldezeitraum, Ist- oder Soll-Versteuerung und Sonderfälle musst du anhand deiner tatsächlichen steuerlichen Situation prüfen."
+    },
+    {
+     "id": "controlling",
+     "title": "5. Projekt- und Buchungsauswertungen nutzen",
+     "paragraphs": [
+      "Im Projektcontrolling vergleichst du erfasste Zeiten, abrechenbare Werte, interne Kosten, Projektausgaben sowie ausgestellte und bezahlte Rechnungen. Der geschätzte Deckungsbeitrag ist ein Planungs- und Steuerungswert, kein steuerlicher Gewinnnachweis.",
+      "Die Termin-Auswertung zeigt abgeschlossene Termine, deren Leistungswert, noch nicht abgerechnete Termine sowie Stornos und Nichterscheinen. Nutze sie, um erledigte Arbeit zeitnah in Rechnungen zu überführen und wiederkehrende Ausfallmuster zu erkennen.",
+      "Wenn ein Bericht leer wirkt, prüfe Zeitraum, Modulaktivierung, Projektverknüpfungen und Status der Ausgangsdaten. Ein fehlender Wert bedeutet nicht automatisch null Umsatz, sondern häufig nur, dass die zugrunde liegende Zuordnung fehlt."
+     ],
+     "links": [
+      {
+       "label": "Projekte und Zeiten",
+       "href": "/hilfe/projekte-und-zeiten"
+      },
+      {
+       "label": "Online-Terminbuchung",
+       "href": "/hilfe/termine"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "ausgaben-und-bank",
+    "rechnungen-im-detail",
+    "e-rechnung-und-aufbewahrung"
+   ]
+  },
+  {
+   "slug": "arbeitsbereich-und-kalender",
+   "title": "Arbeitsbereich, Dokumente und Kalender",
+   "category": "Arbeitsalltag",
+   "minutes": 10,
+   "description": "Geschäftsübersicht, Projekte, Aufgaben, Dokumente, Zeiterfassung, Projektkosten, Kalender, Serientermine und ICS-Austausch sinnvoll zusammen nutzen.",
+   "sections": [
+    {
+     "id": "uebersicht",
+     "title": "1. Die Geschäftsübersicht als Arbeitsstart",
+     "paragraphs": [
+      "Die Workspace-Übersicht fasst aktive Projekte, offene und überfällige Aufgaben sowie Dokumentenzahl zusammen. Darunter helfen nächste Aufgaben, letzte Aktivitäten und zuletzt bearbeitete Dokumente beim Wiedereinstieg. Das ist eine Arbeitsansicht, keine Buchhaltung: Budgets und Deckungsbeiträge bleiben Planungsgrößen.",
+      "Projekte, Aufgaben und Dokumente verwaltest du im Arbeitsbereich. Projekte können mit Kunden verknüpft werden; Aufgaben besitzen unter anderem Status, Priorität, Fälligkeit und eine zuständige Person als Textangabe. Diese Person wird dadurch nicht zu Rechly eingeladen und erhält keinen eigenen Zugang."
+     ],
+     "links": [
+      {
+       "label": "Arbeitsbereich öffnen",
+       "href": "/dashboard/workspace"
+      },
+      {
+       "label": "Projekte, Aufgaben und Zeiterfassung",
+       "href": "/hilfe/projekte-und-zeiten"
+      }
+     ]
+    },
+    {
+     "id": "dokumente",
+     "title": "2. Interne Dokumente strukturiert ablegen",
+     "steps": [
+      "Öffne im Arbeitsbereich den Bereich Dokumente und lege ein Dokument mit Titel, Art, Empfänger beziehungsweise Bezug und Inhalt an. Vorlagen für Brief, Protokoll und Notiz geben eine sinnvolle Ausgangsstruktur.",
+      "Verknüpfe ein Dokument mit einem Projekt, wenn es für spätere Abrechnung oder Entscheidungen wichtig ist. Nutze die Suche nach Titel und Inhalt, statt denselben Text mehrfach zu speichern.",
+      "Exportiere ein Dokument bei Bedarf als PDF oder UTF-8-Text. Der Export ist eine Kopie für Weitergabe oder Ablage; das Rechly-Dokument bleibt die bearbeitbare Fassung.",
+      "Arbeite nicht mit geheimen Zugangsdaten in Dokumenten. Passwörter, API-Schlüssel und MCP-Token gehören in einen Passwortmanager, nicht in Notizen."
+     ],
+     "note": "Workspace-Dokumente sind interne Arbeitsunterlagen. Sie ersetzen keine revisionssichere Ablage der tatsächlich versendeten Rechnungen, Verträge oder Belege."
+    },
+    {
+     "id": "kalender",
+     "title": "3. Eigenen Kalender und Buchungskalender unterscheiden",
+     "paragraphs": [
+      "Der Kalender- und Terminbereich führt eigene Kalendereinträge mit sichtbaren Buchungen und Sperrzeiten zusammen, sofern beide Module aktiv sind. Eigene Einträge sind deine Planung; öffentliche Buchungen entstehen dagegen über die Buchungsseite und deren Regeln. Wenn ein Eintrag falsch ist, korrigiere ihn an der Quelle, damit keine doppelte Wahrheit entsteht.",
+      "Monats-, Wochen-, Tages- und Agendaansichten beantworten unterschiedliche Fragen. Aufgaben- und Rechnungsfristen können als Orientierung erscheinen, sind aber keine gebuchten Termine. Prüfe bei Zeitkonflikten immer die zugrunde liegenden Buchungen und eigenen Sperrzeiten."
+     ],
+     "links": [
+      {
+       "label": "Kalender öffnen",
+       "href": "/dashboard/calendar"
+      },
+      {
+       "label": "Online-Terminbuchung einrichten",
+       "href": "/hilfe/termine"
+      }
+     ]
+    },
+    {
+     "id": "serientermine",
+     "title": "4. Wiederkehrende Termine und Erinnerungen",
+     "steps": [
+      "Lege einen Termin mit Titel, Start, Ende, Kategorie sowie optional Ort und Notizen an. Ganztägige und mehrtägige Termine werden unterstützt.",
+      "Wähle bei Bedarf eine tägliche, wöchentliche, monatliche oder jährliche Wiederholung, das Intervall und ein Enddatum. Kontrolliere danach mehrere Vorkommen in verschiedenen Ansichten.",
+      "Beim Bearbeiten entscheidest du je nach Oberfläche, ob die Serie oder ein einzelnes Vorkommen geändert wird. Ausnahmen sollten erkennbar bleiben; lösche nicht unbedacht die ganze Serie, wenn nur ein Tag ausfällt.",
+      "Aktiviere Erinnerungen pro Browser, wenn du Hinweise erhalten willst. Sie hängen vom offenen Dashboard und der Browserberechtigung ab und sind weder E-Mail-Versand noch zuverlässiger Wecker bei geschlossenem Browser."
+     ],
+     "note": "Kalenderzeiten folgen der Zeitzone des betrachtenden Geräts. Prüfe bei Reisen und Sommerzeitwechseln besonders Serientermine und Termine in anderen Zeitzonen."
+    },
+    {
+     "id": "ics",
+     "title": "5. Kalender per ICS importieren und exportieren",
+     "steps": [
+      "Exportiere zuerst eine Sicherung deines Rechly-Kalenders. So kannst du einen fehlgeschlagenen Import nachvollziehen.",
+      "Importiere die ICS-Datei über die Vorschau. Rechly erkennt bereits importierte Termin-IDs und überspringt Duplikate; große Dateien werden in begrenzten Blöcken verarbeitet und können bei Unterbrechung fortgesetzt werden.",
+      "Prüfe nach dem Import Stichproben in Tages- und Monatsansicht, insbesondere Serientermine, Ausnahmen, Erinnerungen und Tage rund um Zeitumstellungen.",
+      "Exportiere den Kalender, wenn du ihn in einer anderen Kalenderanwendung lesen willst. ICS-Austausch ist eine Momentaufnahme und keine laufende Synchronisation in zwei Richtungen."
+     ],
+     "bullets": [
+      "Unterstützt werden ein klar begrenzter lokaler beziehungsweise UTC-ICS-Umfang; komplexe Zeitzonen- und Serienänderungen können abgelehnt werden.",
+      "Eine Datei darf höchstens 5 MB groß sein und bis zu 2.000 Termine enthalten.",
+      "Bei einer Fehlermeldung bleibt der Import nicht als stiller Teilimport unklar: Lies die Meldung, korrigiere die Quelldatei und wiederhole die Vorschau."
+     ]
+    },
+    {
+     "id": "workspace-export",
+     "title": "6. Arbeitsbereich sichern und Grenzen kennen",
+     "paragraphs": [
+      "Der Workspace-Export lädt Projekte, Aufgaben, Dokumente, Zeitdaten, Timer- und Abrechnungsbezüge sowie Kalenderinhalte als JSON herunter. Er ist getrennt vom allgemeinen Rechly-Backup für Firmendaten, Kunden, Produkte, Rechnungen, Angebote und Ausgaben zu speichern.",
+      "Für diesen Arbeitsbereich gibt es noch keine automatische Wiederherstellung oder Zusammenführung über denselben Export und keinen laufenden Desktop-Abgleich. Behandle die Datei daher als zusätzliche Sicherung und Nachweismöglichkeit, nicht als garantierten Ein-Klick-Rückweg."
+     ],
+     "links": [
+      {
+       "label": "Daten sichern und umziehen",
+       "href": "/hilfe/datensicherung-und-umzug"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "projekte-und-zeiten",
+    "termine",
+    "berichte-steuern-und-datev"
+   ]
+  },
+  {
+   "slug": "ki-in-rechly",
+   "title": "KI in Rechly: Anbieter, Rechnungshilfe und Beleg-OCR",
+   "category": "KI & Integrationen",
+   "minutes": 9,
+   "description": "Die optionale, in Rechly eingebaute KI mit eigenem Anbieter oder Ollama einrichten, Rechnungsentwürfe vorbereiten und Belegdaten kontrolliert erkennen lassen.",
+   "sections": [
+    {
+     "id": "zwei-wege",
+     "title": "1. Zwei verschiedene KI-Wege nicht verwechseln",
+     "table": {
+      "headers": [
+       "Weg",
+       "Wo die KI arbeitet",
+       "Typischer Nutzen"
+      ],
+      "rows": [
+       [
+        "KI in Rechly",
+        "Mit deinem konfigurierten Cloud-Anbieter oder einem lokal erreichbaren Ollama; Rechly ruft Text- und Belegfunktionen auf.",
+        "Positionen formulieren, Rechnungsnotizen und Zahlungsbedingungen entwerfen, Freitext in einen Entwurf umwandeln, Belegdaten vorschlagen."
+       ],
+       [
+        "MCP-Assistent",
+        "In ChatGPT, Muse, Grok oder Gemini; Rechly stellt geprüfte Werkzeuge bereit.",
+        "Im Chat recherchieren, Datensätze anlegen, Status bestätigen, Statistiken und PDFs abrufen."
+       ]
+      ]
+     },
+     "paragraphs": [
+      "Beide Wege sind optional und können unabhängig voneinander genutzt werden. Die eingebaute KI hilft direkt im Formular. MCP verlagert die Unterhaltung in deinen KI-Chat und braucht in Rechly keinen Sprachmodell-Schlüssel."
+     ],
+     "links": [
+      {
+       "label": "MCP-Anleitung",
+       "href": "/hilfe/ki-assistenten-verbinden"
+      }
+     ]
+    },
+    {
+     "id": "anbieter-einrichten",
+     "title": "2. Anbieter und Modell einrichten",
+     "steps": [
+      "Öffne Einstellungen → KI. Wähle Ollama, OpenAI, Anthropic oder OpenRouter und trage das gewünschte Modell ein beziehungsweise wähle eine angebotene Voreinstellung.",
+      "Hinterlege bei Cloud-Anbietern deinen API-Schlüssel. Er wird serverseitig verschlüsselt gespeichert, wenn die Installation entsprechend konfiguriert ist. Verrate ihn nicht im Chat, in Tickets oder Screenshots.",
+      "Passe die Basis-URL nur an, wenn du einen abweichenden kompatiblen Endpoint oder einen eigenen Ollama-Server nutzt. Für Ollama ist in der Regel kein Schlüssel erforderlich.",
+      "Formuliere die Systemanweisung knapp und sachlich. Sie soll Ton und Zweck vorgeben, aber keine Geschäftsregeln vortäuschen, die Rechly nicht prüft.",
+      "Speichere und verwende die Testfunktion. Eine erfolgreiche Antwort beweist den Zugang, noch nicht die fachliche Qualität für deine Rechnungen."
+     ],
+     "note": "Auf der gehosteten Website kann ein lokaler Ollama-Server auf deinem eigenen Rechner aus Sicherheitsgründen gesperrt sein; die Website erreicht localhost auf deinem Gerät nicht. Lokal beziehungsweise selbst gehostete Installationen können lokale Endpoints erlauben, wenn der Betreiber sie aktiviert hat. Cloud-Anbieter können eigene Kosten verursachen und werden durch ein Tageslimit der Installation begrenzt.",
+     "links": [
+      {
+       "label": "KI-Einstellungen öffnen",
+       "href": "/dashboard/settings?tab=ai"
+      }
+     ]
+    },
+    {
+     "id": "rechnungshilfe",
+     "title": "3. Entwürfe und Texte mit der Rechnungshilfe vorbereiten",
+     "steps": [
+      "Öffne die Rechnungserstellung und nutze die KI-Schnelleingabe, wenn du eine Leistung in Alltagssprache beschreiben willst. Nenne Kunde, Leistung, Menge, Preis, Steuersatz und Zeitraum möglichst vollständig.",
+      "Prüfe den erzeugten Entwurf Feld für Feld. Die Hilfe kann Namen falsch zuordnen, Einheiten missverstehen oder einen falschen Steuersatz vorschlagen. Sie schafft keinen Freifahrtschein für ungeprüfte Ausgabe.",
+      "Nutze Textaktionen für Positionsbeschreibungen, Rechnungshinweise, Zahlungsbedingungen und eine Antwort an überfällige Kunden. Lies jeden Vorschlag vor dem Übernehmen und passe Ton, konkrete Fristen und Betrag an.",
+      "Wenn ein Modell nicht verfügbar ist, kann ein lokaler Basisparser einfache Entwürfe bereitstellen. Auch dann gilt: Erst prüfen, dann speichern."
+     ]
+    },
+    {
+     "id": "beleg-ocr",
+     "title": "4. Belege erkennen lassen, aber Beträge selbst kontrollieren",
+     "steps": [
+      "Lade im Ausgabenbereich ein unterstütztes Belegbild hoch und starte die OCR beziehungsweise KI-Erkennung, sofern sie angeboten wird.",
+      "Vergleiche Lieferant, Datum, Bruttobetrag und Steuersatz mit dem Original. Dezimalstellen und ähnliche Zeichen wie 0/O oder 1/l sind besonders fehleranfällig.",
+      "Wähle Kategorie und Zahlungsart bewusst. Erkannte Werte sind Vorschläge; erst dein Speichern macht daraus eine Ausgabe.",
+      "Behalte den Originalbeleg. Ein erkannter Text beziehungsweise ein Chatverlauf ersetzt nicht die Rechnung des Lieferanten."
+     ],
+     "links": [
+      {
+       "label": "Ausgaben öffnen",
+       "href": "/dashboard/expenses"
+      }
+     ]
+    },
+    {
+     "id": "kosten-datenschutz",
+     "title": "5. Kosten und Datenfluss steuern",
+     "bullets": [
+      "Bei OpenAI, Anthropic oder OpenRouter werden die Inhalte der jeweiligen Anfrage an den Anbieter gesendet. Prüfe dessen Vertrags-, Speicher- und Trainingsbedingungen.",
+      "Ollama kann lokal beziehungsweise im eigenen Netz arbeiten. Dann hängen Datenschutz, Leistung und Verfügbarkeit von deiner eigenen Hardware und Absicherung ab.",
+      "Jeder Test und jede Formulierung kann API-Kosten erzeugen. Halte Systemanweisung und Eingaben knapp und beobachte die Nutzung im Anbieterkonto.",
+      "Gib keine Passwörter, MCP-Token, vollständigen Bankdaten oder unnötigen Personendaten in freie KI-Felder ein."
+     ],
+     "paragraphs": [
+      "Wenn Ergebnisse plötzlich schlechter werden, prüfe zuerst Modell, Basis-URL und Kontingent beim Anbieter statt dieselbe Anfrage viele Male zu wiederholen. Wechsle das Modell nur mit einem kleinen Testfall, dessen richtiges Ergebnis du kennst."
+     ]
+    }
+   ],
+   "related": [
+    "ki-assistenten-verbinden",
+    "rechnungen-im-detail",
+    "ausgaben-und-bank"
+   ]
+  },
+  {
+   "slug": "desktop-app",
+   "title": "Rechly Desktop installieren und offline arbeiten",
+   "category": "Daten & Versionen",
+   "minutes": 10,
+   "description": "Die eigenständige Desktop-App für Windows und macOS installieren, lokale Daten sichern, Updates einspielen, Vault-Daten übertragen und typische Startprobleme lösen.",
+   "sections": [
+    {
+     "id": "download-installieren",
+     "title": "1. Richtige Desktop-Version herunterladen und installieren",
+     "steps": [
+      "Öffne die Downloadseite und wähle Windows 10/11 (64-Bit) beziehungsweise macOS ab Version 12. Auf Apple-Silicon-Rechnern nutzt du die arm64-Datei, auf Intel-Macs die x64-Datei.",
+      "Starte unter Windows den Installer. Zeigt SmartScreen einen Hinweis zu einem noch unbekannten Herausgeber, prüfe zuerst Quelle und Dateiname; die auf der Downloadseite beschriebene Ausnahme gilt nur für die offizielle GitHub-Datei.",
+      "Ziehe die App unter macOS in den Programme-Ordner. Öffne sie beim ersten Mal gegebenenfalls per Rechtsklick → Öffnen, wenn Gatekeeper warnt.",
+      "Beim ersten Start wird die lokale SQLite-Datenbank auf deinem Gerät angelegt. Du brauchst für die Kernfunktionen weder Konto noch Internetverbindung."
+     ],
+     "links": [
+      {
+       "label": "Desktop-Version und Downloads",
+       "href": "/desktop"
+      }
+     ]
+    },
+    {
+     "id": "offline-arbeiten",
+     "title": "2. Was offline funktioniert – und was nicht",
+     "paragraphs": [
+      "Die eigenständige Desktop-App ist auf lokale Rechnungsarbeit ausgelegt: Kunden, Artikel, Rechnungen, Angebote, Ausgaben, lokale Exporte und ihre weiteren nativen Module bleiben auf deinem Gerät verfügbar. Die eigenständige App ist nicht einfach ein zweiter Tab der Web-App und übernimmt keine Cloud-Sitzung.",
+      "Öffentliche Online-Buchungen, geteilte Cloud-Links, Cloud-KI und MCP aus ChatGPT & Co. benötigen eine erreichbare Web-Installation. Lokale KI über Ollama kann dagegen auf derselben Hardware laufen. Updates, Downloads, externe Validierungen und E-Mail-Versand hängen ebenfalls von deinem System beziehungsweise Internetzugang ab."
+     ],
+     "table": {
+      "headers": [
+       "Bereich",
+       "Desktop",
+       "Web"
+      ],
+      "rows": [
+       [
+        "Speicherort",
+        "Lokale SQLite-Datenbank auf deinem Gerät",
+        "Backend der verwendeten Installation"
+       ],
+       [
+        "Internet",
+        "Für Kernfunktionen nicht erforderlich",
+        "Für Anmeldung, Laden und Speichern erforderlich"
+       ],
+       [
+        "Terminbuchung",
+        "Lokaler Kalender; keine öffentliche Buchungsseite allein durch die Installation",
+        "Öffentliche Buchungsseite möglich"
+       ],
+       [
+        "KI",
+        "Optional lokal über Ollama oder eigenen Schlüssel",
+        "MCP aus Cloud-Assistenten und optionale Rechly-KI möglich"
+       ],
+       [
+        "Synchronisierung",
+        "Kein automatischer Zwei-Wege-Abgleich zur Web-App",
+        "Gemeinsamer Web-Datenbestand je Konto"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "desktop-backup",
+     "title": "3. Lokale Daten verschlüsselt sichern",
+     "steps": [
+      "Öffne Einstellungen → Lokale Daten & Sicherungen und erstelle eine verschlüsselte Sicherung, bevor du Gerät, Version oder Datenbestand wechselst.",
+      "Wähle ein einmaliges Passwort mit mindestens 12 Zeichen und speichere es getrennt in einem Passwortmanager. Ohne es kann niemand die Sicherung wiederherstellen.",
+      "Lege eine Kopie auf einem anderen Laufwerk oder einem geschützten externen Speicher ab. Eine Datei auf derselben kaputten Festplatte ist kein ausreichendes Backup.",
+      "Teste die Wiederherstellungs-Vorschau, bevor du dich auf die Sicherung verlässt. Vor einem echten Zurückspielen sicherst du immer zuerst den aktuellen Stand."
+     ],
+     "note": "Die laufende lokale Datenbank selbst ist nicht allein durch die Backup-Verschlüsselung geschützt. Aktiviere FileVault beziehungsweise BitLocker und sperre dein Benutzerkonto auf dem Gerät.",
+     "links": [
+      {
+       "label": "Sicherungen richtig erstellen",
+       "href": "/hilfe/datensicherung-und-umzug"
+      }
+     ]
+    },
+    {
+     "id": "desktop-updates",
+     "title": "4. Updates kontrolliert einspielen",
+     "steps": [
+      "Erstelle zuerst eine verschlüsselte Sicherung und schließe die App vollständig.",
+      "Lade den Installer ausschließlich von der offiziellen Download- beziehungsweise GitHub-Release-Seite und achte auf die passende Windows- oder Mac-Architektur.",
+      "Installiere die neue Version, starte Rechly und prüfe zuerst Firmendaten, eine vorhandene Rechnung und einen Export. Erst wenn diese Stichprobe stimmt, arbeitest du produktiv weiter.",
+      "Bewahre den vorherigen Installer und die Sicherung, bis die neue Version einige Tage zuverlässig gelaufen ist. Eine Web-Aktualisierung aktualisiert die installierte Desktop-App nicht automatisch."
+     ]
+    },
+    {
+     "id": "vault-bridge",
+     "title": "5. Zwischen Desktop und Web wechseln",
+     "paragraphs": [
+      "Web und Desktop synchronisieren sich nicht laufend. Für einen Wechsel nutzt du eine unterstützte Export-/Importstrecke und prüfst die Vorschau. Eine verschlüsselte Desktop-Sicherung (.rechly-backup) kann im Web-Import über den Vault-Bridge-Ablauf entschlüsselt und als Datengrundlage geprüft werden; sie ist ein anderes Format als der allgemeine JSON-Export.",
+      "Arbeite während eines Umzugs nicht parallel in beiden Versionen. Lege einen Stichtag fest, importiere, vergleiche Anzahlen und Summen und nutze danach eine Version als führenden Bestand. Belege, Lieferadressen, Spezialfelder und Nummernkreis brauchen besondere Stichproben."
+     ],
+     "links": [
+      {
+       "label": "Daten sichern und umziehen",
+       "href": "/hilfe/datensicherung-und-umzug#wechsel"
+      }
+     ]
+    },
+    {
+     "id": "desktop-fehler",
+     "title": "6. App startet nicht oder verhält sich unerwartet",
+     "bullets": [
+      "SmartScreen beziehungsweise Gatekeeper: Nur die offizielle Downloadquelle verwenden und die Anweisungen auf der Downloadseite befolgen.",
+      "Nach einem Update fehlen Daten vermeintlich: Prüfe, ob du die eigenständige Desktop-App statt der Web-App oder eine zweite Installation geöffnet hast.",
+      "PDF- oder Druckprobleme: Erstelle einen Testentwurf, prüfe Druckdialog und Systemdrucker und notiere, ob Vorschau oder nur der Ausdruck betroffen ist.",
+      "Lokale KI antwortet nicht: Läuft Ollama tatsächlich, ist das gewählte Modell installiert und ist dieselbe Adresse aus der App erreichbar?",
+      "Vor Supportanfragen Version, Betriebssystem und konkrete Meldung notieren. Keine Datenbank oder verschlüsselte Sicherung samt Passwort per E-Mail senden."
+     ],
+     "links": [
+      {
+       "label": "Allgemeine Fehlerbehebung",
+       "href": "/hilfe/fehlerbehebung"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "web-und-desktop",
+    "datensicherung-und-umzug",
+    "fehlerbehebung"
+   ]
+  },
+  {
+   "slug": "tools-und-vorlagen",
+   "title": "Kostenlose Tools, Vorlagen und Lexikon",
+   "category": "Arbeitsalltag",
+   "minutes": 7,
+   "description": "Die 31 Browser-Tools, Rechnungsvorlagen und das Steuer-Lexikon sinnvoll nutzen, Ergebnisse prüfen und in den Rechly-Arbeitsablauf übernehmen.",
+   "sections": [
+    {
+     "id": "tool-finden",
+     "title": "1. Das passende Werkzeug finden",
+     "steps": [
+      "Öffne die Tools-Übersicht und filtere nach Tagesgeschäft & E-Rechnung, Finanzen & Steuern, Kalkulation & HR oder Recht & Vorlagen. Schau dir auch ähnliche Werkzeuge am Ende jeder Tool-Seite an.",
+      "Suche nach dem konkreten Ergebnis, nicht nach einem Oberbegriff: Willst du eine XML-Datei ansehen, einen SEPA-QR-Code erzeugen, eine USt-IdNr. prüfen oder einen Stundenzettel ausfüllen?",
+      "Lies vor der Nutzung die kurzen Hinweise und häufigen Fragen direkt auf der Tool-Seite. Dort steht, was das Werkzeug berechnet und was ausdrücklich nicht geprüft wird.",
+      "Wenn ein Ergebnis in eine echte Rechnung oder Buchung einfließt, übernimm es in Rechly und prüfe dort Betrag, Steuer und Empfänger erneut. Das Tool kennt deinen konkreten Vertrag nicht."
+     ],
+     "links": [
+      {
+       "label": "Alle kostenlosen Tools",
+       "href": "/tools"
+      }
+     ]
+    },
+    {
+     "id": "tool-bereiche",
+     "title": "2. Die vier Tool-Bereiche",
+     "table": {
+      "headers": [
+       "Bereich",
+       "Typische Aufgaben",
+       "Nächster Schritt in Rechly"
+      ],
+      "rows": [
+       [
+        "Tagesgeschäft & E-Rechnung",
+        "E-Rechnung ansehen, GiroCode erstellen, USt-IdNr. oder Leitweg-ID prüfen, Rechnung/Angebot/Lieferschein/Quittung erzeugen.",
+        "Position, Bankdaten oder Ergebnis in Rechnung und Stammdaten übernehmen und dort erneut prüfen."
+       ],
+       [
+        "Finanzen & Steuern",
+        "Verzugszinsen, Skonto, Steuern, EÜR/UStVA-Hilfen, Reverse Charge, AfA/GWG und SEPA-Dateien vorbereiten.",
+        "Ergebnis mit Beleg und Steuerberatung abgleichen; Zahlung beziehungsweise Buchung in Rechly nachvollziehen."
+       ],
+       [
+        "Kalkulation & HR",
+        "Stundensatz, Arbeitstage, Spesen, Fahrtkosten, Stundenzettel und Marge kalkulieren.",
+        "Gewählte Preise als Produkt speichern oder erfasste Zeiten sauber im Arbeitsbereich führen."
+       ],
+       [
+        "Recht & Vorlagen",
+        "Impressum, Bewirtungsbeleg, Kassenbuch/Eigenbeleg, Bautagebuch und Mahnung vorbereiten.",
+        "erzeugtes Dokument prüfen, anpassen und im eigenen Ablagesystem mit dem Geschäftsvorfall speichern."
+       ]
+      ]
+     }
+    },
+    {
+     "id": "browser-datenschutz",
+     "title": "3. Browser-Tools und deine Eingaben",
+     "paragraphs": [
+      "Die öffentlichen Werkzeuge sind auf Nutzung ohne Registrierung ausgelegt. Die zentralen Rechner und Generatoren arbeiten direkt im Browser; die jeweilige Tool-Seite beschreibt, ob Dateien lokal gelesen oder ein Prüf-Dienst angesprochen wird. Verwechsle „lokal im Browser“ nicht mit einer Ablage: Nach dem Schließen kann ein Ergebnis verloren sein.",
+      "Für produktive Dokumente ist die angemeldete Rechly-App der bessere Ort, weil Kunden, Produkte, Nummernkreise, Steuerlogik und Exporte dort zusammenhängen. Nutze freie Generatoren für Einzelfälle und die App für wiederkehrende, nachweispflichtige Arbeit."
+     ],
+     "bullets": [
+      "Lade eine Datei nur in ein Tool, dessen Datenverarbeitung auf der Tool-Seite beschrieben ist.",
+      "Gib Zugangsdaten, API-Schlüssel und ungekürzte Bankdaten nicht in allgemeine Textfelder ein.",
+      "Speichere das Ergebnis sofort und benenne es mit Datum und Vorgang, damit du es später zuordnen kannst."
+     ]
+    },
+    {
+     "id": "vorlagen-lexikon",
+     "title": "4. Vorlagen und Steuer-Lexikon richtig nutzen",
+     "paragraphs": [
+      "Der Vorlagen-Bereich bündelt Rechnungsvorlagen für Branchen und Sonderfälle. Eine Vorlage ist ein Aufbau- und Inhaltsgerüst, kein Freibrief für deine konkrete Leistung. Ersetze alle Beispielwerte, prüfe Steuersatz und Pflichtangaben und passe Zahlungsbedingungen an.",
+      "Das Steuer-Lexikon erklärt Begriffe in verständlicher Sprache und verlinkt in passende Werkzeuge oder Rechly-Abläufe. Nutze es, um einen Begriff vor einer Entscheidung zu verstehen; eine kurze Definition ersetzt keine Einzelfallberatung, besonders bei Fristen, Reverse Charge, Kleinunternehmerstatus und gemischten Leistungen."
+     ],
+     "links": [
+      {
+       "label": "Rechnungsvorlagen ansehen",
+       "href": "/vorlagen"
+      },
+      {
+       "label": "Steuer-Lexikon öffnen",
+       "href": "/lexikon"
+      }
+     ]
+    },
+    {
+     "id": "tool-ergebnisse-pruefen",
+     "title": "5. Ergebnisse in Rechly weiterverwenden",
+     "steps": [
+      "Prüfe zuerst das Ergebnis des Tools selbst: Datum, Brutto/Netto, Zinssatz, Zeitraum und Rundung müssen zum Geschäftsfall passen.",
+      "Übertrage nur benötigte Werte in Rechly und nutze dort gespeicherte Kunden beziehungsweise Produkte, damit Schreibweise und Steuersatz konsistent bleiben.",
+      "Speichere Quelldatei, Tool-Ergebnis und finale Rechly-Datei zusammen. So kannst du später nachvollziehen, woraus ein Betrag entstanden ist.",
+      "Stimmt ein Ergebnis nicht mit deiner Vereinbarung oder einem Gesetzestext überein, gewinnt deine geprüfte fachliche Grundlage, nicht der Rechner."
+     ]
+    }
+   ],
+   "related": [
+    "rechnungen-im-detail",
+    "e-rechnung-und-aufbewahrung",
+    "berichte-steuern-und-datev"
+   ]
+  },
+  {
+   "slug": "selbst-hosten-und-betrieb",
+   "title": "Rechly selbst hosten und sicher betreiben",
+   "category": "Daten & Versionen",
+   "minutes": 12,
+   "description": "Architektur, Appwrite-Versionen, Reverse Proxy, Umgebungsvariablen, Schema-Migrationen, verschlüsselte Backups, Updates und Betriebsprüfungen für eigene Installationen.",
+   "sections": [
+    {
+     "id": "architektur",
+     "title": "1. Architektur und Verantwortungsgrenze",
+     "paragraphs": [
+      "Eine selbst gehostete Web-Installation besteht aus der Next.js-Anwendung und einer Appwrite-Instanz für Anmeldung, Datenbank und serverseitige Operationen. Du betreibst Domain, HTTPS, Datenbank, Updates, Backups und Monitoring. Rechly selbst ist keine verwaltete Cloud, sobald du diese Variante wählst.",
+      "Pinne Versionen statt latest zu verwenden. Die technische Dokumentation nennt Appwrite 1.8.1 mit passenden SDKs, MariaDB 10.11 und Redis 7.2.4. Ein Appwrite-Major-Upgrade ist kein Routine-Update, sondern braucht SDK-Kompatibilität, Staging-Test und ein wiederherstellbares Backup."
+     ],
+     "links": [
+      {
+       "label": "Technische Self-Hosting-Dokumentation auf GitHub",
+       "href": "https://github.com/myaxyo/rechly_web/blob/main/docs/SELF_HOSTING.md"
+      }
+     ]
+    },
+    {
+     "id": "appwrite-aufsetzen",
+     "title": "2. Appwrite hinter dem Reverse Proxy aufsetzen",
+     "steps": [
+      "Lege die bereitgestellte Compose-Datei unter /opt/appwrite ab und erzeuge eine .env mit Dateirechten 600. Setze Domain und Domain-Ziel auf deinen API-Hostnamen und erzwinge HTTPS.",
+      "Erzeuge einen starken OpenSSL-Schlüssel und bewahre eine Kopie offline im Passwortmanager auf. Sein Verlust kann verschlüsselte OAuth-, SMTP- und Passwortdaten unlesbar machen.",
+      "Lege die internen Datenbank- und Redis-Hostnamen exakt wie dokumentiert fest, damit Container in gemeinsamen Proxy-Netzen nicht kollidieren. Redis bleibt im internen Netz ohne Passwort, solange es nicht veröffentlicht wird.",
+      "Konfiguriere SMTP mit STARTTLS, damit E-Mail-Bestätigungen und Passwort-Wiederherstellung funktionieren. Teste beide E-Mail-Wege mit einem Testkonto.",
+      "Starte den Stack, lege den ersten Admin und das Projekt in der Konsole an und wende appwrite.config.json an. Führe danach nur die Migrationen aus, deren Attribute auf deiner Installation fehlen; sie sind additiv und erneut ausführbar.",
+      "Registriere die Web-Domain unter Overview → Platforms → Web. Ohne passende Plattform schlagen Browser- und OAuth-Abläufe an CORS beziehungsweise Redirect-Prüfungen fehl."
+     ]
+    },
+    {
+     "id": "umgebung",
+     "title": "3. Next.js-Umgebung und Build-Verhalten",
+     "paragraphs": [
+      "Nutze deploy/self-hosted.env.example als Checkliste. Serverseitige Appwrite-Adresse, Projekt-ID und API-Schlüssel dürfen nicht mit Browserwerten verwechselt werden. NEXT_PUBLIC_-Variablen werden beim Build in das Client-Bundle eingebettet; nach ihrem Wechsel brauchst du einen vollständigen Rebuild ohne Cache, nicht nur einen Container-Neustart.",
+      "Für MCP muss NEXT_PUBLIC_APP_URL die exakte öffentliche Herkunft sein und NEXT_PUBLIC_RECHLY_MCP_ENABLED vor dem Build gesetzt sein. Optionale Module wie Workspace folgen demselben Muster und brauchen zusätzlich ihre Migration. Setze Secrets über die Hosting-Umgebung, niemals im Git-Repository."
+     ],
+     "bullets": [
+      "Rotiere Server-API-Schlüssel, wenn Mitarbeitende oder Dienstleister Zugriff hatten.",
+      "Prüfe nach jedem Domainwechsel Plattform-Eintrag, OAuth-Rücksprungadressen und MCP-Discovery in einem privaten Browserfenster.",
+      "Halte Build- und Laufzeitwerte für NEXT_PUBLIC_-Variablen synchron, damit Browser und Server keine unterschiedlichen Installationen sehen."
+     ]
+    },
+    {
+     "id": "backups-updates",
+     "title": "4. Verschlüsselte Backups und Updates",
+     "steps": [
+      "Erzeuge ein age-Schlüsselpaar. Nur der öffentliche Empfängerschlüssel gehört in die Backup-Konfiguration auf dem Server; der private Schlüssel bleibt offline im Passwortmanager.",
+      "Installiere das Backup-Skript mit Ausführungsrechten nur für den Betreiber und plane es per Cron. Ein Lauf bündelt Datenbank-Dump, Upload-Volume und die Appwrite-Konfiguration verschlüsselt und kann optional per SFTP auslagern.",
+      "Teste eine Entschlüsselung und Wiederherstellung auf einem separaten System, bevor du dich auf die Sicherung verlässt. Notiere, welche Versionen und Schlüssel zusammengehören.",
+      "Vor jedem Rechly- oder Appwrite-Update: Backup auslösen, Release-Hinweise und Migrationsskripte lesen, auf Staging testen und erst danach Produktion umstellen.",
+      "Mache einen Rollback-Pfad ausdrücklich: vorheriges Image beziehungsweise vorherigen Commit, Datenbankstand und Zeitpunkt festhalten. Schema-Migrationen sind additiv gedacht, aber ein getestetes Backup bleibt die verlässliche Rückfallposition."
+     ]
+    },
+    {
+     "id": "betrieb-pruefen",
+     "title": "5. Betriebsprüfung nach jeder Änderung",
+     "bullets": [
+      "Startseite, Registrierung, Anmeldung, Passwort-Wiederherstellung und E-Mail-Bestätigung funktionieren mit einem Testkonto.",
+      "Ein Testkunde, ein Produkt und ein Rechnungsentwurf lassen sich erzeugen; PDF, ZUGFeRD und XRechnung lassen sich exportieren.",
+      "MCP-Discovery liefert den richtigen Aussteller, ein unautorisierter MCP-Aufruf liefert 401, und die Domainprüfung beziehungsweise der Connector funktioniert, falls MCP aktiv ist.",
+      "Speicherplatz, Containerzustand, Appwrite-Worker und application logs zeigen keine wiederkehrenden Schreibfehler. Richte eine Warnung deutlich vor 100 % Festplattennutzung ein.",
+      "Backup-Zeitstempel und Offsite-Kopie sind aktuell; eine Rücksicherung wurde mindestens einmal geübt."
+     ],
+     "paragraphs": [
+      "Bei einer Migration helfen ein read-only JSONL-Export und der Vergleich von Nutzerzahlen, Zeilen, Hashes und Eigentümern. Da offizielle Appwrite-Migrationen Zeitstempel zurücksetzen können, steht ein Reparaturskript bereit, das die ursprünglichen UTC-Zeitstempel aus dem Export wiederherstellt."
+     ]
+    }
+   ],
+   "related": [
+    "datensicherung-und-umzug",
+    "ki-assistenten-verbinden",
+    "desktop-app"
+   ]
+  },
+  {
+   "slug": "mcp-prompt-bibliothek",
+   "title": "MCP-Prompt-Bibliothek: Exakte Prompts für jede Rechly-Aktion",
+   "category": "KI & Integrationen",
+   "minutes": 16,
+   "description": "Kopierfertige deutsche Prompts für alle 14 Rechly-MCP-Werkzeuge in ChatGPT, Muse, Grok und Gemini – plus sichere Mehrschritt-Abläufe und klare Grenzen.",
+   "sections": [
+    {
+     "id": "so-nutzt-du-prompts",
+     "title": "1. So verwendest du diese Prompt-Bibliothek",
+     "steps": [
+      "Kopiere einen Prompt und ersetze alle Angaben in eckigen Klammern, zum Beispiel [RE-2026-0007], durch deine echten Werte. Entferne die Klammern danach.",
+      "Nenne Rechly ausdrücklich, wenn der Assistent den Connector nicht automatisch wählt. In manchen Apps wählst du Rechly zusätzlich über das App- beziehungsweise Connector-Symbol oder mit @ aus.",
+      "Formuliere zuerst eine Lesefrage, wenn du die richtige Kunden-, Produkt- oder Rechnungs-ID nicht kennst. Der Assistent soll Kandidaten zeigen, statt zu raten.",
+      "Prüfe bei Schreibaktionen die Zusammenfassung des Assistenten, bevor du eine Folgefrage oder Bestätigung sendest. Bei Statuswechseln ist die zusätzliche Vorschau technisch erzwungen.",
+      "Gib im Prompt keine Passwörter, MCP-Token, Bank-Zugangsdaten oder vollständigen Zahlungsdaten ein. Die Anmeldung bleibt im Browser; ein Token gehört nur in die Connector-Einstellungen."
+     ],
+     "note": "Die Prompts sind auf Deutsch formuliert. Du kannst dieselbe Struktur auf Englisch verwenden; Datumsangaben im Format JJJJ-MM-TT und Beträge mit klarer Brutto-/Netto-Angabe werden am zuverlässigsten verstanden.",
+     "links": [
+      {
+       "label": "Verbindung einrichten",
+       "href": "/hilfe/ki-assistenten-verbinden"
+      }
+     ]
+    },
+    {
+     "id": "alle-aktionen",
+     "title": "2. Ein exakter Startprompt für jede unterstützte Aktion",
+     "table": {
+      "headers": [
+       "Aktion und Werkzeug",
+       "Exakter Prompt zum Anpassen",
+       "Recht"
+      ],
+      "rows": [
+       [
+        "Verbundenes Konto erkennen · whoami",
+        "„Welches Rechly-Konto ist über diese Verbindung angemeldet? Zeige Name und E-Mail-Adresse.“",
+        "read"
+       ],
+       [
+        "Rechnungen auflisten · list_invoices",
+        "„Zeige meine [20] neuesten Rechnungen mit Status [Entwurf/gesendet/bezahlt/storniert]. Nenne Nummer, Kunde, Fälligkeit und Bruttobetrag.“",
+        "read"
+       ],
+       [
+        "Rechnung im Detail laden · get_invoice",
+        "„Lade Rechnung [RE-2026-0007] vollständig. Zeige alle Positionen, Steuersätze, Rabatte sowie Netto-, Steuer- und Bruttobetrag.“",
+        "read"
+       ],
+       [
+        "PDF abrufen · get_invoice_pdf",
+        "„Gib mir die ZUGFeRD-PDF zu Rechnung [RE-2026-0007] und nenne vor dem Link Empfänger und Gesamtbetrag.“",
+        "read"
+       ],
+       [
+        "Kunden finden · list_clients",
+        "„Suche in meinen Kunden nach ‚[Name oder Teilname]‘. Zeige passende Treffer mit Ort, E-Mail und USt-IdNr. Frage nach, wenn es mehrere Treffer gibt.“",
+        "read"
+       ],
+       [
+        "Produkte auflisten · list_products",
+        "„Zeige meine Produkte und Leistungen mit Einheit, Nettopreis und Umsatzsteuersatz. Beginne mit den ersten [30].“",
+        "read"
+       ],
+       [
+        "Angebote auflisten · list_offers",
+        "„Zeige meine neuesten [20] Angebote mit Angebotsnummer, Kunde, Gültigkeit, Status und Bruttosumme.“",
+        "read"
+       ],
+       [
+        "Ausgaben auflisten · list_expenses",
+        "„Zeige meine neuesten [30] Ausgaben mit Datum, Lieferant, Kategorie und Bruttobetrag. Bilde am Ende die Summe der gezeigten Ausgaben.“",
+        "read"
+       ],
+       [
+        "Kennzahlen laden · get_stats",
+        "„Fasse meine Rechnungsstatistik zusammen: Anzahl je Status sowie bezahlte und offene Bruttobeträge. Erkläre, was Entwürfe zur offenen Summe beitragen.“",
+        "read"
+       ],
+       [
+        "Kunde anlegen · create_client",
+        "„Lege die Firma [vollständiger Name] als Kunden an: [Straße und Hausnummer], [PLZ] [Ort], [Land], E-Mail [Adresse], Telefon [Nummer], USt-IdNr. [USt-IdNr.]. Frage nach, falls eine Pflichtangabe fehlt.“",
+        "write"
+       ],
+       [
+        "Produkt anlegen · create_product",
+        "„Lege die Leistung ‚[Name]‘ mit [Nettopreis] € je [Einheit] und [19] % Umsatzsteuer an. Beschreibung: [kurzer Text].“",
+        "write"
+       ],
+       [
+        "Rechnungsentwurf erstellen · create_invoice",
+        "„Erstelle einen Rechnungsentwurf für [exakter Kundenname]: [Menge] × [Leistung] zu je [Nettopreis] €, [19] % Umsatzsteuer, Leistungsdatum [JJJJ-MM-TT], zahlbar bis [JJJJ-MM-TT]. Zeige vor dem Speichern Kunde, Positionen und Gesamtbetrag.“",
+        "write"
+       ],
+       [
+        "Ausgabe erfassen · create_expense",
+        "„Erfasse eine Ausgabe: [Lieferant], [Bruttobetrag] €, [19] % Umsatzsteuer, Datum [JJJJ-MM-TT], Kategorie [Kategorie], Beschreibung ‚[Text]‘. Berechne Netto und Steuerbetrag aus dem Brutto.“",
+        "write"
+       ],
+       [
+        "Status ändern · set_invoice_status",
+        "„Setze Rechnung [RE-2026-0007] auf [gesendet/bezahlt/storniert]. Zeige zuerst die Vorschau und ändere nichts, bis ich in meiner nächsten Nachricht ausdrücklich bestätige.“ Danach, erst nach Prüfung: „Ja, bestätige die Statusänderung für [Rechnungsnummer] über [Betrag].“",
+        "write"
+       ]
+      ]
+     },
+     "note": "Der Assistent wählt die Werkzeuge normalerweise selbst. Die technischen Namen stehen hier nur, damit du nachvollziehen kannst, welche Aktion ein Prompt auslöst und welches Recht dafür nötig ist."
+    },
+    {
+     "id": "lesen-analysieren",
+     "title": "3. Prompts zum Suchen, Prüfen und Auswerten",
+     "bullets": [
+      "Offene Posten priorisieren: „Zeige alle gesendeten Rechnungen, deren Fälligkeit vor dem [Datum] lag. Sortiere nach Tagen überfällig absteigend und zeige nur Nummer, Kunde, Fälligkeit und Bruttobetrag. Kennzeichne, falls die Liste wegen einer Obergrenze unvollständig sein könnte.“",
+      "Bestimmte Rechnung finden: „Finde Rechnungen für [Kundenname] aus dem Zeitraum [JJJJ-MM-TT] bis [JJJJ-MM-TT]. Nutze das Erstellungsdatum nur, wenn das Ausstellungsdatum nicht verfügbar ist, und erkläre deine Filterung.“",
+      "Rechnung gegen Regel prüfen: „Lade Rechnung [Nummer] vollständig und prüfe: Stimmen Positionsnetto, Steuer und Brutto rechnerisch überein? Nenne jede Abweichung einzeln und ändere nichts.“",
+      "Kundenhistorie: „Zeige die neuesten Rechnungen und Angebote für [exakter Kundenname]. Trenne Entwürfe, gesendete und bezahlte Dokumente und nenne die jeweiligen Bruttosummen.“",
+      "Produktpreise vergleichen: „Zeige alle Produkte, deren Name ‚[Suchbegriff]‘ enthält. Vergleiche Einheit, Nettopreis und Steuersatz; markiere mögliche Dubletten, ändere aber nichts.“",
+      "Umsatz einordnen: „Nutze die Statistik und erkläre bezahlte gegenüber offenen Beträgen. Trenne Entwürfe von gesendeten Rechnungen und sage ausdrücklich, dass dies keine Steuerbilanz ist.“",
+      "Ausgaben auswerten: „Summiere die neuesten [100] Ausgaben nach Kategorie. Zeige zusätzlich die fünf größten Ausgaben mit Lieferant, Datum und Brutto; kennzeichne, dass ältere Ausgaben außerhalb der Liste nicht enthalten sind.“",
+      "Angebotslage: „Welche Angebote laufen in den nächsten 14 Tagen aus? Zeige Angebotsnummer, Kunde, Gültigkeit und Bruttosumme. Verändere keinen Status.“"
+     ],
+     "paragraphs": [
+      "Die Listenwerkzeuge liefern eine begrenzte Anzahl Datensätze. Für eine verbindliche Vollauswertung lässt du den Assistenten seine Filter und Grenzen offenlegen und vergleichst die Trefferanzahl mit Rechly. Formuliere zum Beispiel: „Wenn genau 100 Ergebnisse zurückkommen, warne mich, dass ältere Einträge fehlen könnten.“"
+     ]
+    },
+    {
+     "id": "schreiben",
+     "title": "4. Prompts zum Anlegen von Datensätzen",
+     "bullets": [
+      "Firma als Kunde: „Lege die Firma [Name] an. Adresse: [Straße und Hausnummer], [PLZ] [Ort], [Land]. Kontaktperson: [Name]. E-Mail: [Adresse]. USt-IdNr.: [Nummer]. Frage nach, falls Name, Straße, PLZ oder Ort fehlt.“",
+      "Produkt: „Lege die Leistung ‚[Name]‘ an: [Nettopreis] € je [Stunde/Stück/Monat], [Steuersatz] % Umsatzsteuer. Beschreibung: [kundenverständlicher Text]. Zeige danach die neue Produkt-ID.“",
+      "Rechnung aus Produktdaten: „Suche zuerst das Produkt ‚[Produktname]‘ und den Kunden ‚[Kundenname]‘. Wenn es genau einen Treffer gibt, erstelle einen Entwurf mit [Menge] × diesem Produkt. Übernimm Preis und Steuersatz aus dem Produkt und zeige mir vor dem Speichern die Gesamtbeträge.“",
+      "Mehrere Positionen: „Erstelle einen Entwurf für [Kunde] mit genau diesen Positionen: 1) [Beschreibung], [Menge] × [Nettopreis] €, [Steuersatz] %; 2) [Beschreibung], [Menge] × [Nettopreis] €, [Steuersatz] %, Rabatt [Prozent] %. Weitere Positionen darfst du nicht hinzufügen.“",
+      "Mit Zahlungsbedingungen: „Erstelle den Entwurf wie besprochen. Zahlungsziel [JJJJ-MM-TT], Zahlungsbedingungen: ‚[Text]‘. Notiz auf der Rechnung: ‚[Text]‘. Erfinde keine Bankdaten; nutze die Rechly-Firmeneinstellungen.“",
+      "Ausgabe mit Prüfung: „Erfasse diese Ausgabe erst nach meiner Bestätigung: Lieferant [Name], Datum [JJJJ-MM-TT], Brutto [Betrag] €, Umsatzsteuer [Satz] %, Kategorie [Kategorie]. Zeige mir vorher Netto- und Steuerbetrag.“ Die Bestätigung ist hier eine Gesprächsregel; technisch speichert das Werkzeug beim Aufruf."
+     ],
+     "note": "Für Firmenkunden sind Name, Straße, PLZ und Ort Pflichtangaben des MCP-Werkzeugs. Privatkunden lassen sich derzeit am zuverlässigsten direkt in Rechly anlegen, weil das MCP-Werkzeug neue Kunden als Firma erstellt. Auch Lieferadressen und erweiterte E-Rechnungskennungen pflegst du in Rechly nach."
+    },
+    {
+     "id": "status-pdf",
+     "title": "5. Prompts für Statuswechsel und PDFs",
+     "steps": [
+      "Auf gesendet vorbereiten: „Zeige Rechnung [Nummer] vollständig und prüfe Kunde, Positionen und Betrag. Ändere noch nichts. Wenn alles vollständig ist, bereite die Statusänderung auf gesendet vor.“",
+      "Nur Vorschau auslösen: „Bereite vor, Rechnung [Nummer] als bezahlt zu markieren. Zeige Nummer, Kunde, aktuellen Status und Bruttobetrag und warte auf meine ausdrückliche Bestätigung.“",
+      "Erst nach deiner Prüfung bestätigen: „Ja, bestätige: Setze Rechnung [Nummer] über [Betrag] auf bezahlt.“ Verwende dieselbe Rechnungsnummer in der Bestätigung, damit kein falscher Datensatz gemeint sein kann.",
+      "Stornieren vorbereiten: „Bereite die Stornierung von Rechnung [Nummer] vor, aber führe sie noch nicht aus. Erkläre, dass ein Korrektur- beziehungsweise Stornobeleg in Rechly separat zu prüfen ist.“",
+      "PDF mit Kontrolle: „Gib mir die PDF zu [Nummer]. Nenne vorher Empfänger und Gesamtbetrag aus den Rechnungsdaten, damit ich erkenne, ob es das richtige Dokument ist.“",
+      "Ergebnis zusammenfassen: „Fasse in einem Satz zusammen, welcher Status jetzt gespeichert ist, und nenne die Rechnungsnummer. Behaupte nicht, dass eine E-Mail versendet wurde.“"
+     ],
+     "paragraphs": [
+      "Der Assistent darf eine Statusänderung erst nach deiner Bestätigung in einem zweiten Aufruf ausführen. Kommt er ohne Vorschau zur Bestätigungsfrage, brich ab und verlange zuerst Nummer, Kundenname und Betrag. Bezahlt und Storniert sind Endzustände; falsch gesetzte Status korrigierst du nicht über dieses Werkzeug zurück."
+     ]
+    },
+    {
+     "id": "mehrschritt-ablaeufe",
+     "title": "6. Mehrschritt-Prompts für komplette Arbeitsabläufe",
+     "paragraphs": [
+      "Komplexe Wünsche funktionieren am zuverlässigsten, wenn du Reihenfolge, Haltepunkte und Abbruchbedingungen vorgibst. Die folgenden Vorlagen kannst du am Stück senden. Ersetze die eckigen Klammern und lies jede Zwischenantwort, bevor du fortfährst."
+     ],
+     "bullets": [
+      "Neuer Kunde plus erste Rechnung: „Arbeite in vier Schritten und warte nach Schritt 2 auf mein Okay: 1. Suche, ob [Firmenname] schon Kunde ist. 2. Falls nicht, erstelle den Kunden mit [vollständige Adresse und E-Mail]. 3. Erstelle einen Entwurf mit [Positionen]. 4. Zeige die PDF-Vorschau beziehungsweise den PDF-Link und fasse Nummer und Bruttobetrag zusammen. Markiere nichts als gesendet oder bezahlt.“",
+      "Morgendlicher Zahlungsüberblick: „Erstelle meinen Morgenüberblick: a) überfällige gesendete Rechnungen, älteste zuerst; b) diesen Monat fällig werdende Rechnungen; c) Entwürfe, die seit mehr als 7 Tagen liegen. Trenne gesicherte Rechly-Daten von deinen Empfehlungen und ändere keine Datensätze.“",
+      "Angebot als neue Rechnung nachbauen: „Lies Angebot [Angebotsnummer oder Kunde] aus der Angebotsliste. Erstelle eine neue Entwurfsrechnung mit denselben Positionen und Preisen für denselben Kunden. Das ist keine Umwandlung und darf den Angebotsstatus nicht ändern. Zeige mir den neuen Entwurf zur Prüfung.“",
+      "Monatsabschluss vorbereiten: „Bereite [Monat JJJJ-MM] vor: Zähle bezahlte, gesendete und Entwurfsrechnungen, summiere bezahlte und offene Bruttobeträge, liste die fünf größten offenen Posten und die Ausgaben des Monats nach Kategorie. Kennzeichne jede Zahl, die nur aus einer begrenzten Liste stammt, und nenne die Datengrundlage.“",
+      "Mahnung vorbereiten, nicht versenden: „Zeige alle überfälligen gesendeten Rechnungen. Für [Rechnungsnummer] entwirf einen sachlichen Mahntext mit Betrag und Fälligkeit, aber versende ihn nicht und ändere keinen Status. Ich erstelle das eigentliche Mahnschreiben in Rechly.“",
+      "Datenqualität finden: „Suche Kunden mit sehr ähnlichen Namen und Produkte mit gleichen Namen, aber unterschiedlichen Preisen oder Steuersätzen. Erstelle eine Prüfliste mit IDs. Lösche und ändere nichts automatisch.“"
+     ]
+    },
+    {
+     "id": "grenzen-negative-prompts",
+     "title": "7. Was du nicht per MCP verlangen solltest",
+     "table": {
+      "headers": [
+       "Anliegen",
+       "Warum es so nicht geht",
+       "Sicherer Weg"
+      ],
+      "rows": [
+       [
+        "Rechnung löschen",
+        "Es gibt kein MCP-Löschwerkzeug.",
+        "Datensatz in Rechly prüfen und dort bewusst löschen oder fachlich korrigieren."
+       ],
+       [
+        "Rechnung per E-Mail senden",
+        "Kein E-Mail-Versandwerkzeug; Status Gesendet ist nur eine Markierung.",
+        "PDF abrufen und über den vereinbarten Kanal versenden; Status in Rechly beziehungsweise per bestätigtem Werkzeug pflegen."
+       ],
+       [
+        "Angebot direkt umwandeln",
+        "MCP kann Angebote lesen, aber nicht die verknüpfte Umwandlung ausführen.",
+        "Umwandlung in Rechly ausführen oder Positionen ausdrücklich als neuen Rechnungsentwurf nachbauen lassen."
+       ],
+       [
+        "Belegfoto/OCR hochladen",
+        "Der MCP-Ausgabenweg nimmt strukturierte Werte, keine Belegdatei zur OCR entgegen.",
+        "Ausgabe mit Beleg in Rechly erfassen; die dortige OCR kann Werte vorschlagen."
+       ],
+       [
+        "DATEV oder ELSTER direkt übermitteln",
+        "MCP liefert Berichts- und Rechnungsdaten, ist aber keine Steuerübermittlung.",
+        "DATEV-Übergabe beziehungsweise ELSTER in den dafür vorgesehenen Rechly- und Steuerabläufen ausführen."
+       ],
+       [
+        "Firmendaten oder Steuerregeln ändern",
+        "Einstellungen sind keine MCP-Werkzeuge.",
+        "Änderung in den Firmeneinstellungen vornehmen und die Auswirkung an einem Entwurf prüfen."
+       ],
+       [
+        "Unerlaubte Daten eines anderen Kontos",
+        "Jede Abfrage ist auf das verbundene Konto begrenzt.",
+        "Mit dem richtigen Rechly-Konto verbinden; keine fremden IDs oder Token verwenden."
+       ]
+      ]
+     },
+     "paragraphs": [
+      "Wenn ein Assistent behauptet, eine nicht unterstützte Aktion trotzdem erledigt zu haben, glaube der Erfolgsmeldung nicht ohne Prüfung. Bitte ihn, den Datensatz erneut aus Rechly zu lesen und die konkrete Rechnungsnummer beziehungsweise ID zu nennen."
+     ]
+    },
+    {
+     "id": "fehler-prompts",
+     "title": "8. Wenn der Assistent das falsche Werkzeug nutzt",
+     "bullets": [
+      "Werkzeug erzwingen: „Nutze für diese Antwort ausschließlich die Rechly-Werkzeuge, nicht dein allgemeines Wissen. Wenn kein Werkzeug passt, sage das ausdrücklich.“",
+      "Verbindung testen: „Rufe das Rechly-Werkzeug whoami auf und sage mir genau, welches Konto verbunden ist. Erfinde keine Antwort, wenn der Aufruf fehlschlägt.“",
+      "Treffer eingrenzen: „Es gibt mehrere mögliche Kunden. Zeige mir bis zu fünf Treffer mit ID und Ort und warte, bis ich einen auswähle.“",
+      "Fehlende Angaben sammeln: „Bevor du speicherst, liste alle fehlenden Pflichtangaben auf einmal auf. Lege nichts an, solange eine Pflichtangabe fehlt.“",
+      "Änderung anhalten: „Stopp. Führe keine weiteren Schreibaktionen aus. Fasse nur zusammen, was bereits erstellt wurde, mit IDs und Rechnungsnummern, damit ich es in Rechly prüfen kann.“",
+      "Ergebnis verifizieren: „Lies den Datensatz mit [ID] jetzt erneut aus Rechly und vergleiche Status und Betrag mit deiner vorherigen Aussage. Melde jede Abweichung.“",
+      "Verbindungsproblem eingrenzen: „Beschreibe nur die letzte Fehlermeldung und ob sie vor oder nach der Anmeldung auftrat. Frage nicht nach meinem Passwort oder Token.“"
+     ],
+     "links": [
+      {
+       "label": "Fehler systematisch lösen",
+       "href": "/hilfe/ki-assistenten-verbinden#fehlerbehebung"
+      },
+      {
+       "label": "Verbindungen widerrufen",
+       "href": "/dashboard/settings?tab=connections"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "ki-assistenten-verbinden",
+    "rechnungen-im-detail",
+    "berichte-steuern-und-datev"
+   ]
+  }
+ ]
+}

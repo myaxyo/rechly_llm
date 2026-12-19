@@ -33,11 +33,12 @@ inference: false
 
 <div align="center">
 
+> **There is a newer model:** [`rechly-v6-2b`](https://huggingface.co/jonprompter/rechly-v6-2b) is fine-tuned for Rechly. This one is unchanged Qwen2.5 weights with a long system prompt.
+
 # 🇩🇪 Rechly-DE-1.5B (Slim): 100% Local German Accounting AI for 1 GB VPS
 
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-jonprompter%2Frechly--de--1.5b-yellow?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/jonprompter/rechly-de-1.5b)
 [![GitHub](https://img.shields.io/badge/GitHub-myaxyo%2Frechly__llm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myaxyo/rechly_llm)
-[![Evaluation Suite](https://img.shields.io/badge/Evaluation%20Suite-77%2F77%20Passed%20(Internal)-brightgreen?style=for-the-badge)](#-specifications)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
 [![Privacy by Design](https://img.shields.io/badge/Privacy%20by%20Design-100%25%20Local%20(Zero%20Egress)-blueviolet?style=for-the-badge)](#-legal-gdpr--benchmark-disclaimers)
 
@@ -94,7 +95,7 @@ print(resp.json()["message"]["content"])
 | **Quantization** | GGUF `Q4_K_M` (~940 MB file size) |
 | **RAM Footprint** | **~1.0 GB RAM** (Runs comfortably on 1 GB VPS, Cloud Run, Micro Instances) |
 | **Inference Speed** | **120+ tokens/sec** on Apple Silicon Metal / **0.7s per query** |
-| **Internal Test Suite** | **100.0% Pass (77/77 internal tests)** on synthetic E-Rechnung XRechnung 3.0 & DATEV SKR edge cases |
+| **Rechly app tasks** | 29 of 203 fully correct (14%) in an internal synthetic test |
 | **Zero-Footprint Utilities** | Hybrid ZUGFeRD 2.3 PDF/A-3 generator, DATEV EXTF 700 batch utility, and reconciler run deterministically in Python with 0 MB LLM memory overhead |
 
 ---

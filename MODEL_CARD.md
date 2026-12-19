@@ -35,12 +35,13 @@ inference: false
 
 <div align="center">
 
+> **There is a newer model:** [`rechly-v6-2b`](https://huggingface.co/jonprompter/rechly-v6-2b) is fine-tuned for Rechly. This one is unchanged Qwen2.5 weights with a long system prompt.
+
 # 🇩🇪 Rechly-DE-3B: 100% Local German Accounting & E-Rechnung AI
 
 [![Ollama Model](https://img.shields.io/badge/Ollama-jonprompter%2Frechly--de--3b-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/jonprompter/rechly-de-3b)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-jonprompter%2Frechly--de--3b-yellow?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/jonprompter/rechly-de-3b)
 [![GitHub](https://img.shields.io/badge/GitHub-myaxyo%2Frechly__llm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myaxyo/rechly_llm)
-[![Evaluation Suite](https://img.shields.io/badge/Evaluation%20Suite-77%2F77%20Passed%20(Internal)-brightgreen?style=for-the-badge)](#-internal-synthetic-evaluation-suite)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
 [![Privacy by Design](https://img.shields.io/badge/Privacy%20by%20Design-100%25%20Local%20(Zero%20Egress)-blueviolet?style=for-the-badge)](#-privacy-by-design--data-handling)
 
@@ -105,7 +106,7 @@ ollama run rechly-de-0.5b
 
 ## 🚨 Why Rechly-DE-3B? The German E-Rechnung 2025/2026 Challenge
 
-Under the **Wachstumschancengesetz (§ 14 UStG)**, traditional paper invoices and standard unstructured PDFs are **legally obsolete** for domestic B2B transactions. Over **3.5 million German companies** are legally mandated to process structured **E-Rechnungen (EN 16931, XRechnung 3.0, ZUGFeRD 2.3)**.
+Under the **Wachstumschancengesetz (§ 14 UStG)**, companies in Germany must be able to receive **E-Rechnungen** for domestic B2B sales since 2025. Issuing them becomes mandatory in steps from 2027.
 
 ### The Challenge with Cloud AI Services:
 - **Privacy & Data Governance Concerns:** Invoices, client names, hourly rates, and bank accounts contain sensitive personal and financial data. Processing them on third-party cloud servers requires Data Processing Agreements (DPA / AVV) and careful risk assessment under GDPR / DSGVO.
@@ -114,27 +115,15 @@ Under the **Wachstumschancengesetz (§ 14 UStG)**, traditional paper invoices an
 
 ### The Rechly-DE-3B Architecture:
 - **100% Local & Offline (Zero Data Egress):** Operates entirely on-device, preventing external data transmission and supporting the principle of Data Protection by Design (Art. 25 GDPR).
-- **Specialized Accounting Adaptation:** Fine-tuned on curated statutory German tax law and 30+ commonly used DATEV SKR03/SKR04 accounts.
+- **Accounting prompt:** A long system prompt adds German tax wording and 30+ common DATEV SKR03/SKR04 accounts. The weights are not fine-tuned.
 - **Lightweight Footprint:** 1.93 GB GGUF Q4_K_M running at **60–80+ tokens/sec** on Apple Silicon or standard CPU with **< 2.5 GB RAM**.
 - **Formal Grammars:** Ships with pre-configured **GBNF grammars** (`grammars/*.gbnf`) for mathematically constrained JSON schema adherence.
 
 ---
 
-## 📊 Internal Synthetic Evaluation Suite: Rechly-DE-3B vs. General LLMs
+## 📊 Internal Synthetic Evaluation Suite
 
-Rechly-DE-3B was evaluated against base foundation models using an **internal synthetic test suite of 77 reproducible test vectors** covering German tax provisions, DATEV account assignment, and formal JSON formatting. *(Note: This is an internal project test suite and does not represent an external regulatory certification).*
-
-| Evaluation Domain | Qwen2.5-3B (Base) | Llama 3 (8B) | Mistral (7B) | **Rechly-DE-3B (Ours)** |
-| :--- | :---: | :---: | :---: | :---: |
-| **Model Size / RAM** | 3B (~2.5 GB) | 8B (~6.0 GB) | 7B (~5.5 GB) | **3B (< 2.5 GB RAM)** |
-| **Local Offline Inference** | ✅ Yes | ✅ Yes | ✅ Yes | **✅ Yes (Zero Egress)** |
-| **GoBD Tax Accuracy (§ 19, § 13b, § 4, § 35a)** | 25.0% | 58.0% | 62.0% | **100.0% (77/77 internal tests)** |
-| **DATEV SKR03 & SKR04 Mapping** | 10.0% (Hallucinates) | 45.0% | 40.0% | **100.0% (30+ Verified Accounts)** |
-| **E-Rechnung EN 16931 / Leitweg-ID** | 15.0% (Invalid BT-10) | 50.0% | 48.0% | **100.0% (XRechnung 3.0 & ZUGFeRD)** |
-| **ZUGFeRD 2.3 PDF/A-3 Hybrid Output** | ❌ No | ❌ No | ❌ No | **✅ Built-in Generator Script** |
-| **Multimodal Receipt OCR Pipeline** | ❌ No | ❌ No | ❌ No | **✅ Integrated Pipeline (Qwen2.5-VL)** |
-| **DATEV EXTF Format 700 Batch Exporter** | ❌ No | ❌ No | ❌ No | **✅ Conforming CSV & DUO ZIP Export** |
-| **Internal Synthetic Test Suite Score** | 22.0% (17/77) | 54.5% (42/77) | 58.4% (45/77) | **100.0% (77/77 Passed)** |
+On 19 December 2026 this model passed 72 of 77 synthetic cases in `scripts/benchmark_comprehensive.py`. The five failures are outdated SKR03/SKR04 accounts. 20 of the 77 cases test only Python code, not the model. This is an internal test, not a certification.
 
 ---
 
@@ -165,9 +154,9 @@ Maps natural language expense descriptions to standard German 4-digit chart acco
 - **Treibstoff & Kfz-Kosten:** SKR03 `4530`, SKR04 `6530`
 - **Telekommunikation & Internet:** SKR03 `4920`, SKR04 `6805`
 - **Reisekosten Fahrt (Bahn 7% MwSt):** SKR03 `4673`, SKR04 `6673`
-- **Reisekosten Hotel (Übernachtung 7% MwSt):** SKR03 `4660`, SKR04 `6660`
-- **Fachliteratur (7% MwSt):** SKR03 `4940`, SKR04 `6815`
-- **Bankgebühren (0% steuerfrei):** SKR03 `4970` / `2100`, SKR04 `6855` / `7300`
+- **Reisekosten Hotel (Übernachtung 7% MwSt):** SKR03 `4676`, SKR04 `6680`
+- **Fachliteratur (7% MwSt):** SKR03 `4940`, SKR04 `6820`
+- **Bankgebühren (0% steuerfrei):** SKR03 `4970`, SKR04 `6855`
 
 ### 5. GoBD § 14 Abs. 4 UStG Pre-Audit Inspector
 Pre-screens incoming supplier invoices for all 10 statutory mandatory fields to prevent tax auditors from disallowing input VAT deduction (*Vorsteuerabzug*):

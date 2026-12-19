@@ -116,7 +116,7 @@ Format each example as a single JSON line:
 - **CLI Developer Tool (`scripts/cli.py`)**: Terminal utility (`rechly-cli`) for executing invoice extractions, enhancements, and checks directly from bash/zsh.
 - **Containerization (`Dockerfile`, `docker-compose.yml`)**: Turnkey 1-command deployment with health checks.
 - **Developer Makefile (`Makefile`)**: Shortcuts for `make test`, `make benchmark`, `make validate`, `make serve`, and `make docker-up`.
-- **Continuous Integration (`.github/workflows/ci.yml`)**: Multi-Python CI workflow testing 31 unit & integration tests and dataset validation.
+- **Continuous Integration (`.github/workflows/ci.yml`)**: Multi-Python CI workflow running the full pytest suite and dataset validation.
 - **Hugging Face Model Card (`MODEL_CARD.md`)**: Complete model card ready for Hugging Face Hub with metadata tags.
 
 *Note on empirical methodology: Record hardware, memory, runtime, model revision, dataset hashes, inference parameters and failure examples for every experiment. Claims about tokens per second, memory footprint, training time or legal correctness require evidence.*

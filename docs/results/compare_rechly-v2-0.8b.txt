@@ -1,0 +1,19 @@
+
+task                                      rechly-v2-0.8b
+desktop_parse_invoice                      29/30   99.6%
+legacy_3_tax_compliance                     6/6   100.0%
+legacy_4_dunning                            4/6    91.7%
+legacy_5_skr_expenses                       0/11   61.8%
+legacy_6_xrechnung                          1/6    89.5%
+legacy_7_gobd_audit                         6/6   100.0%
+legacy_8_datev_buchungssatz                 0/6    66.7%
+tools                                      47/50   92.1%
+web_invoice_note                           10/10  100.0%
+web_line_item                              12/12  100.0%
+web_overdue_reply                           4/10   95.7%
+web_parse_invoice                          42/45   99.5%
+web_payment_reminder                       12/12  100.0%
+web_payment_terms                           8/10   96.3%
+TOTAL                                     181/220  96.2%
+(cases fully correct / checks passed)
+rechly-v2-0.8b: {'seconds': 434.0, 'avg_prompt_tokens': 677, 'prompt_tok_per_s': 2692.7, 'gen_tok_per_s': 77.1}

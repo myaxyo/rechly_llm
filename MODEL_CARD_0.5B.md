@@ -33,6 +33,8 @@ inference: false
 
 <div align="center">
 
+> **There is a newer model:** [`rechly-v6-2b`](https://huggingface.co/jonprompter/rechly-v6-2b) is fine-tuned for Rechly. This one is unchanged Qwen2.5 weights with a long system prompt.
+
 # 🇩🇪 Rechly-DE-0.5B (Nano): Ultra-Lightweight German Accounting AI for Edge & 500 MB RAM
 
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-jonprompter%2Frechly--de--0.5b-yellow?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/jonprompter/rechly-de-0.5b)

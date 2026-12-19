@@ -824,8 +824,8 @@ EXPENSE_DEFINITIONS = [
         "category": "Reisekosten Unternehmer (Übernachtung)",
         "vat_rate": 7,
         "deductible": 100,
-        "skr03": "4660",
-        "skr04": "6660",
+        "skr03": "4676",
+        "skr04": "6680",
         "note": "Übernachtungsaufwand für Geschäftsreisen: 100% Betriebsausgabe, ermäßigter Steuersatz 7% USt für Beherbergungsleistungen (§ 12 Abs. 2 Nr. 11 UStG)."
     },
     {
@@ -839,7 +839,7 @@ EXPENSE_DEFINITIONS = [
         "vat_rate": 7,
         "deductible": 100,
         "skr03": "4940",
-        "skr04": "6815",
+        "skr04": "6820",
         "note": "Berufliche und betriebliche Fachliteratur: 100% Betriebsausgabe mit 7% Vorsteuer."
     },
     {
@@ -879,22 +879,32 @@ EXPENSE_DEFINITIONS = [
         "category": "Bankgebühren und Nebenkosten des Geldverkehrs",
         "vat_rate": 0,
         "deductible": 100,
-        "skr03": "2100",
-        "skr04": "7300",
+        "skr03": "4970",
+        "skr04": "6855",
         "note": "Nebenkosten des Geldverkehrs: 100% Betriebsausgabe, steuerfreie Bankdienstleistung nach § 4 Nr. 8 UStG."
     },
     {
         "inputs": [
-            "Rechnung Steuerberater für Erstellung des Jahresabschlusses {amount}€ netto zzgl. 19% MwSt",
+            "Rechnung Steuerberater für Erstellung des Jahresabschlusses {amount}€ netto zzgl. 19% MwSt"
+        ],
+        "category": "Abschluss- und Prüfungskosten",
+        "vat_rate": 19,
+        "deductible": 100,
+        "skr03": "4957",
+        "skr04": "6827",
+        "note": "Steuerberaterkosten für den Jahresabschluss: 100% Betriebsausgabe mit vollem Vorsteuerabzug."
+    },
+    {
+        "inputs": [
             "Buchführungsgebühren monatlich Kanzlei {amount}€ netto",
             "Lohnabrechnungskosten externer Dienstleister {amount}€ netto"
         ],
-        "category": "Abschluss- und Prüfungskosten / Steuerberatung",
+        "category": "Buchführungskosten",
         "vat_rate": 19,
         "deductible": 100,
         "skr03": "4955",
         "skr04": "6830",
-        "note": "Steuerberatungs- und Buchführungskosten zur Erfüllung betrieblicher Pflichten: 100% Betriebsausgabe mit vollem Vorsteuerabzug."
+        "note": "Laufende Buchführungs- und Lohnabrechnungskosten: 100% Betriebsausgabe mit vollem Vorsteuerabzug."
     },
     {
         "inputs": [
@@ -966,16 +976,36 @@ EXPENSE_DEFINITIONS = [
     {
         "inputs": [
             "Stromrechnung Stadtwerke Büro {amount}€ netto zzgl. 19% MwSt",
-            "Heizkostenabrechnung Geschäftsräume {amount}€ netto zzgl. 19% USt",
-            "Gasrechnung für Bürogebäude {amount}€ netto zzgl. 19% MwSt",
-            "Nebenkostennachzahlung Gewerbemiete {amount}€ netto zzgl. 19% USt"
+            "Gasrechnung für Bürogebäude {amount}€ netto zzgl. 19% MwSt"
         ],
-        "category": "Heizung, Strom und Raumnebenkosten",
+        "category": "Gas, Strom, Wasser",
+        "vat_rate": 19,
+        "deductible": 100,
+        "skr03": "4240",
+        "skr04": "6325",
+        "note": "Laufende Energiekosten: 100% Betriebsausgabe mit vollem Vorsteuerabzug."
+    },
+    {
+        "inputs": [
+            "Heizkostenabrechnung Geschäftsräume {amount}€ netto zzgl. 19% USt"
+        ],
+        "category": "Heizung",
         "vat_rate": 19,
         "deductible": 100,
         "skr03": "4230",
-        "skr04": "6325",
-        "note": "Laufende Energiekosten und Raumnebenkosten: 100% Betriebsausgabe mit vollem Vorsteuerabzug."
+        "skr04": "6320",
+        "note": "Heizkosten der Geschäftsräume: 100% Betriebsausgabe mit vollem Vorsteuerabzug."
+    },
+    {
+        "inputs": [
+            "Nebenkostennachzahlung Gewerbemiete {amount}€ netto zzgl. 19% USt"
+        ],
+        "category": "Miet- und Pachtnebenkosten",
+        "vat_rate": 19,
+        "deductible": 100,
+        "skr03": "4228",
+        "skr04": "6318",
+        "note": "Nebenkosten der gemieteten Geschäftsräume: 100% Betriebsausgabe mit vollem Vorsteuerabzug."
     },
     {
         "inputs": [
@@ -988,7 +1018,7 @@ EXPENSE_DEFINITIONS = [
         "vat_rate": 19,
         "deductible": 100,
         "skr03": "4570",
-        "skr04": "6570",
+        "skr04": "6560",
         "note": "Leasingaufwand für betriebliches Kraftfahrzeug: 100% Betriebsausgabe mit 19% Vorsteuerabzug."
     },
     {
@@ -1044,7 +1074,7 @@ EXPENSE_DEFINITIONS = [
         "vat_rate": 19,
         "deductible": 100,
         "skr03": "4945",
-        "skr04": "6820",
+        "skr04": "6821",
         "note": "Berufliche Fortbildungs- und Schulungskosten: 100% Betriebsausgabe mit Vorsteuerabzug."
     },
     {
@@ -1085,8 +1115,8 @@ EXPENSE_DEFINITIONS = [
         "category": "Verpflegungsmehraufwand",
         "vat_rate": 0,
         "deductible": 100,
-        "skr03": "4668",
-        "skr04": "6668",
+        "skr03": "4674",
+        "skr04": "6674",
         "note": "Gesetzliche Pauschalen für Verpflegungsmehraufwand nach § 9 Abs. 4a EStG: 100% steuerlich abzugsfähig, keine Umsatzsteuer."
     },
     {
@@ -1107,15 +1137,25 @@ EXPENSE_DEFINITIONS = [
         "inputs": [
             "Wartung und Instandsetzung Kaffeemaschine Büro {amount}€ netto zzgl. 19% MwSt",
             "Reparatur Büromöbel und Schließanlage {amount}€ netto zzgl. 19% USt",
-            "Instandhaltung Serverraum Klimasplitgerät {amount}€ netto zzgl. 19% MwSt",
-            "Wartungsdienst Aufzugsanlage Betriebsgebäude {amount}€ netto zzgl. 19% USt"
+            "Instandhaltung Serverraum Klimasplitgerät {amount}€ netto zzgl. 19% MwSt"
         ],
         "category": "Instandhaltung Betriebs- und Geschäftsausstattung",
         "vat_rate": 19,
         "deductible": 100,
-        "skr03": "4800",
+        "skr03": "4805",
+        "skr04": "6470",
+        "note": "Laufende Instandhaltung der Betriebs- und Geschäftsausstattung: 100% abzugsfähig mit 19% Vorsteuer."
+    },
+    {
+        "inputs": [
+            "Wartungsdienst Aufzugsanlage Betriebsgebäude {amount}€ netto zzgl. 19% USt"
+        ],
+        "category": "Instandhaltung von Bauten",
+        "vat_rate": 19,
+        "deductible": 100,
+        "skr03": "4801",
         "skr04": "6450",
-        "note": "Laufende Instandhaltung betrieblicher Räume und Betriebsausstattung: 100% abzugsfähig mit 19% Vorsteuer."
+        "note": "Laufende Instandhaltung des Betriebsgebäudes: 100% abzugsfähig mit 19% Vorsteuer."
     },
     {
         "inputs": [
@@ -1134,16 +1174,26 @@ EXPENSE_DEFINITIONS = [
     {
         "inputs": [
             "Jahresbeitrag Industrie- und Handelskammer (IHK) {amount}€ steuerfrei",
-            "Jahresbeitrag Berufsgenossenschaft BG ETEM {amount}€ steuerfrei",
             "Kammerbeitrag Handwerkskammer HWK {amount}€ steuerfrei",
             "Mitgliedsbeitrag berufsständische Vereinigung {amount}€ steuerfrei"
         ],
-        "category": "Beiträge zu Berufsgenossenschaften und Kammern",
+        "category": "Beiträge zu Kammern und Verbänden",
         "vat_rate": 0,
         "deductible": 100,
         "skr03": "4380",
         "skr04": "6420",
-        "note": "Gesetzliche und berufsständische Beiträge (IHK, HWK, BG): 100% Betriebsausgabe, nicht steuerbar bzw. umsatzsteuerfrei."
+        "note": "Kammer- und Verbandsbeiträge (IHK, HWK): 100% Betriebsausgabe, ohne Umsatzsteuer."
+    },
+    {
+        "inputs": [
+            "Jahresbeitrag Berufsgenossenschaft BG ETEM {amount}€ steuerfrei"
+        ],
+        "category": "Beiträge zur Berufsgenossenschaft",
+        "vat_rate": 0,
+        "deductible": 100,
+        "skr03": "4138",
+        "skr04": "6120",
+        "note": "Gesetzliche Unfallversicherung über die Berufsgenossenschaft: 100% Betriebsausgabe, ohne Umsatzsteuer."
     },
     {
         "inputs": [
@@ -1170,7 +1220,7 @@ EXPENSE_DEFINITIONS = [
         "vat_rate": 19,
         "deductible": 100,
         "skr03": "4985",
-        "skr04": "6855",
+        "skr04": "6845",
         "note": "Kleingeräte und Werkzeuge: 100% Betriebsausgabe mit 19% Vorsteuerabzug."
     },
     {
@@ -1183,8 +1233,8 @@ EXPENSE_DEFINITIONS = [
         "category": "Zinsaufwendungen",
         "vat_rate": 0,
         "deductible": 100,
-        "skr03": "2120",
-        "skr04": "7310",
+        "skr03": "2100",
+        "skr04": "7300",
         "note": "Zinsaufwendungen für betriebliche Finanzierungen: 100% Betriebsausgabe, umsatzsteuerfrei gem. § 4 Nr. 8a UStG."
     }
 ]
