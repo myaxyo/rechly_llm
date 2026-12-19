@@ -11,8 +11,8 @@ help:
 	@echo "make install      : Set up virtualenv and install dependencies"
 	@echo "make test         : Run automated test suite (pytest tests/)"
 	@echo "make validate     : Validate GoBD dataset integrity and schema compliance"
-	@echo "make benchmark    : Run the 8-case smoke evaluation against rechly-de-3b
-	@echo "make benchmark-full : Run the deterministic engine cases (Domains 9-12, no model needed)""
+	@echo "make benchmark    : Run the 8-case smoke evaluation against rechly-de-3b"
+	@echo "make benchmark-full : Run the deterministic engine cases (Domains 9-12, no model needed)"
 	@echo "make serve        : Start FastAPI Gateway & Web Playground on http://localhost:8000"
 	@echo "make demo         : Open browser to Web Playground"
 	@echo "make status       : Check Ollama and Gateway operational status"

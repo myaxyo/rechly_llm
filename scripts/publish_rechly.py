@@ -133,6 +133,8 @@ About 70 tokens per second on an Apple M1 Pro. **It has not been tested on a wea
 - **It can invent answers.** It did so on 5 of 14 topics it was not trained on, for example on trade tax (Gewerbesteuer).
   Wrong answers sound as sure as right ones.
 - Totals in replies about overdue invoices are often wrong (4 of 10).
+- German texts can contain grammar mistakes, mostly outside the prompts the Rechly apps use. The tests check facts, not
+  language.
 - Tax rules change. Its tax basics were checked in December 2026 and will go out of date.
 - It answers in German, usually also when asked in English.
 - Image input comes from the base model. It was not trained or tested for this model.

@@ -10,7 +10,7 @@ On the model page, click **`Edit`** next to the model title (where it says "No m
 
 ### Copy & Paste this exact 1-sentence summary:
 ```text
-100% Local, DSGVO-compliant German Accounting AI for GoBD Invoicing, UStG Clauses & DATEV SKR03/SKR04 Bookkeeping.
+Local German accounting assistant for GoBD Invoicing, UStG Clauses & DATEV SKR03/SKR04 Bookkeeping.
 ```
 Click **`Save changes`**.
 
@@ -27,7 +27,7 @@ On the model page, scroll down to the **`Readme`** section and click the **`Edit
 
 **Rechly-DE-3B** is a specialized, lightweight (3 Billion parameters), privacy-first German accounting language model engineered specifically for **[Rechly](https://rechly.de)** and the German open-source AI ecosystem.
 
-Operating **100% locally** with zero external API calls, Rechly-DE-3B ensures complete **DSGVO / GDPR compliance** for sensitive financial records, invoices, and client data.
+It runs on your own computer and sends nothing to a cloud service. The weights are unchanged Qwen2.5 with a long system prompt. For Rechly, use the newer fine-tuned [`rechly-v6-2b`](https://ollama.com/jonprompter/rechly-v6-2b).
 
 ---
 
@@ -38,7 +38,7 @@ Operating **100% locally** with zero external API calls, Rechly-DE-3B ensures co
 - **RAM Footprint**: **< 2.5 GB RAM** (Runs comfortably on MacBook Air or 4GB VPS)
 - **Inference Speed**: **60–80+ tokens/sec** via Ollama on Apple Silicon Metal
 - **Compliance Standards**: German **GoBD**, **UStG** (§ 19 Kleinunternehmer, § 13b Reverse-Charge, Innergemeinschaftlich), **DATEV SKR03 / SKR04**
-- **Evaluation Score**: **95.6% Pass Rate (43/45, Grade A+)** on Comprehensive Audit Benchmark (100% via API Gateway)
+- **Internal test**: 72 of 77 synthetic cases on 19 December 2026. Some SKR03/SKR04 accounts are outdated
 
 ---
 

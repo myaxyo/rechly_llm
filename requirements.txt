@@ -12,6 +12,14 @@ anthropic>=0.20.0
 # API Gateway & Serving
 fastapi>=0.110.0
 uvicorn>=0.28.0
+httpx>=0.27.0
+python-multipart>=0.0.9
+
+# PDF, receipt images and config files
+reportlab>=4.0.0
+pypdf>=4.0.0
+pillow>=10.0.0
+pyyaml>=6.0
 
 # Evaluation & Testing
 pytest>=8.0.0
