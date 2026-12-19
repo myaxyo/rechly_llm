@@ -35,25 +35,25 @@ inference: false
 
 > **There is a newer model:** [`rechly-v6-2b`](https://huggingface.co/jonprompter/rechly-v6-2b) is fine-tuned for Rechly. This one is unchanged Qwen2.5 weights with a long system prompt.
 
-# 🇩🇪 Rechly-DE-1.5B (Slim): 100% Local German Accounting AI for 1 GB VPS
+# 🇩🇪 Rechly-DE-1.5B (Slim): Local German Accounting Assistant
 
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-jonprompter%2Frechly--de--1.5b-yellow?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/jonprompter/rechly-de-1.5b)
 [![GitHub](https://img.shields.io/badge/GitHub-myaxyo%2Frechly__llm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myaxyo/rechly_llm)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
 [![Privacy by Design](https://img.shields.io/badge/Privacy%20by%20Design-100%25%20Local%20(Zero%20Egress)-blueviolet?style=for-the-badge)](#-legal-gdpr--benchmark-disclaimers)
 
-**The ultra-lightweight 1.5-Billion parameter Small Language Model (SLM) for German Invoicing, the 2025/2026 E-Rechnung Mandate (EN 16931, XRechnung 3.0, ZUGFeRD 2.3), GoBD Pre-Audit, and DATEV SKR03/04 Bookkeeping.**
+**A 1.5-billion-parameter base model with a German accounting prompt for German Invoicing, the 2025/2026 E-Rechnung Mandate (EN 16931, XRechnung 3.0, ZUGFeRD 2.3), GoBD Pre-Audit, and DATEV SKR03/04 Bookkeeping.**
 
-*Runs 100% on-device inside **~1.0 GB RAM** on budget 1 GB VPS micro-instances, Cloud Run, or low-cost edge containers with sub-second latency.*
+*Runs on your own computer through Ollama. Uses about 2.1 GB of memory.*
 
 </div>
 
 ---
 
-### 🏛️ The Rechly Model Family
-- ⚡ **[Rechly-DE-3B (Flagship)](https://huggingface.co/jonprompter/rechly-de-3b)** — 3B params · 1.84 GB · Desktop & Production Server
-- 🪶 **[Rechly-DE-1.5B (Slim)](https://huggingface.co/jonprompter/rechly-de-1.5b)** — 1.5B params · 940 MB · 1 GB VPS & Cloud Run
-- 🔬 **[Rechly-DE-0.5B (Nano)](https://huggingface.co/jonprompter/rechly-de-0.5b)** — 0.5B params · 379 MB · Raspberry Pi & 512MB RAM
+### 🏛️ The Older Rechly Models
+- [rechly-de-3b](https://huggingface.co/jonprompter/rechly-de-3b): 1.9 GB, research and evaluation only, no commercial use
+- [rechly-de-1.5b](https://huggingface.co/jonprompter/rechly-de-1.5b): 986 MB, Apache 2.0
+- [rechly-de-0.5b](https://huggingface.co/jonprompter/rechly-de-0.5b): 398 MB, Apache 2.0
 
 ---
 
@@ -92,19 +92,21 @@ print(resp.json()["message"]["content"])
 | Parameter | Specification |
 | :--- | :--- |
 | **Base Architecture** | `Qwen/Qwen2.5-1.5B-Instruct` (Apache 2.0 open-weights) |
-| **Quantization** | GGUF `Q4_K_M` (~940 MB file size) |
-| **RAM Footprint** | **~1.0 GB RAM** (Runs comfortably on 1 GB VPS, Cloud Run, Micro Instances) |
-| **Inference Speed** | **120+ tokens/sec** on Apple Silicon Metal / **0.7s per query** |
-| **Rechly app tasks** | 29 of 203 fully correct (14%) in an internal synthetic test |
-| **Zero-Footprint Utilities** | Hybrid ZUGFeRD 2.3 PDF/A-3 generator, DATEV EXTF 700 batch utility, and reconciler run deterministically in Python with 0 MB LLM memory overhead |
+| **Quantization** | GGUF `Q4_K_M` (986 MB file) |
+| **Memory** | about 2.1 GB in Ollama with the default 32k context. Not tested on a VPS or a weak computer |
+| **Speed** | about 73 tokens per second on an Apple M1 Pro |
+| **Rechly app tasks** | 29 of 203 fully correct (14%) in an internal synthetic test. `rechly-v6-2b`: 185 of 203 |
+| **Python tools** | The ZUGFeRD generator, DATEV exporter and rounding tool in the GitHub repository work without a model |
 
 ---
 
 ## 🎯 Supported Accounting Domains
 
+These are the tasks the prompt asks for. Expect many mistakes and check every answer.
+
 1. **Text-to-Invoice (Strict JSON Extraction)**: Automatic detection of Kleinunternehmer (§ 19 UStG), Reverse Charge (§ 13b UStG, § 3a UStG), and Export (§ 4 Nr. 1a UStG).
-2. **E-Rechnung EN 16931 / XRechnung 3.0**: Validated BT-10 Leitweg-ID extraction and UBL 2.1 XML serialization.
-3. **DATEV SKR03 / SKR04 Mapping**: 30+ chart accounts with statutory 70% Bewirtung limits.
+2. **E-Rechnung EN 16931 / XRechnung 3.0**: Leitweg-ID extraction. The GitHub repository has the UBL 2.1 XML export.
+3. **DATEV SKR03 / SKR04 Mapping**: 30+ accounts. Some of the published model's accounts are outdated, so check them.
 4. **GoBD § 14 Abs. 4 Pre-Audit**: Pre-checks incoming invoices to assist in identifying missing mandatory items.
 5. **Multi-Stage Mahnwesen**: Dunning letters for Stufe 1, 2, and 3.
 6. **B2B Line Item Rewriter**: Formalizes informal notes into professional position texts.
