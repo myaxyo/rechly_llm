@@ -61,8 +61,8 @@ If you call `/api/generate` with `"format": "json"`, also send `"think": false`.
 
 ## Older models
 
-The `rechly-de-*` models are **unchanged Qwen2.5 weights with a long system prompt**. They are not fine-tuned. Use
-`rechly-v6-2b` for Rechly.
+The `rechly-de-*` models are **unchanged Qwen2.5 weights with a long system prompt**. They are not fine-tuned. (The extra
+MLX file of the 3B contains a 10-step test run, which is too short to matter.) Use `rechly-v6-2b` for Rechly.
 
 | Model | Base | Download | Base model license |
 | :--- | :--- | ---: | :--- |

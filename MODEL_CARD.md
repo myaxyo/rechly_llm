@@ -2,7 +2,9 @@
 language:
 - de
 - en
-license: apache-2.0
+license: other
+license_name: qwen-research
+license_link: https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE
 base_model: Qwen/Qwen2.5-3B-Instruct
 tags:
 - e-rechnung
@@ -35,19 +37,19 @@ inference: false
 
 <div align="center">
 
-> **There is a newer model:** [`rechly-v6-2b`](https://huggingface.co/jonprompter/rechly-v6-2b) is fine-tuned for Rechly. This one is unchanged Qwen2.5 weights with a long system prompt.
+> **There is a newer model:** [`rechly-v6-2b`](https://huggingface.co/jonprompter/rechly-v6-2b) is fine-tuned for Rechly and may be used commercially. This older model is unchanged Qwen2.5-3B with a long system prompt, and its license allows **research and evaluation only, no commercial use**.
 
 # 🇩🇪 Rechly-DE-3B: 100% Local German Accounting & E-Rechnung AI
 
 [![Ollama Model](https://img.shields.io/badge/Ollama-jonprompter%2Frechly--de--3b-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/jonprompter/rechly-de-3b)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-jonprompter%2Frechly--de--3b-yellow?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/jonprompter/rechly-de-3b)
 [![GitHub](https://img.shields.io/badge/GitHub-myaxyo%2Frechly__llm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myaxyo/rechly_llm)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-Qwen%20Research%20(non--commercial)-red?style=for-the-badge)](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE)
 [![Privacy by Design](https://img.shields.io/badge/Privacy%20by%20Design-100%25%20Local%20(Zero%20Egress)-blueviolet?style=for-the-badge)](#-privacy-by-design--data-handling)
 
-**The specialized 3-Billion parameter Small Language Model (SLM) for German Invoicing, the 2025/2026 E-Rechnung Mandate (EN 16931, XRechnung 3.0, ZUGFeRD 2.3), GoBD Pre-Audit, and DATEV SKR03/04 Bookkeeping.**
+**A 3-billion-parameter base model with a German accounting prompt for German Invoicing, the 2025/2026 E-Rechnung Mandate (EN 16931, XRechnung 3.0, ZUGFeRD 2.3), GoBD Pre-Audit, and DATEV SKR03/04 Bookkeeping.**
 
-*Runs 100% on-device on Apple Silicon MacBooks, lightweight Linux VPS, or standard CPUs with zero cloud dependencies and < 2.5 GB RAM.*
+*Runs on your own computer through Ollama. Uses about 3.4 GB of memory.*
 
 </div>
 
@@ -81,23 +83,25 @@ print(resp.json()["message"]["content"])
 
 ---
 
-## 🏛️ The Rechly Model Family: 3 Tiers for Every Infrastructure
+## 🏛️ The Older Rechly Models
 
-| Model Tier | Base Architecture | Format / Quant | Model Size | RAM Footprint | Inference Latency | Target Deployment |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Rechly-DE-3B](https://huggingface.co/jonprompter/rechly-de-3b)** *(Flagship)* | `Qwen2.5-3B-Instruct` | GGUF `Q4_K_M` | **1.84 GB** | **~2.4 GB RAM** | ~1.5s / query | Desktop, M1/M2/M3/M4 Mac, Production Server |
-| **[Rechly-DE-1.5B](https://huggingface.co/jonprompter/rechly-de-1.5b)** *(Slim)* | `Qwen2.5-1.5B-Instruct` | GGUF `Q4_K_M` | **940 MB** | **~1.0 GB RAM** | ~0.7s / query | 1 GB VPS, Micro-Instances, Cloud Run, CI/CD |
-| **[Rechly-DE-0.5B](https://huggingface.co/jonprompter/rechly-de-0.5b)** *(Nano)* | `Qwen2.5-0.5B-Instruct` | GGUF `Q4_K_M` | **379 MB** | **~500 MB RAM** | ~0.3s / query | Raspberry Pi 4/5, Edge Devices, Embedded IoT |
+| Model | Base | Download | Memory in Ollama | Speed on an M1 Pro | License |
+| :--- | :--- | ---: | ---: | ---: | :--- |
+| [rechly-de-3b](https://huggingface.co/jonprompter/rechly-de-3b) | Qwen2.5-3B-Instruct | 1.9 GB | 3.4 GB | 45 tokens/s | Qwen Research License |
+| [rechly-de-1.5b](https://huggingface.co/jonprompter/rechly-de-1.5b) | Qwen2.5-1.5B-Instruct | 986 MB | 2.1 GB | 73 tokens/s | Apache 2.0 |
+| [rechly-de-0.5b](https://huggingface.co/jonprompter/rechly-de-0.5b) | Qwen2.5-0.5B-Instruct | 398 MB | 0.9 GB | not measured | Apache 2.0 |
+
+Measured on 19 December 2026 with Ollama's default 32k context. A smaller `num_ctx` needs less memory, but the system prompt alone takes about 5,700 tokens. Not tested on a weak computer, a VPS or a Raspberry Pi.
 
 ```bash
-# Pull & Run Flagship (3B)
+# 3B
 ollama run jonprompter/rechly-de-3b
 
-# Run Slim (1.5B) - 1 GB VPS
+# 1.5B, from the GitHub repository
 ollama create rechly-de-1.5b -f Modelfile.1.5b
 ollama run rechly-de-1.5b
 
-# Run Nano (0.5B) - 500 MB RAM / Raspberry Pi
+# 0.5B, from the GitHub repository
 ollama create rechly-de-0.5b -f Modelfile.0.5b
 ollama run rechly-de-0.5b
 ```
@@ -115,9 +119,9 @@ Under the **Wachstumschancengesetz (§ 14 UStG)**, companies in Germany must be 
 
 ### The Rechly-DE-3B Architecture:
 - **100% Local & Offline (Zero Data Egress):** Operates entirely on-device, preventing external data transmission and supporting the principle of Data Protection by Design (Art. 25 GDPR).
-- **Accounting prompt:** A long system prompt adds German tax wording and 30+ common DATEV SKR03/SKR04 accounts. The weights are not fine-tuned.
-- **Lightweight Footprint:** 1.93 GB GGUF Q4_K_M running at **60–80+ tokens/sec** on Apple Silicon or standard CPU with **< 2.5 GB RAM**.
-- **Formal Grammars:** Ships with pre-configured **GBNF grammars** (`grammars/*.gbnf`) for mathematically constrained JSON schema adherence.
+- **Accounting prompt:** A long system prompt adds German tax wording and 30+ common DATEV SKR03/SKR04 accounts. The GGUF file and the Ollama version are not fine-tuned. `model.safetensors` (MLX) contains a 10-step test training run, which is too short to teach the model anything useful.
+- **Size:** 1.93 GB GGUF (Q4_K_M), about 3.4 GB of memory in Ollama, about 45 tokens per second on an Apple M1 Pro.
+- **Formal Grammars:** Ships with pre-configured **GBNF grammars** (`grammars/*.gbnf`) for constrained JSON schema adherence.
 
 ---
 
@@ -147,7 +151,7 @@ Turns photos of crumpled receipts, restaurant slips (*Bewirtungsbelege*), fuel t
 - Directly outputs ready-to-import **DATEV EXTF CSV rows** and GoBD pre-audit risk evaluations via `scripts/receipt_vision_ocr.py`.
 
 ### 4. DATEV SKR03 & SKR04 Expense Accounts (30+ Standard Accounts)
-Maps natural language expense descriptions to standard German 4-digit chart accounts with statutory deductibility percentages:
+These are the correct accounts. **The published model can still suggest older, wrong ones for hotels, specialist literature, bank fees and tax adviser fees**, so check every account:
 - **Bewirtung (Restaurants):** SKR03 `4650`, SKR04 `6640` (**70% abzugsfähig** gem. § 4 Abs. 5 Nr. 2 EStG, 100% Vorsteuer)
 - **SaaS & Cloud Software:** SKR03 `4964`, SKR04 `6837` (100% Betriebsausgabe)
 - **GWG Geringwertige Wirtschaftsgüter (< 800€):** SKR03 `0480`, SKR04 `0670`
@@ -170,7 +174,7 @@ Generates ready-to-import semicolon-separated DATEV EXTF ASCII lines for automat
 ```
 
 ### 7. B2B Line Item Rewriter
-Transforms informal craftsman or developer shorthand into audit-proof, GoBD-compliant commercial invoice lines:
+Transforms informal craftsman or developer shorthand into formal invoice lines:
 - *Input:* `"klo repariert und dichtung gewechselt"`
 - *Output:* `"Fachgerechte Sanitär-Instandsetzung: Austausch schadhafter Dichtungen, mechanische Rohrreinigung sowie abschließende Dichtheitsprüfung."`
 
@@ -195,7 +199,7 @@ Applies commercial rounding (§ 35 UStDV) and statutory tax reductions:
 
 ## 🔬 DPO / ORPO Preference Alignment Dataset
 
-To reduce legal hallucinations on German accounting rules, Rechly-DE-3B includes a curated preference alignment dataset (`data/rechly_preference_pairs.jsonl`) with 101 `(prompt, chosen, rejected)` pairs.
+To reduce legal hallucinations on German accounting rules, this repository includes a preference dataset (`data/rechly_preference_pairs.jsonl`) with 101 `(prompt, chosen, rejected)` pairs. This model was not trained on it.
 
 - **Negative samples (`rejected`)** capture critical real-world failure modes:
   - Charging 19% VAT on Kleinunternehmer invoices (violating § 19 UStG and triggering § 14c tax liabilities).
@@ -251,10 +255,7 @@ curl -X POST http://localhost:11434/api/chat -d '{
 
 ## 👥 Who Is This For?
 
-1. **Developers & SaaS Founders:** Build automated German invoicing and E-Rechnung features into your CRM, ERP, or SaaS without paying OpenAI API fees.
-2. **Freelancers & Small Businesses (Selbstständige / KMU):** Automate invoice drafting and expense categorization on your own local device without third-party cloud data exposure.
-3. **Tax Advisors & Bookkeepers (Steuerberater / Kanzleien):** Speed up receipt pre-sorting and generate DATEV EXTF-compatible semicolon CSV files ready for import review.
-4. **Enterprises & Privacy-Conscious Organizations:** Run specialized accounting assistants on air-gapped on-premise infrastructure with zero risk of external cloud data egress.
+Research, evaluation and private experiments with local German invoicing AI. **The Qwen Research License does not allow commercial use**, so do not build it into a product or use it in your business. For that, use [`rechly-v6-2b`](https://huggingface.co/jonprompter/rechly-v6-2b) (Apache 2.0).
 
 ---
 
@@ -269,7 +270,10 @@ curl -X POST http://localhost:11434/api/chat -d '{
 ### 3. Internal Synthetic Benchmark Notice
 *All benchmark scores (including the 77-case evaluation suite) represent **internal, self-reported synthetic test suites** developed within this repository to verify statutory edge cases and schema validity. They **do not constitute an independent audit, official government benchmark, or certification** by any statutory authority, standard-setting body, or accredited testing laboratory.*
 
-### 4. Trademarks & Third-Party Notice
+### 4. License
+*The model weights are under the [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE), which allows research and evaluation only. The scripts in the GitHub repository are Apache 2.0.*
+
+### 5. Trademarks & Third-Party Notice
 *DATEV® is a registered trademark of DATEV eG. ZUGFeRD is a registered specification of the Forum elektronische Rechnung Deutschland (FeRD / AWV e.V.). Factur-X is a registered trademark of FNFE-MPE. This project is an independent open-source community toolkit and is **not affiliated with, endorsed by, or certified by DATEV eG, FeRD, or FNFE-MPE**.*
 
 ---
@@ -279,7 +283,7 @@ curl -X POST http://localhost:11434/api/chat -d '{
 ```bibtex
 @misc{rechly_de_3b_2026,
   author = {Rechly Team and Contributors},
-  title = {Rechly-DE-3B: A Specialized Open Small Language Model for German Invoicing, GoBD Compliance, E-Rechnung, and DATEV Bookkeeping},
+  title = {Rechly-DE-3B: A Prompted Qwen2.5 Model for German Invoicing, GoBD Compliance, E-Rechnung, and DATEV Bookkeeping},
   year = {2026},
   publisher = {Hugging Face and GitHub},
   howpublished = {\url{https://huggingface.co/jonprompter/rechly-de-3b}}
