@@ -35,25 +35,25 @@ inference: false
 
 > **There is a newer model:** [`rechly-v6-2b`](https://huggingface.co/jonprompter/rechly-v6-2b) is fine-tuned for Rechly. This one is unchanged Qwen2.5 weights with a long system prompt.
 
-# 🇩🇪 Rechly-DE-0.5B (Nano): Ultra-Lightweight German Accounting AI for Edge & 500 MB RAM
+# 🇩🇪 Rechly-DE-0.5B (Nano): Small German Accounting Assistant
 
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-jonprompter%2Frechly--de--0.5b-yellow?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/jonprompter/rechly-de-0.5b)
 [![GitHub](https://img.shields.io/badge/GitHub-myaxyo%2Frechly__llm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myaxyo/rechly_llm)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
 [![Privacy by Design](https://img.shields.io/badge/Privacy%20by%20Design-100%25%20Local%20(Zero%20Egress)-blueviolet?style=for-the-badge)](#-legal-gdpr--benchmark-disclaimers)
 
-**The pocket-sized 0.5-Billion parameter Nano Language Model for German Invoicing, the 2025/2026 E-Rechnung Mandate (EN 16931, XRechnung 3.0), and DATEV SKR03/04 Bookkeeping.**
+**A 0.5-billion-parameter base model with a German accounting prompt for German Invoicing, the 2025/2026 E-Rechnung Mandate (EN 16931, XRechnung 3.0), and DATEV SKR03/04 Bookkeeping.**
 
-*Runs 100% on-device inside **~500 MB RAM** on Raspberry Pi 4/5, budget 512MB RAM instances, or edge IoT appliances with near-instantaneous 0.3s response times.*
+*Runs on your own computer through Ollama. Uses about 0.9 GB of memory. **Its answers are often wrong, so it is only useful for experiments.***
 
 </div>
 
 ---
 
-### 🏛️ The Rechly Model Family
-- ⚡ **[Rechly-DE-3B (Flagship)](https://huggingface.co/jonprompter/rechly-de-3b)** — 3B params · 1.84 GB · Desktop & Production Server
-- 🪶 **[Rechly-DE-1.5B (Slim)](https://huggingface.co/jonprompter/rechly-de-1.5b)** — 1.5B params · 940 MB · 1 GB VPS & Cloud Run
-- 🔬 **[Rechly-DE-0.5B (Nano)](https://huggingface.co/jonprompter/rechly-de-0.5b)** — 0.5B params · 379 MB · Raspberry Pi & 512MB RAM
+### 🏛️ The Older Rechly Models
+- [rechly-de-3b](https://huggingface.co/jonprompter/rechly-de-3b): 1.9 GB, research and evaluation only, no commercial use
+- [rechly-de-1.5b](https://huggingface.co/jonprompter/rechly-de-1.5b): 986 MB, Apache 2.0
+- [rechly-de-0.5b](https://huggingface.co/jonprompter/rechly-de-0.5b): 398 MB, Apache 2.0
 
 ---
 
@@ -92,18 +92,21 @@ print(resp.json()["message"]["content"])
 | Parameter | Specification |
 | :--- | :--- |
 | **Base Architecture** | `Qwen/Qwen2.5-0.5B-Instruct` (Apache 2.0 open-weights) |
-| **Quantization** | GGUF `Q4_K_M` (~379 MB file size) |
-| **RAM Footprint** | **~500 MB RAM** (Runs comfortably on Raspberry Pi, 512MB RAM devices, Edge IoT) |
-| **Inference Speed** | **180+ tokens/sec** / **0.3s per query** |
-| **Zero-Footprint Guarantee** | Hybrid ZUGFeRD 2.3 PDF/A-3, DATEV EXTF 700 Batch Exporter, and Cent-Perfect Reconciler run deterministically in Python with 0 MB LLM memory overhead |
+| **Quantization** | GGUF `Q4_K_M` (398 MB file) |
+| **Memory** | about 0.9 GB in Ollama with the default 32k context. Not tested on a Raspberry Pi or a weak computer |
+| **Speed** | about 125 tokens per second on an Apple M1 Pro |
+| **Quality** | No full test. In three quick tries on 19 December 2026, it left out the invoice items and did not stop writing in one, and invented payment terms in another |
+| **Python tools** | The ZUGFeRD generator, DATEV exporter and rounding tool in the GitHub repository work without a model |
 
 ---
 
 ## 🎯 Supported Accounting Domains
 
-1. **Edge Text-to-Invoice Extraction**: Fast extraction of client name, prices, quantities, and due dates.
-2. **DATEV Account Matching**: Quick lookups for SKR03 and SKR04 chart accounts.
-3. **GoBD Pre-Auditing**: Edge validation of incoming supplier receipts.
+These are the tasks the prompt asks for. Check every answer.
+
+1. **Text-to-Invoice**: Extraction of client name, prices, quantities, and due dates.
+2. **DATEV Account Matching**: SKR03 and SKR04 accounts. Some of the published model's accounts are outdated, so check them.
+3. **GoBD Pre-Auditing**: Checks incoming supplier receipts for missing details.
 4. **B2B Position Text Formalizer**: Rewrites colloquial notes into standard invoice descriptions.
 
 ---
